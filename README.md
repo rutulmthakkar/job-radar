@@ -100,7 +100,7 @@ weekly uses ~8 min. Pages is free for public repos.
 
 ## Filters and email alerts
 
-The build runs every 4 hours. Filter settings (max age, minimum pay, level, blocked
+The build runs every 4 hours. Filter settings (max age, level, blocked
 sponsorship phrases) are in `fetchers/filters.py`; the alert score cutoff is in `notify.py`.
 Filtering is pattern-based, so check each posting before applying.
 

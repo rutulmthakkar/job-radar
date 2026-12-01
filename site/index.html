@@ -255,7 +255,7 @@ function render(){
       <div class="num">${c.jobs.length} role${c.jobs.length===1?"":"s"}</div>
       <div>
         ${c.jobs.length? `<details><summary>View roles</summary>
-            <ul class="jobs">${[...c.jobs].sort((a,b)=>(b.posted_at||"").localeCompare(a.posted_at||"")).slice(0,25).map((j,i)=>{
+            <ul class="jobs">${c.jobs.sort((a,b)=>(b.posted_at||"").localeCompare(a.posted_at||"")).slice(0,200).map((j,i)=>{
               const age = j.posted_at ? humanAge(j.posted_at) : "";
               return `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
        <span class="pill ${j.match>=70?'good':j.match>=40?'warn':''}" style="margin-left:6px">${j.match||0}% match</span>

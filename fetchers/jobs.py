@@ -8,7 +8,7 @@ prompt can include it without an extra round-trip.
 """
 from __future__ import annotations
 import collections, json, pathlib, requests, concurrent.futures as cf, re, html
-from fetchers import filters
+from fetchers import boards, filters
 
 ROOT = pathlib.Path(__file__).parent.parent
 DISCOVERED = ROOT / "data" / "discovered_slugs.json"
@@ -140,13 +140,21 @@ def fetch():
         futs = [pool.submit(FETCHERS[ats], slug, name) for ats, slug, name in targets]
         for fut in cf.as_completed(futs):
             jobs.extend(fut.result())
+    # company boards go first, so their copy of a duplicate job wins
+    jobs += [job for job in boards.fetch()
+             if KEYWORDS.search(job["title"]) and not NEG.search(job["title"])]
     print(f"  {len(jobs)} Android roles before filtering")
-    kept, dropped = [], collections.Counter()
+    kept, seen, dropped = [], set(), collections.Counter()
     for job in jobs:
         reason = filters.drop_reason(job)
         if reason:
             dropped[reason] += 1
             continue
+        key = tuple(re.sub(r"\W", "", job[field].lower()) for field in ("company", "title", "location"))
+        if key in seen:
+            dropped["duplicate"] += 1
+            continue
+        seen.add(key)
         pay = filters.pay_range(job["full_text"])
         job["pay"] = f"${pay[0] // 1000}k-${pay[1] // 1000}k" if pay else ""
         job["jd"] = job.pop("full_text")[:6000]

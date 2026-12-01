@@ -4,7 +4,6 @@ import datetime as dt
 import re
 
 MAX_AGE_DAYS = 30
-MIN_PAY = 160_000  # drops a job only if it lists a range whose top is below this
 
 _TOO_SENIOR_OR_JUNIOR = re.compile(
     r"\b(staff|principal|distinguished|lead|head|manager|director|intern|internship|"
@@ -94,7 +93,6 @@ def drop_reason(job: dict) -> str | None:
 
     job needs: title, location, full_text, posted_at.
     """
-    pay = pay_range(job["full_text"])
     if not level_ok(job["title"]):
         return "level"
     if not in_us(job["location"]):
@@ -103,6 +101,4 @@ def drop_reason(job: dict) -> str | None:
         return "too old"
     if needs_no_sponsorship(job["full_text"]):
         return "work authorization"
-    if pay and pay[1] < MIN_PAY:
-        return "pay"
     return None
