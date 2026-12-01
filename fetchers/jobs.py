@@ -7,7 +7,7 @@ Fetches the job description text for each match so the application
 prompt can include it without an extra round-trip.
 """
 from __future__ import annotations
-import json, pathlib, requests, concurrent.futures as cf, re, html
+import collections, json, pathlib, requests, concurrent.futures as cf, re, html
 from fetchers import filters
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -141,14 +141,17 @@ def fetch():
         for fut in cf.as_completed(futs):
             jobs.extend(fut.result())
     print(f"  {len(jobs)} Android roles before filtering")
-    kept = []
+    kept, dropped = [], collections.Counter()
     for job in jobs:
-        if not filters.keep(job):
+        reason = filters.drop_reason(job)
+        if reason:
+            dropped[reason] += 1
             continue
         pay = filters.pay_range(job["full_text"])
         job["pay"] = f"${pay[0] // 1000}k-${pay[1] // 1000}k" if pay else ""
         job["jd"] = job.pop("full_text")[:6000]
         kept.append(job)
+    print(f"  Dropped: {dict(dropped)}")
     return kept
 
 

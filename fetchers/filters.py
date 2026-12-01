@@ -32,6 +32,9 @@ _BLOCKERS = [re.compile(p, re.I) for p in (
     r"\b(u\.?s\.?|united states) citizenship (is )?(required|needed)\b",
     r"\b(u\.?s\.? citizens?|green card holders?|permanent residents?) only\b",
     r"\b(security clearance|ts/sci)\b",
+    r"\bITAR\b",  # export-controlled roles
+    r"\bmust be (a |an )?(\(i\) )?u\.?s\.? (citizen|person|national)",
+    r"\bu\.?s\.? government export (regulations|laws)\b",
     r"\b(unable|not able|cannot|can't|will not|won't|do not|don't|does not) "
     r"(to )?(currently )?(offer|provide|support )?\s*(visa |employment |immigration )?sponsor",
     r"\bno (visa |employment |immigration )?sponsorship\b",
@@ -86,11 +89,20 @@ def is_fresh(posted_at: str, now: dt.datetime | None = None) -> bool:
     return (now - posted).days <= MAX_AGE_DAYS
 
 
-def keep(job: dict) -> bool:
-    """job needs: title, location, full_text, posted_at."""
+def drop_reason(job: dict) -> str | None:
+    """Why a job is filtered out, or None to keep it.
+
+    job needs: title, location, full_text, posted_at.
+    """
     pay = pay_range(job["full_text"])
-    return (level_ok(job["title"])
-            and in_us(job["location"])
-            and is_fresh(job["posted_at"])
-            and not needs_no_sponsorship(job["full_text"])
-            and (pay is None or pay[1] >= MIN_PAY))
+    if not level_ok(job["title"]):
+        return "level"
+    if not in_us(job["location"]):
+        return "location"
+    if not is_fresh(job["posted_at"]):
+        return "too old"
+    if needs_no_sponsorship(job["full_text"]):
+        return "work authorization"
+    if pay and pay[1] < MIN_PAY:
+        return "pay"
+    return None
