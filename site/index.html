@@ -260,7 +260,7 @@ function render(){
               return `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
        <span class="pill ${j.match>=70?'good':j.match>=40?'warn':''}" style="margin-left:6px">${j.match||0}% match</span>
        ${age ? `<span class="pill" style="margin-left:6px">${age}</span>` : ""}
-                   <div>${esc(j.location||"—")} · ${esc(j.ats||"")}</div>
+                   <div>${esc(j.location||"—")} · ${esc(j.ats||"")}${j.pay ? " · " + esc(j.pay) : ""}</div>
                    ${renderWhy(j.match_reasons)}
                    <button class="draft-btn" data-co="${esc(c.company)}" data-i="${i}">📋 Draft application</button>
               </li>`;}).join("")}</ul></details>`
