@@ -1,7 +1,7 @@
 name: daily-build
 on:
   schedule:
-    - cron: '0 13 * * *'   # 13:00 UTC = 6 AM PT / 9 AM ET. Edit to taste.
+    - cron: '17 */4 * * *'   # every 4 hours
   workflow_dispatch:        # lets you run it manually from the Actions tab
 
 permissions:
@@ -18,12 +18,20 @@ jobs:
         with: { python-version: '3.11' }
       - run: pip install -r requirements.txt
       - run: python build.py
+      - name: Email new jobs
+        continue-on-error: true   # a mail problem shouldn't block the dashboard
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python notify.py
       - name: Commit refreshed data
         run: |
           git config user.name  "job-radar-bot"
           git config user.email "bot@users.noreply.github.com"
           git add site/companies.json
+          if [ -f data/seen_jobs.json ]; then git add data/seen_jobs.json; fi
           git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
+          git pull --rebase
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -97,3 +97,12 @@ weekly uses ~8 min. Pages is free for public repos.
   for any companies that changed policy.
 - **As needed**: if a fetcher breaks, the bad data simply doesn't appear —
   the rest of the dashboard keeps working.
+
+## Filters and email alerts
+
+The build runs every 4 hours. Filter settings (max age, minimum pay, level, blocked
+sponsorship phrases) are in `fetchers/filters.py`; the alert score cutoff is in `notify.py`.
+Filtering is pattern-based, so check each posting before applying.
+
+To get email alerts, add two repository secrets (Settings → Secrets and variables → Actions):
+`SMTP_USER` (a Gmail address) and `SMTP_PASSWORD` (a Google app password).
