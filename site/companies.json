@@ -1,110 +1,44 @@
 {
-  "generated_at": "2026-11-29T21:09:33.027741Z",
+  "generated_at": "2026-12-01T02:12:55.099193Z",
   "has_resume": true,
   "stats": {
     "companies": 117,
-    "hiring": 12,
+    "hiring": 2,
     "sponsors": 117,
     "day_one": 20,
     "avoid": 0,
-    "open_roles": 30
+    "open_roles": 5
   },
   "companies": [
     {
       "company": "OpenAI",
       "jobs": [
         {
-          "title": "Android Engineer, Applied Foundations ",
-          "location": "San Francisco",
-          "url": "https://jobs.ashbyhq.com/openai/6202038a-323b-43ce-ae10-534acba4145c",
-          "jd": "About the Team OpenAI\u2019s Applications Engineering organization builds and operates the products that bring our cutting-edge research to millions of users and developers worldwide. The Applied Foundations team owns the core product and platform layers that make those experiences possible \u2014 from identity & access, to safety to payments & commerce across all of our apps. Our teams span product engineering, infrastructure, and safety, working together to deliver technology that is reliable, secure, and trusted at global scale. About the Role You will be a Senior Android engineer on OpenAI\u2019s Applied Foundations team, building the core mobile experiences that power how users sign up, manage their account, family features, pay for services, stay safe, and interact with OpenAI\u2019s products with confidence. This role is about creating high-quality products as well as reusable Android foundations that product teams across different OpenAI apps depend on to ship quickly while meeting the highest standards for security, reliability, and user trust. You\u2019ll own complex client-side systems spanning UI, networking, local state, payment integrations and Apple platform integrations, and work closely with backend, product, and safety partners to shape the architecture that supports OpenAI\u2019s mobile ecosystem at global scale. You might thrive in this role if you: Have 4+ years of professional software engineering experience. Have a proven track record of building high-quality Android applications in production. Are fluent in Kotlin (and/or Java) and familiar with Android development tools and architecture components. Prioritize performance, security, and user experience in mobile development. Enjoy working cross-functionally to bring ambitious product ideas to life. Care deeply about performance, security, and user experience. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orient",
-          "ats": "ashby",
-          "posted_at": "2026-01-20T21:18:26.922+00:00",
-          "match": 89,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "java",
-              "scale",
-              "performance",
-              "ai"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 12.0 / 13.5 = 89%"
-          }
-        },
-        {
-          "title": "Android Engineer, ChatGPT Library Team",
-          "location": "Seattle",
-          "url": "https://jobs.ashbyhq.com/openai/5a1a0c32-0b82-482a-8149-e6b096c3e732",
-          "jd": "About the Team The ChatGPT Library team is building the place where people can save, organize, rediscover, and build on the content they create with ChatGPT. Our goal is to make ChatGPT more useful over time by helping users seamlessly return to important files, images, conversations, and other content across their devices. The team works at the intersection of product engineering, design, and AI research to create intuitive, personalized experiences that make users\u2019 content easy to find and act on. On Android, we are focused on delivering fast, reliable, and deeply native experiences that put a user\u2019s evolving body of work at their fingertips. About the Role We are looking for a senior Android engineer to help build the future of ChatGPT Library on mobile. You will own high-impact product experiences across the Android stack, shaping how millions of people save, organize, discover, and interact with their content in ChatGPT. In this role, you will: Build and ship new Android experiences that help users easily access, organize, and build on the content they create with ChatGPT. Own features end to end\u2014from early product exploration and technical design through implementation, experimentation, launch, and iteration. Develop scalable, maintainable foundations that allow Libraries experiences to evolve quickly as new AI capabilities emerge. Improve the architecture, performance, reliability, and responsiveness of content-rich experiences across a wide range of Android devices. Thoughtfully integrate Android platform capabilities to create experiences that feel intuitive and native to mobile. Partner closely with product, design, research, data science, and engineering teams to translate emerging AI capabilities into useful, polished products. Help establish technical direction and raise the quality bar for Android development across the team. How We Work We care deeply about building products that are intuitive, useful, and trustworthy. We move quickly from ideas to working experiences, learn from how people use the product, and continuously refine what we build. Engineers are involved throughout the product-development process and have meaningful ownership over both technical decisions and the user experience. The Libraries team operates in a fast-moving and highly collaborative environment. We value strong judgment, thoughtful experimentation, technical excellence, and a willingness to navigate ambiguity as we define an entirely new category of AI-powered p",
-          "ats": "ashby",
-          "posted_at": "2026-09-09T18:00:25.985+00:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "performance",
-              "ai"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.5 / 5.5 = 100%"
-          }
-        },
-        {
           "title": "Android Engineer, Growth",
           "location": "San Francisco",
           "url": "https://jobs.ashbyhq.com/openai/57bbaedc-30c1-4f1d-b194-e32a6adf874c",
-          "jd": "About the Team The Growth team is responsible for helping millions of users discover the value of ChatGPT and seamlessly access our paid experiences. We build the mobile experiences that drive activation, conversion, and retention across our subscription products. Our work sits at the intersection of product, design, engineering, and experimentation. We own critical user journeys including upgrade surfaces, purchase experiences, subscription management, and the end-to-end experiences that help users get the most value from ChatGPT. As an Android Engineer on Growth, you'll help shape how users experience and engage with ChatGPT's paid offerings on one of our most important platforms. About the Role We're looking for an Android engineer who enjoys building polished consumer experiences and using data to improve them over time. You'll develop the mobile surfaces that power subscription growth, including upsells, upgrade prompts, purchase flows, entitlement experiences, and other high-impact product initiatives. You'll collaborate closely with product managers, designers, data scientists, and backend engineers to rapidly experiment, learn from user behavior, and deliver intuitive experiences to millions of users. This role is based in San Francisco, CA. We use a hybrid work model of three days per week in the office. In this role, you will: Build and ship high-quality Android features that improve activation, conversion, and retention for ChatGPT's paid offerings. Own end-to-end development of growth initiatives, from technical design through launch and iteration. Develop subscription experiences including paywalls, upgrade prompts, purchase flows, and entitlement management. Partner closely with product, design, and data teams to define hypotheses, run experiments, and measure impact. Use experimentation and user insights to continuously improve the paid user experience. Contribute to the evolution of our Android architecture, tooling, testing practices, and engineering standards. Help maintain a fast, reliable, and delightful mobile experience for millions of users. You might Thrive in this role if 4+ years of professional software engineering experience, including meaningful Android experience. A track record of shipping and maintaining consumer-facing Android features at scale. Proficiency in Kotlin and Jetpack Compose. Experience integrating backend APIs and building robust client-side architectures. Comfort operating in fast-moving, collaborative environ",
+          "jd": "About the Team The Growth team is responsible for helping millions of users discover the value of ChatGPT and seamlessly access our paid experiences. We build the mobile experiences that drive activation, conversion, and retention across our subscription products. Our work sits at the intersection of product, design, engineering, and experimentation. We own critical user journeys including upgrade surfaces, purchase experiences, subscription management, and the end-to-end experiences that help users get the most value from ChatGPT. As an Android Engineer on Growth, you'll help shape how users experience and engage with ChatGPT's paid offerings on one of our most important platforms. About the Role We're looking for an Android engineer who enjoys building polished consumer experiences and using data to improve them over time. You'll develop the mobile surfaces that power subscription growth, including upsells, upgrade prompts, purchase flows, entitlement experiences, and other high-impact product initiatives. You'll collaborate closely with product managers, designers, data scientists, and backend engineers to rapidly experiment, learn from user behavior, and deliver intuitive experiences to millions of users. This role is based in San Francisco, CA. We use a hybrid work model of three days per week in the office. In this role, you will: Build and ship high-quality Android features that improve activation, conversion, and retention for ChatGPT's paid offerings. Own end-to-end development of growth initiatives, from technical design through launch and iteration. Develop subscription experiences including paywalls, upgrade prompts, purchase flows, and entitlement management. Partner closely with product, design, and data teams to define hypotheses, run experiments, and measure impact. Use experimentation and user insights to continuously improve the paid user experience. Contribute to the evolution of our Android architecture, tooling, testing practices, and engineering standards. Help maintain a fast, reliable, and delightful mobile experience for millions of users. You might Thrive in this role if 4+ years of professional software engineering experience, including meaningful Android experience. A track record of shipping and maintaining consumer-facing Android features at scale. Proficiency in Kotlin and Jetpack Compose. Experience integrating backend APIs and building robust client-side architectures. Comfort operating in fast-moving, collaborative environments with product ambiguity. Strong product quality, craftsmanship, communication, and cross-functional collaboration. Experience using data and experimentation to inform decisions and iterate quickly. Bonus: subscription or in-app purchase systems, growth engineering, A/B testing, Google Play Billing, entitlement management, Jetpack Compose, analytics instrumentation, or consumer products at large scale. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement . Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations. To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link . OpenAI Global Applicant Privacy Policy At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology. $266K \u2013 $385K \u2022 Offers Equity",
           "ats": "ashby",
+          "pay": "$266k-$385k",
           "posted_at": "2026-11-10T00:56:19.893+00:00",
-          "match": 86,
+          "match": 82,
           "match_reasons": {
             "matched": [
               "android",
               "kotlin",
               "jetpack compose",
               "compose",
-              "scale"
+              "scale",
+              "ai"
             ],
             "missing": [
+              "analytics",
               "consumer",
               "millions of users"
             ],
             "penalties": [],
             "bonuses": [],
-            "calc": "Skill match: 16.0 / 18.5 = 86%"
-          }
-        },
-        {
-          "title": "Android Engineer, Plugin Developer Platform",
-          "location": "San Francisco",
-          "url": "https://jobs.ashbyhq.com/openai/e6e5e4b6-a1d9-4a4e-beef-8d3befef08c0",
-          "jd": "About the Team The Plugin Developer Platform team builds the APIs, SDKs, and tools that let people extend ChatGPT and Codex. We work on plugins, connectors, the Model Context Protocol (MCP), and interactive apps. We want anyone to be able to turn a useful workflow into a plugin, share it, and have other people use it. A plugin can package instructions and skills with connections to the tools and data it needs. Our work covers plugin creation and publishing, the systems that run plugins across our products, and open standards that developers can build on. About the Role We\u2019re looking for an experienced Android engineer to bring plugins, connectors, and interactive apps to life on mobile. You\u2019ll build the Android experiences and platform foundations that help developers extend ChatGPT and help users discover and use those capabilities from their devices. You\u2019ll work across native Android interfaces, developer-facing APIs, and the systems that support extensibility on mobile. You\u2019ll collaborate closely with product, design, and platform engineers, owning features from early exploration through implementation, launch, and iteration. You\u2019ll also engage directly with developers and partners to understand how their workflows translate to Android. Their experience will inform the interfaces and abstractions you build, the problems you prioritize, and the tradeoffs you make. This role is based in San Francisco. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees. In this role, you will: Build Android experiences for plugins, connectors, and interactive apps within ChatGPT. Develop reusable Android components and interfaces that support a growing ecosystem of developer-built experiences. Partner with platform engineers to connect native mobile experiences with APIs, SDKs, and backend systems. Work with developers and partners to identify integration challenges and improve the experience of building for mobile. Improve app performance, reliability, architecture, testing, and developer tooling. Own projects from initial requirements through release, measurement, and iteration. You might thrive in this role if you: Have deep experience building Android applications using Kotlin and modern Android development frameworks. Have shipped consumer-facing mobile products at scale and care deeply about performance, quality, and user experience. Bring a platform mindset and enjoy designing reusable interfaces and abstract",
-          "ats": "ashby",
-          "posted_at": "2026-10-05T22:54:02.157+00:00",
-          "match": 92,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "scale",
-              "performance",
-              "mcp"
-            ],
-            "missing": [
-              "consumer"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 11.0 / 12.0 = 92%"
+            "calc": "Skill match: 16.5 / 20.0 = 82%"
           }
         }
       ],
@@ -112,305 +46,6 @@
       "fy": "2024",
       "day_one": true,
       "day_one_notes": "Day-one (small team, verify)",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Stripe Inc",
-      "jobs": [
-        {
-          "title": "Android BSP Engineer",
-          "location": "Taipei, Taiwan",
-          "url": "https://stripe.com/jobs/search?gh_jid=8239006",
-          "jd": "About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.&nbsp; About the team Stripe Terminal helps Stripe users extend their online presence into the physical world. The Terminal team\u2019s mission is to make it as easy for businesses to accept in-person payments as the Stripe API has done for online payments. With Terminal, businesses can unlock in-person payments use cases that are right for their business model\u2014whether it\u2019s creating a flagship retail experience, extending their website to a pop-up store, or enabling a mobile point-of-sale at their next event.&nbsp; What we are looking for: As an Android BSP Engineer, you will be responsible for the kernel and driver level system development, which includes building, troubleshooting, and writing automated tests for the Android system on our embedded payments platforms. This team works closely with partner teams throughout the hardware and software product lifecycle, from hardware manufacturing to Android app teams. We also work with external vendors on part selection and initial hardware bring-up. What you\u2019ll do: Bring up new devices and lead debugging and performance tuning exercises that span multiple hardware/firmware/software teams. Design, implement, and maintain drivers and Android services that operate efficiently in a constrained environment and meet the reliability and security requirements of the industry. Own the definition of one or more work streams focused on hardware bring-up, peripheral drivers and communication, and power and performance management and optimization. Analyze bug reports and manage the defect resolution process (disposition issues, resolve issues, and report issue status). Interact with global teams with excellent communication skills to provide support information Routinely perform code reviews to ensure high quality designs and implementation Assist in ensuring quality and timeliness of product/feature development. Work closely with QA staff to ensure appropriate test cases are created, maintained, and executed. Proactively solve ",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-19T12:10:10-05:00",
-          "match": 83,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "performance"
-            ],
-            "missing": [
-              "lifecycle"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.0 / 6.0 = 83%"
-          }
-        },
-        {
-          "title": "Android Engineer, Identity ",
-          "location": "Seattle, WA; San Francisco, CA; New York City, NY",
-          "url": "https://stripe.com/jobs/search?gh_jid=8311069",
-          "jd": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world\u2019s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career. About the team Before Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users. Identity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy. The Identity Product Experience team owns Stripe Identity\u2019s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe\u2019s backend systems.&nbsp; Why Stripe Identity? Build mobile experiences that help establish trust between businesses and their users. Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale. Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms. Help shape the future of digital identity and make verification easier, safer, and more accessible. Our vision is to build the world\u2019s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond. We\u2019re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems. Join us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust. What you\u2019",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-19T12:12:30-05:00",
-          "match": 95,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "scale"
-            ],
-            "missing": [],
-            "penalties": [
-              "JD requires react native (not in resume, -5pts)"
-            ],
-            "bonuses": [],
-            "calc": "Skill match: 5.0 / 5.0 = 95%"
-          }
-        },
-        {
-          "title": "Android Engineer, Terminal - CA",
-          "location": "Toronto, CA",
-          "url": "https://stripe.com/jobs/search?gh_jid=8274893",
-          "jd": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career. About the team Stripe Terminal helps our users extend their online presence to the physical world. The Terminal team\u2019s mission is to make it as easy for businesses to accept in-person payments as the Stripe API has done for online payments. Stripe was founded to make it easier for developers to accept payments. We\u2019ve solved a small part of that problem, but our ambition is to go much further.&nbsp; What you\u2019ll do You'll build and enhance applications, services, and the OS that run on the physical Terminal devices.&nbsp; You'll also build the frameworks for other engineers, both internal and external to Stripe, to develop on our custom platform with ease. Responsibilities Design, build, and maintain Android apps and SDKs in Kotlin Develop Android payment applications for a variety of devices and form factors Work with engineers, product managers, designers, and stakeholders across the company to bring new features and products to mobile users Collaborate with Android developers who work on the Stripe mobile apps and Stripe Terminal to set best practices for Android development across the company Work with user research and product design to understand users and address their needs &nbsp; Who you are We\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 2+ years of experience in Android development Experience working with at least one of the following-&nbsp;Kotlin, Java, Swift, Objective-C, Go, or Python Preferred qualifications Payments expertise or knowledge Backend infrastructure or services experience Listen well and internalize the best ideas from all over the organization while also setting a vision that others are excited to get behind You prefer simple solutions and designs over complex ones, and have a good intuition for what is lasting and scalable Thrive in a ",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-19T12:10:13-05:00",
-          "match": 90,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "java"
-            ],
-            "missing": [
-              "swift",
-              "python"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 9.5 / 10.5 = 90%"
-          }
-        }
-      ],
-      "perm_count": 600,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one for FTE",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Reddit Inc",
-      "jobs": [
-        {
-          "title": "Senior Android Software Engineer, Consumer Engineering",
-          "location": "Remote - United States",
-          "url": "https://job-boards.greenhouse.io/reddit/jobs/8263407",
-          "jd": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Android Software Engineers in Consumer Engineering work with Product Managers, Designers, Data Scientists, ML Engineers, Backend Engineers, and other mobile engineers to build, experiment with, and scale the experiences that help hundreds of millions of users discover, join, navigate, and engage with Reddit. This centralized role hires across several high-impact consumer teams, including: Core Product &amp; Feeds: Home Experience, Recommendations &amp; Content Discovery, Contribution Community &amp; Presence: Reddit Pro, Youth Experience &amp; Teen Safety, Creator Tools Growth &amp; Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding Monetization &amp; Conversion: Paid User Acquisition, Conversion Funnel Optimization Identity &amp; Security: Account Management, Trust &amp; Safety What You\u2019ll Do Build and evolve user-facing Android experiences that help people discover, consume, create, and engage with content and communities. Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement. Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact. Improve Android architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives. Who You Might Be An experienced Android engineer who has built and shipped consumer-facing native applications at scale using Kotlin. A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambigui",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T11:30:54-05:00",
-          "match": 74,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "scale",
-              "performance"
-            ],
-            "missing": [
-              "lifecycle",
-              "consumer",
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 10.0 / 13.5 = 74%"
-          }
-        },
-        {
-          "title": "Staff Android Engineer, Android Platform",
-          "location": "Remote - United States",
-          "url": "https://job-boards.greenhouse.io/reddit/jobs/8275143",
-          "jd": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . The Android Platform team sets the technical direction for Android at Reddit. We design, build and support the Android app for millions of DAUs and the development ecosystem (libraries, frameworks, observability, and build/CI tooling) that every team uses to ship delightful Reddit experiences. As a Staff Android Engineer on the Android Platform team, you\u2019ll set technical direction and lead cross-team initiatives for a large, multi\u2011team Android codebase, with a core focus on three pillars: Client Health (Crashes/ANRs/Performance), Developer Experiences, and App Architecture (modern and opinionated). You\u2019ll turn ambiguous platform problems into a multi-quarter roadmap, align engineering partners, and stay hands-on from design and implementation through rollout and adoption. What you\u2019ll do Lead technical decisions that will scale Reddit\u2019s Android Platform to the next 100M+ DAUs, balancing long-term platform health with product delivery. Drive Developer Experience strategy to accelerate build and test cycles and improve release safety across teams. Architect Android Client Health and Observability foundations (events, traces, dashboards) to empower engineering teams to safeguard performance and reliability. Champion AI supercharged developer and agent workflows. Provide technical leadership and mentorship to senior engineers, elevating engineering standards across teams through architectural reviews, documentation, and technical guidance. What we expect from you 5+ years software development experience with 3+ years building Android applications, with a track record of leading complex Android initiatives from problem definition through delivery and sustained adoption. Experience setting technical direction and delivering shared platform capabilities in a large Android codebase used by multiple teams and millions of daily active users. Deep expertise in Kotlin, Android lifecycle and concurrency, and modern Android technologies such as Jetpack Compose and Kotlin coroutines, with sound judgment about architectural tr",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T11:30:54-05:00",
-          "match": 95,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
-              "scale",
-              "performance",
-              "ai",
-              "agent"
-            ],
-            "missing": [
-              "lifecycle"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 21.0 / 22.0 = 95%"
-          }
-        },
-        {
-          "title": "Staff Software Engineer, Android Design System",
-          "location": "Remote - United States",
-          "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
-          "jd": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . This is an Android role on Reddit\u2019s Design System Team. The mission of the Design System Team is to deliver a cohesive, modern and accessible experience across all of Reddit\u2019s platforms.&nbsp; As an Android engineer on the Design System Team, you will help evolve Reddit\u2019s cross-platform design system and UI architecture that powers experiences across the company. You will build reusable components, improve platform capabilities, and help establish frontend patterns that enable product teams to ship high-quality experiences efficiently. This role has broad scope and impact, helping shape the future of frontend development at Reddit. What You\u2019ll Do : Evolve Reddit\u2019s cross-platform design system by expanding its capabilities and developing higher-level reusable components that accelerate product development while maintaining consistency and quality. Collaborate cross-functionally with product teams, designers, and engineers to ensure the design system and UI infrastructure effectively support real product needs. Improve performance at scale , contributing to Android architecture, rendering patterns, and performance-focused development practices that make performance a built-in feature of the platform. Advance accessibility across the platform , building accessible components, patterns, tooling, and documentation that help teams adopt accessibility best practices by default. Strengthen developer experience , contributing to shared tooling, documentation, and platform improvements that help engineers build reliable, consistent UI across Reddit\u2019s products. You Have: 6+ years of software engineering experience, with a track record of leading cross-functional projects and delivering solutions with broad product impact. Experience building and maintaining shared UI infrastructure, such as design systems, component libraries, or frontend infrastructure used across multiple teams. Strong experience with modern Android development using Kotlin and Jetpack Compose, with expertise in UI architecture, scalable component desi",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T11:30:54-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "scale",
-              "performance"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 17.0 / 17.0 = 100%"
-          }
-        }
-      ],
-      "perm_count": 200,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one historically",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Coinbase Inc",
-      "jobs": [
-        {
-          "title": "Senior Mobile Engineer, (iOS/Android)",
-          "location": "Remote - USA",
-          "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201",
-          "jd": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions The Card team builds Coinbase's credit and debit card products. We're rebuilding the Card app from React Native to native iOS and Android, and building every new feature natively. We're looking for a senior native engineer to lead that transition: set the architecture and patterns the team will scale on, raise our quality bar to match the best premium consumer apps, and help a team of strong React Native engineers become confident native contributors.&nbsp;&nbsp; What you\u2019ll do:&nbsp; Lead the architecture and execution of the Card app's rewrite from React Native to native iOS and Android, including module structure, navigation, state management, design-system integration, and testing. Define and champion native patterns and standards in Swift/SwiftUI and Kotlin/Jetpack Compose that the team can learn from and scale on. Build flagship card experiences natively with the polish, performance, and attention to detail of best-in-class consumer apps. Drive an incremental migration plan so the rewrite lands without stalling feature delivery. Mentor React Native engineers into confident native contributors through design reviews, pairing, and code review. Partner with design and product to raise the quality of the experience, not just ship the spec. Required Skills and Experience: 7+ years building production native mobile apps, with deep expertise in iOS (Swift/SwiftUI) or Android (Kotlin/Jetpack Compose) and strong working knowledge of the other. A track record of shipping delightful, premium consumer apps known for polish, performance, and craft. Strong, well-reasoned views on mobile architecture and design patterns, and experience laying out an app structure a team can scale on. Demonstrated technical leadership: setting standards, driving large migrations",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-04T09:14:40-05:00",
-          "match": 83,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "navigation",
-              "scale",
-              "performance",
-              "ai"
-            ],
-            "missing": [
-              "swift",
-              "code review",
-              "consumer"
-            ],
-            "penalties": [
-              "JD requires react native (not in resume, -5pts)"
-            ],
-            "bonuses": [],
-            "calc": "Skill match: 18.5 / 21.0 = 83%"
-          }
-        },
-        {
-          "title": "Senior Software Engineer, Native Mobile (iOS/Android) ",
-          "location": "Remote - USA",
-          "url": "https://www.coinbase.com/careers/positions/8029035?gh_jid=8029035",
-          "jd": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions We're hiring a native mobile engineer to join Coinbase's Financial Services and Loyalty product group. The team owns our Credit Card, Debit Card, payments, cash, and loyalty products (Coinbase One), along with our onchain products for borrowing and lending. This role sits at the center of a significant transition: the product group is moving from React Native to native Swift and Kotlin in a greenfield app rewrite. That rewrite is built inside an AI-assisted code generation workflow, with the goal of delivering a dramatically faster, higher-quality experience to millions of users. As an engineer on this team, you'll bring deep iOS or Android expertise to the core foundation of the new native app \u2014 setting design and development standards and acting as a technical leader for the broader organization. What you\u2019ll do:&nbsp; Own the development of core app surfaces in Swift and Kotlin, translating existing React Native flows into performant native implementations that meet strict performance budgets, and setting the project-level quality bar through code and design reviews. Work within the AI-assisted code generation loop, using LLMs as a force multiplier for translation while applying native mobile judgment to validate architecture, catch edge cases, and ensure production-quality output. Act as a mobile community lead within the business unit: contributing to engineering onboarding, reviewing pull requests, challenging suboptimal patterns, and fixing slow paths the team has learned to live with \u2014 flaky tests, painful deploys, ambiguous handoffs between the native and React Native codebases. Support the product group's dual-app parity strategy during the transition, identifying and removing the technical debt that matters while keeping features and bug fixe",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-13T11:01:23-05:00",
-          "match": 78,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "performance",
-              "ai"
-            ],
-            "missing": [
-              "swift",
-              "millions of users"
-            ],
-            "penalties": [
-              "JD requires react native (not in resume, -5pts)"
-            ],
-            "bonuses": [],
-            "calc": "Skill match: 9.5 / 11.5 = 78%"
-          }
-        }
-      ],
-      "perm_count": 440,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one historically",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Pinterest Inc",
-      "jobs": [
-        {
-          "title": "Software Engineer II, Android",
-          "location": "Toronto, ON, CA",
-          "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987854",
-          "jd": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you love? It\u2019s Possible. At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here . We are looking for inquisitive, well-rounded Android engineers to join our product Engineering teams. Working closely with product managers, designers, and backend engineers, you\u2019ll play an important role in enabling the newest technologies and experiences. You will build robust frameworks &amp; features. You will empower both developers and Pinners alike. You\u2019ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that\u2019s required in order for big bets and smart risks to pay off, you\u2019ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release. What you\u2019ll do: Build out Pinner-facing frontend features in Android to power the future of inspiration on Pinterest Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users Partner with design, product, and backend teams to build end to end functionality Put on your Pinner hat to suggest new product ideas and features Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features y",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-17T13:41:25-05:00",
-          "match": 79,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "scale",
-              "ai"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.5 / 7.0 = 79%"
-          }
-        }
-      ],
-      "perm_count": 520,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one historically",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Anthropic",
-      "jobs": [
-        {
-          "title": "Staff Software Engineer, Android",
-          "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/4899511008",
-          "jd": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role We're looking for seasoned Android engineers to join our Claude mobile team and help build apps that harness the transformative power of advanced language models. Our mission is to unlock the potential of advanced AI through elegant, user-friendly mobile applications that put unprecedented capabilities at users' fingertips. You will work with a talented team of engineers, researchers, design and Product teams to design and implement key components of our products. Join us in this exciting mission to transform how people engage with technology and unlock new realms of human potential. Key responsibilities Architect and implement cutting-edge Android applications Develop novel solutions leveraging AI technologies Optimize performance at all levels of the mobile stack Champion best practices in mobile development Obsessive attention to detail and app experience Contribute to backend systems as needed Originate new product bets and own them from idea to launch Cut a vague direction down to the leanest real version one Minimum qualifications Expertise in Kotlin, Jetpack Compose, Android SDK and the broader Android ecosystem Proficiency with the latest mobile platform capabilities and intricacies Practical experience with full-stack development and comfort working with backend technologies A track record of shipping impactful, high-adoption mobile applications Strong communication and mentorship skills Thrive in a fast-paced, collaborative environment and enjoy working closely with cross functional partners and teammates Preferred qualifications 0-to-1 experience building successful products in early-stage environments Experience building applications that utilize modern ML/AI technology 3D graphics, visual effects, and audio and video streaming on mobile A vision for the future of human-machine interaction and a drive to make that vision a reality The annual compensation range for this role is listed below.&nbsp; For sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annu",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-03T17:36:17-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "android sdk",
-              "performance",
-              "ai"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 19.5 / 19.5 = 100%"
-          }
-        }
-      ],
-      "perm_count": 90,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one",
       "layoffs": [],
       "avoid": false
     },
@@ -547,6 +182,36 @@
       "avoid": false
     },
     {
+      "company": "Stripe Inc",
+      "jobs": [],
+      "perm_count": 600,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one for FTE",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Pinterest Inc",
+      "jobs": [],
+      "perm_count": 520,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one historically",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Coinbase Inc",
+      "jobs": [],
+      "perm_count": 440,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one historically",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Databricks Inc",
       "jobs": [],
       "perm_count": 420,
@@ -557,415 +222,154 @@
       "avoid": false
     },
     {
-      "company": "Robinhood Markets Inc",
+      "company": "Reddit Inc",
+      "jobs": [],
+      "perm_count": 200,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one historically",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Anthropic",
+      "jobs": [],
+      "perm_count": 90,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "SpaceX",
       "jobs": [
         {
-          "title": "Android Engineer, Government Products",
-          "location": "New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/6669758?t=gh_src=&gh_jid=6669758",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. Robinhood has been tapped as the brokerage and initial trustee for Trump Accounts, and is working alongside BNY and The U.S. Department of Treasury to develop and operate the program, which aims to expand market access for the next generation of Americans. In this role, you will help build a world-class, intuitive platform, leveraging Robinhood\u2019s industry-leading financial technology to deliver a standalone web and app experience for this historic national initiative. The Government Products team focuses on building and scaling systems that support long-term investing and account management for millions of customers. This team works closely with product, data, and infrastructure partners to deliver reliable, secure, and intuitive experiences. You will help shape systems that enable customers to plan for their financial future with confidence! As an Android Engineer on the Government Products team, you\u2019ll help build mobile experiences for a historic initiative designed to expand market access for the next generation of Americans. You\u2019ll ship intuitive, secure, and scalable features that make long-term investing and account management feel simple and accessible, while partnering with a high-performing team tackling some of the biggest challenges in financial access. This role is based in our New York, NY office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you'll do Work with a fast-growing team to revolutionize finance at ",
+          "title": "Mobile Android Engineer",
+          "location": "Palo Alto, CA",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+          "jd": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. MOBILE ANDROID ENGINEER We're seeking an exceptional Android engineer to join a small, high-impact team dedicated to creating the world's most valuable AI application, judged by the impact it delivers to users. You'll shape cutting-edge mobile experiences, blending technical mastery with a keen product sense to deliver brilliance that resonates with users. You will work on the most critical product or technical challenge at any given time. RESPONSIBILITIES: Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, iOS, and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app BASIC QUALIFICATIONS: Experience with Kotlin, Jetpack Compose, Coroutines and Flow PREFERRED SKILLS AND EXPERIENCE: Very strong product sense \u2013 you spot problems in a live product and turn them into solutions that move the business forward A proven track record of delivering projects in production apps Deep expertise in the Android stack and tooling (Android Studio, Gradle, etc.) Experience beyond Android, such as iOS, web or backend development Understands analytics and data, and uses metrics to measure impact and guide product decisions Solid understanding of the Android platform: its strengths, limitations and trade-offs Experience working on large-scale production apps with millions of daily active users Strong ownership. You take problems from idea to release and see them through Works autonomously and knows when to pull others in Clear communicator who can explain trade-offs and decisions to engineers, designers and product partners High craft bar \u2013 builds intuitive, delightful user experiences and optimizes for performance, stability and reliability COMPENSATION AND BENEFITS: $140,000 - $225,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;",
           "ats": "greenhouse",
-          "posted_at": "2026-10-02T18:48:15-04:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 4.0 / 4.0 = 100%"
-          }
-        },
-        {
-          "title": "Android Engineer, Money Experience",
-          "location": "Menlo Park, CA",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/7350823?t=gh_src=&gh_jid=7350823",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role Our group is building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers &amp; sharp problem-solvers. Individuals who are wired to make an impact. Robinhood is where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. Robinhood\u2019s Money Experience team builds the customer-facing money movement experience in the app. The team owns core transfer flows and works across experiences like deposits, withdrawals, recurring deposits, transfer history, post-transfer pages, incoming wires, and guided transfer flows, including launches such as the net worth tracker. As a Android Engineer on the Money Experience team, you would build and improve Android experiences that help customers move money into, out of, and between Robinhood accounts. You would contribute to features like account selection, transfer validation, deposit and withdrawal flows, post-transfer experiences, and the migration to newer guided transfer flows, working as part of a mobile team that includes multiple Android and iOS engineers. These teams are based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week . At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you'll do Work with a fast-growing team to revolutionize finance at speed and scale Build smooth, stable, and elegant products with Kotlin and the newest Android APIs Own features from inception to design, implementation, and launch Work cross-functionally with Product Designers, Product Managers, Backend Developers, and Data team Work with Kotlin, Android SDK &amp; Jetpack Compose, MVVM, Coroutines &amp; Flow (preferred) OR RxJava, and Retrofit &amp; Room What you bring 3+ years of professional Android development experience building consumer Android applications at scale",
-          "ats": "greenhouse",
-          "posted_at": "2026-10-02T18:49:27-04:00",
-          "match": 88,
+          "pay": "$140k-$225k",
+          "posted_at": "2026-11-30T18:09:09-05:00",
+          "match": 96,
           "match_reasons": {
             "matched": [
               "android",
               "kotlin",
               "jetpack compose",
               "compose",
-              "android sdk",
-              "mvvm",
+              "android studio",
               "coroutines",
               "flow",
-              "retrofit",
-              "scale"
-            ],
-            "missing": [
-              "room",
-              "rxjava",
-              "consumer"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 29.5 / 33.5 = 88%"
-          }
-        },
-        {
-          "title": "Android Engineer, Social",
-          "location": "Menlo Park, CA; New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/8202874?t=gh_src=&gh_jid=8202874",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role Our group is building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers and sharp problem-solvers who are wired to make an impact. Robinhood is where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. Robinhood Social is building the first place active traders check: a network where every trade is real, backed by a real track record, so conviction is built on proof instead of hype. Since launching in 2026, the team has proven the feed is worth opening. Now the focus is on the harder problem of helping traders form real relationships around symbols, real-time market moments, and creators worth following. It\u2019s a high-leverage, fast-moving product bet with a direct line to Robinhood-wide engagement. Our team is full-stack, spanning backend, mobile, and web engineers, and we work closely together across the stack to ship end-to-end features rather than working in silos. As an Android Engineer on the Social team, you would build and improve Android experiences that help customers engage with investing in more social, creator-driven, and content-rich ways. You would contribute to features across feed and sharing experiences, onboarding flows, and creator-facing surfaces, partnering closely with backend, web, product, design, and data counterparts to ship end-to-end experiences. This role follows the Gen Eng Android foundation, with an emphasis on Kotlin, Jetpack Compose, Android architecture components, Gradle, and strong product-facing engineering fundamentals. These teams are based in our&nbsp; New York &nbsp;office, with in-person attendance expected at least&nbsp; 3 days per week . At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you'll do Work with a fast-growing team to revolutionize finance at speed and scale Build",
-          "ats": "greenhouse",
-          "posted_at": "2026-09-25T13:03:21-04:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
               "gradle",
-              "scale"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 17.0 / 17.0 = 100%"
-          }
-        },
-        {
-          "title": "Senior Android Engineer, Crypto Expansion",
-          "location": "Menlo Park, CA; New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/8100160?t=gh_src=&gh_jid=8100160",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. &nbsp; About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Android team\u2019s mission is to redefine how millions of users engage with their finances. We're focused on delivering intuitive, scalable, and inclusive mobile experiences that empower our customers to build better financial futures. We collaborate closely with Product, Design, and Backend Engineering to ensure every interaction on Android reflects quality, performance, and care. The Crypto expansion team is building Robinhood products for new regions, extending crypto and adjacent financial experiences to customers around the world. The team owns all critical parts of the app across onboarding, funding, account setup, trading product integrations, and platform capabilities required to operate in new jurisdictions. This team sits at the intersection of building an internationalization platform and region specific product execution, to help Robinhood be successful in new markets. Recent work in expansion effort has included Canada, Europe launches with multi-currency wallet capabilities, local funding rails, translations infrastructure, and new onboarding experiences for each region As a Senior Android Engineer on the Crypto Expansions team, you\u2019ll help launch Robinhood\u2019s crypto and adjacent financial products in new regions by building critical Android experiences end to end. You\u2019ll work across onboarding, local funding rails, account setup, multi-currency wallet capabilities, trading surfaces, and translations infrastructure, balancing region-specific execution with long-term platform thinking. You\u2019ll play a key role in delivering reliable, intuitive mobile experiences that make Robinhood successful in global markets. This role is based in our Menlo Park,",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T16:56:51-05:00",
-          "match": 77,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "performance"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.0 / 6.5 = 77%"
-          }
-        },
-        {
-          "title": "Senior Android Engineer, Event Contracts",
-          "location": "New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. &nbsp; About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Android team\u2019s mission is to redefine how millions of users engage with their finances. We're focused on delivering intuitive, scalable, and inclusive mobile experiences that empower our customers to build better financial futures. We collaborate closely with Product, Design, and Backend Engineering to ensure every interaction on Android reflects quality, performance, and care. Robinhood\u2019s Event Contracts team builds and evolves the customer-facing experiences that power how customers discover, access, and trade Event Contracts. Sitting within Prediction Markets, the team owns key parts of the Event Contracts product surface, including the experience within the Predict tab, prediction markets hub surfaces, and related account and funding flows that support participation in these markets. As Senior Android Engineer on this team, you would help build high-visibility product experiences in one of Robinhood\u2019s fastest-evolving areas. We\u2019re looking for someone who can partner closely across engineering, product, and design to deliver thoughtful frontend experiences, navigate complex product requirements, and contribute to the systems that make Event Contracts intuitive, reliable, and scalable for customers. This role is based in our New York City, NY office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you\u2019ll do Build intuitive, elegant, and stable mobile experiences using Kotlin, Jetpack Compose, and modern Android ",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T16:57:01-05:00",
-          "match": 91,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "performance"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 16.0 / 17.5 = 91%"
-          }
-        },
-        {
-          "title": "Senior Android Engineer, Government Products",
-          "location": "New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/7982640?t=gh_src=&gh_jid=7982640",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. &nbsp; About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Android team\u2019s mission is to redefine how millions of users engage with their finances. We're focused on delivering intuitive, scalable, and inclusive mobile experiences that empower our customers to build better financial futures. We collaborate closely with Product, Design, and Backend Engineering to ensure every interaction on Android reflects quality, performance, and care. Robinhood has been tapped as the brokerage and initial trustee for the federal Trump Accounts program, and this team is building the standalone platform that will bring that experience to life for the next generation of Americans. You\u2019ll join a fast-moving, high-impact group working from 0\u21921 to develop the product and infrastructure behind a new web and app experience, partnering across product, data, and infrastructure to deliver a secure, intuitive, and reliable customer offering. As a Senior Android Engineer on Trump Accounts, you\u2019d help build the standalone mobile experience from the ground up, owning features from concept through launch and translating complex account and investing workflows into clear, intuitive product experiences. You\u2019d work closely with product, design, backend, data, and platform partners to ship high-quality Android features with a strong bar for performance, reliability, safety, and correctness in a highly regulated space. This role is based in our New York City, NY office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing te",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T16:57:25-05:00",
-          "match": 77,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "performance"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.0 / 6.5 = 77%"
-          }
-        },
-        {
-          "title": "Senior Android Engineer, iRAD",
-          "location": "Menlo Park, CA; New York, NY",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/8049885?t=gh_src=&gh_jid=8049885",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. &nbsp; About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Android team\u2019s mission is to redefine how millions of users engage with their finances. We're focused on delivering intuitive, scalable, and inclusive mobile experiences that empower our customers to build better financial futures. We collaborate closely with Product, Design, and Backend Engineering to ensure every interaction on Android reflects quality, performance, and care. Robinhood\u2019s iRAD team builds and scales investing experiences across areas like Retirement, Advisory, Recurring Investments, and Recommendations. The team works across both foundational and customer-facing surfaces, including onboarding flows, settings, deeplinks, and other shared product experiences. As a Senior Android Engineer on iRAD , you would build and evolve high-impact mobile experiences across these investing journeys, helping shape how customers discover, open, manage, and grow their accounts on Robinhood. You would lead complex Android work end to end across shared product surfaces and onboarding flows, partner closely with product, design, and backend teams, and make thoughtful technical decisions in areas where safety, scalability, and cross-team compatibility matter. This role is based in our New York City, NY or Menlo Park, CA office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you\u2019ll do Build intuitive, elegant, and stable mobile experiences using Kotlin, Jetpack Compose, and modern Android APIs Lead the full lifecycle ",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-23T16:57:16-05:00",
-          "match": 86,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "performance"
-            ],
-            "missing": [
-              "lifecycle",
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 16.0 / 18.5 = 86%"
-          }
-        },
-        {
-          "title": "Staff Android Engineer",
-          "location": "Menlo Park, CA",
-          "url": "https://boards.greenhouse.io/robinhood/jobs/8114730?t=gh_src=&gh_jid=8114730",
-          "jd": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world\u2019s biggest financial problems. We\u2019re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn\u2019t a place for complacency, it\u2019s where ambitious people do the best work of their careers. We\u2019re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Android team\u2019s mission is to redefine how millions of users engage with their finances. We're focused on delivering intuitive, scalable, and inclusive mobile experiences that empower our customers to build better financial futures. We collaborate closely with Product, Design, and Backend Engineering to ensure every interaction on Android reflects quality, performance, and care. The Trading Products team creates the experiences that bring Robinhood\u2019s trading ecosystem to life for customers every day. Team Experience is responsible for making those journeys feel fast, intuitive, and dependable\u2014so customers can engage with sophisticated trading products through simple, well-crafted mobile experiences. This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you\u2019ll do Define and drive the technical direction for Android experiences across high-impact product areas, building intuitive, elegant, and reliable mobile systems using Kotlin, Jetpack Compose, and modern Android APIs. Lead complex, ambiguous initiatives end to end\u2014from early product and technical strategy through architecture, implementation, experimentation, launch, and long-term evolution. Partner closely with Product Managers, Designers, Backend Engineers, and Data Scientists to shape roadmaps, influence product decisions, and deliver solutions that create meaningful customer and business impact. Establish and uphold enginee",
-          "ats": "greenhouse",
-          "posted_at": "2026-10-30T10:57:45-04:00",
-          "match": 91,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "performance"
-            ],
-            "missing": [
-              "millions of users"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 16.0 / 17.5 = 91%"
-          }
-        }
-      ],
-      "perm_count": 190,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Lyft Inc",
-      "jobs": [
-        {
-          "title": "Android Software Developer, Lyft Urban Solutions",
-          "location": "Montreal, Canada",
-          "url": "https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002",
-          "jd": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft Urban Solutions powers the bike-sharing and scooter-sharing systems that move millions of people in over 60 cities worldwide. We built North America's first automated bike-share system and continue to lead the micromobility revolution. Our systems operate globally - from Citi Bike in New York to BIXI in Montreal, Divvy in Chicago, Capital Bikeshare in DC, and iconic systems in Austin, Barcelona, Bogota, Boston, Buenos Aires, Columbus, Detroit, Dubai, London, Madrid, Mexico City, Monaco, Pittsburgh, Portland, Rio de Janeiro, San Francisco, Toronto, and beyond. We're not just technology providers - we operate these systems, building the software, hardware, and operations that make urban micromobility work at scale. Ready to shape how millions of people move through their cities every day? We're looking for an Android Software Developer to join the Rider Experience team within Lyft Urban Solutions. Your work will directly power the digital experiences behind our bike-share and scooter-share platforms. You'll build the backend systems that make membership programs, rider features, and real-time experiences feel seamless and fast. We're moving quickly on this hire; the team has ambitious goals for 2026 and needs strong engineers who are ready to ship. Our developers are sharp, pragmatic problem-solvers who move fast and deploy to production continuously. Responsibilities: Developing &amp; Delivery Design, develop, deploy, monitor, operate, and maintain elements of our Rider experience, owning components end to end Write reliable, performant, and maintainable code, with comprehensive test coverage Reduce technical debt and contribute to ongoing improvements in tooling and code structure Analyze internal systems and processes to identify opportunities for improvement and automation Participate in code reviews to uphold code quality and share knowledge across the team Produce technical specs, runbooks, and documentation covering requirements, security, and privacy Share knowledge and support team growth through onboarding materials, brown bags, tech talks, and engineering best practices Operations &amp; Quality Rotate on-call, monitoring deployed code for stability and performance, proactively fixing bugs, and keeping dashboards and alerts up to date Support and escalate production incidents a",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-18T11:32:08-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "scale",
-              "performance"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 6.0 / 6.0 = 100%"
-          }
-        },
-        {
-          "title": "Android Software Engineer, Lyft Urban Solutions",
-          "location": "Montreal, Canada",
-          "url": "https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002",
-          "jd": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft Urban Solutions powers the bike-sharing and scooter-sharing systems that move millions of people in over 60 cities worldwide. We built North America's first automated bike-share system and continue to lead the micromobility revolution. Our systems operate globally - from Citi Bike in New York to BIXI in Montreal, Divvy in Chicago, Capital Bikeshare in DC, and iconic systems in Austin, Barcelona, Bogota, Boston, Buenos Aires, Columbus, Detroit, Dubai, London, Madrid, Mexico City, Monaco, Pittsburgh, Portland, Rio de Janeiro, San Francisco, Toronto, and beyond. We're not just technology providers - we operate these systems, building the software, hardware, and operations that make urban micromobility work at scale. Ready to shape how millions of people move through their cities every day? We're looking for an Android Software Engineer to join the Rider Experience team within Lyft Urban Solutions. Your work will directly power the digital experiences behind our bike-share and scooter-share platforms. You'll build the backend systems that make membership programs, rider features, and real-time experiences feel seamless and fast. We're moving quickly on this hire; the team has ambitious goals for 2026 and needs strong engineers who are ready to ship. Our engineers are sharp, pragmatic problem-solvers who move fast and deploy to production continuously. Responsibilities: Engineering &amp; Delivery Design, develop, deploy, monitor, operate, and maintain elements of our Rider experience, owning components end to end Write reliable, performant, and maintainable code, with comprehensive test coverage Reduce technical debt and contribute to ongoing improvements in tooling and code structure Analyze internal systems and processes to identify opportunities for improvement and automation Participate in code reviews to uphold code quality and share knowledge across the team Produce technical specs, runbooks, and documentation covering requirements, security, and privacy Share knowledge and support team growth through onboarding materials, brown bags, tech talks, and engineering best practices Operations &amp; Quality Rotate on-call, monitoring deployed code for stability and performance, proactively fixing bugs, and keeping dashboards and alerts up to date Support and escalate production incidents as",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-18T11:33:22-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "scale",
-              "performance"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 6.0 / 6.0 = 100%"
-          }
-        },
-        {
-          "title": "D\u00e9veloppeur(se) Logiciel Android, Lyft Solutions Urbaines",
-          "location": "Montreal, Canada",
-          "url": "https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002",
-          "jd": "Chez Lyft, notre mission est de servir et de connecter. Nous nous effor\u00e7ons d'y parvenir en cultivant un environnement de travail inclusif o\u00f9 chaque membre de l'\u00e9quipe a sa place et peut s'\u00e9panouir. Lyft Urban Solutions g\u00e8re les syst\u00e8mes de v\u00e9los et de trottinettes en libre-service qui transportent des millions de personnes dans plus de 60 villes \u00e0 travers le monde. Nous avons cr\u00e9\u00e9 le premier syst\u00e8me de v\u00e9los en libre-service automatis\u00e9 d'Am\u00e9rique du Nord et restons \u00e0 la pointe de la r\u00e9volution de la micromobilit\u00e9. Nos syst\u00e8mes sont pr\u00e9sents partout dans le monde : de Citi Bike \u00e0 New York \u00e0 BIXI \u00e0 Montr\u00e9al, en passant par Divvy \u00e0 Chicago, Capital Bikeshare \u00e0 Washington D.C., et des syst\u00e8mes embl\u00e9matiques \u00e0 Austin, Barcelone, Bogota, Boston, Buenos Aires, Columbus, Detroit, Duba\u00ef, Londres, Madrid, Mexico, Monaco, Pittsburgh, Portland, Rio de Janeiro, San Francisco, Toronto et bien d'autres villes. Nous ne sommes pas de simples fournisseurs de technologies : nous exploitons ces syst\u00e8mes, en d\u00e9veloppant les logiciels, le mat\u00e9riel et les op\u00e9rations qui permettent \u00e0 la micromobilit\u00e9 urbaine de fonctionner \u00e0 grande \u00e9chelle. Envie de contribuer \u00e0 fa\u00e7onner le quotidien de millions de personnes dans leurs villes ? Nous recherchons un(e) D\u00e9veloppeur(se) logiciel Android pour rejoindre l'\u00e9quipe Exp\u00e9rience utilisateur au sein de Lyft Urban Solutions. Votre travail contribuera directement \u00e0 l'exp\u00e9rience num\u00e9rique de nos plateformes de v\u00e9los et de trottinettes en libre-service. Vous d\u00e9velopperez les syst\u00e8mes backend qui garantissent une exp\u00e9rience fluide et rapide pour les programmes d'abonnement, les fonctionnalit\u00e9s destin\u00e9es aux utilisateurs et les interactions en temps r\u00e9el. Ce recrutement est urgent ; l'\u00e9quipe a des objectifs ambitieux pour 2026 et recherche des ing\u00e9nieurs comp\u00e9tents, op\u00e9rationnels imm\u00e9diatement. Nos D\u00e9veloppeur(se)s sont des personnes brillantes, pragmatiques et capables de r\u00e9soudre les probl\u00e8mes rapidement, assurant ainsi un d\u00e9ploiement continu en production. Responsabilit\u00e9s: D\u00e9veloppement et livraison Concevoir, d\u00e9velopper, d\u00e9ployer, superviser, exploiter et maintenir les \u00e9l\u00e9ments de l'exp\u00e9rience utilisateur, en prenant en charge l'int\u00e9gralit\u00e9 du processus. \u00c9crire du code fiable, performant et maintenable, avec une couverture de tests compl\u00e8te. R\u00e9duire la dette technique et contribuer \u00e0 l'am\u00e9lioration continue des outils et de la structure du code. Analyser les syst\u00e8mes et processus internes afin d'identifier les opportunit\u00e9s d'am\u00e9lioration et d'",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-18T11:32:09-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 4.0 / 4.0 = 100%"
-          }
-        },
-        {
-          "title": "Ing\u00e9nieur Logiciel Android, Lyft Solutions Urbaines",
-          "location": "Montreal, Canada",
-          "url": "https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002",
-          "jd": "Chez Lyft, notre mission est de servir et de connecter. Nous nous effor\u00e7ons d'y parvenir en cultivant un environnement de travail inclusif o\u00f9 chaque membre de l'\u00e9quipe a sa place et peut s'\u00e9panouir. Lyft Urban Solutions g\u00e8re les syst\u00e8mes de v\u00e9los et de trottinettes en libre-service qui transportent des millions de personnes dans plus de 60 villes \u00e0 travers le monde. Nous avons cr\u00e9\u00e9 le premier syst\u00e8me de v\u00e9los en libre-service automatis\u00e9 d'Am\u00e9rique du Nord et restons \u00e0 la pointe de la r\u00e9volution de la micromobilit\u00e9. Nos syst\u00e8mes sont pr\u00e9sents partout dans le monde : de Citi Bike \u00e0 New York \u00e0 BIXI \u00e0 Montr\u00e9al, en passant par Divvy \u00e0 Chicago, Capital Bikeshare \u00e0 Washington D.C., et des syst\u00e8mes embl\u00e9matiques \u00e0 Austin, Barcelone, Bogota, Boston, Buenos Aires, Columbus, Detroit, Duba\u00ef, Londres, Madrid, Mexico, Monaco, Pittsburgh, Portland, Rio de Janeiro, San Francisco, Toronto et bien d'autres villes. Nous ne sommes pas de simples fournisseurs de technologies : nous exploitons ces syst\u00e8mes, en d\u00e9veloppant les logiciels, le mat\u00e9riel et les op\u00e9rations qui permettent \u00e0 la micromobilit\u00e9 urbaine de fonctionner \u00e0 grande \u00e9chelle. Envie de contribuer \u00e0 fa\u00e7onner le quotidien de millions de personnes dans leurs villes ? Nous recherchons un(e) ing\u00e9nieur(e) logiciel Android pour rejoindre l'\u00e9quipe Exp\u00e9rience utilisateur au sein de Lyft Urban Solutions. Votre travail contribuera directement \u00e0 l'exp\u00e9rience num\u00e9rique de nos plateformes de v\u00e9los et de trottinettes en libre-service. Vous d\u00e9velopperez les syst\u00e8mes backend qui garantissent une exp\u00e9rience fluide et rapide pour les programmes d'abonnement, les fonctionnalit\u00e9s destin\u00e9es aux utilisateurs et les interactions en temps r\u00e9el. Ce recrutement est urgent ; l'\u00e9quipe a des objectifs ambitieux pour 2026 et recherche des ing\u00e9nieurs comp\u00e9tents, op\u00e9rationnels imm\u00e9diatement. Nos ing\u00e9nieurs sont des personnes brillantes, pragmatiques et capables de r\u00e9soudre les probl\u00e8mes rapidement, assurant ainsi un d\u00e9ploiement continu en production. Responsabilit\u00e9s: Ing\u00e9nierie et livraison Concevoir, d\u00e9velopper, d\u00e9ployer, superviser, exploiter et maintenir les \u00e9l\u00e9ments de l'exp\u00e9rience utilisateur, en prenant en charge l'int\u00e9gralit\u00e9 du processus. \u00c9crire du code fiable, performant et maintenable, avec une couverture de tests compl\u00e8te. R\u00e9duire la dette technique et contribuer \u00e0 l'am\u00e9lioration continue des outils et de la structure du code. Analyser les syst\u00e8mes et processus internes afin d'identifier les opportunit\u00e9s d'am\u00e9lioration et d'automatisati",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-10T10:52:40-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 4.0 / 4.0 = 100%"
-          }
-        }
-      ],
-      "perm_count": 460,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Notion Labs Inc",
-      "jobs": [
-        {
-          "title": "Software Engineer, Mobile Core (Android)",
-          "location": "San Francisco, California",
-          "url": "https://jobs.ashbyhq.com/notion/d82a0b31-59b8-4699-ae8d-6fb3fe47518c",
-          "jd": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn\u2019t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business\u2019s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life\u2019s work. About the Role Notion is building the operating system for knowledge work, and we want people to be able to do substantive knowledge work from their phone . A great native app is what makes that possible. On Android, that means Notion should feel like it was built for the platform: fast to open, smooth to scroll, and reliable offline or on a spotty connection. We\u2019re investing in a more native foundation for how people read, write, and edit in Notion. That lets users capture ideas in the moment, find answers across their workspace, manage tasks and projects, and work with teammates, with the speed, polish, and dependability people expect from the best apps on their phone. As an Android engineer, you\u2019ll help build that native foundation, from how pages render and how people write and edit, to the navigation and app chrome people use every day, like Home, Search, and Inbox, along with the shared frameworks the rest of the app is built on. You\u2019ll work across the Android stack, with chances to dig into our shared Rust layer and the AI tools we use for mobile development. Along the way, you\u2019ll pair with experienced product and mobile AI engineers to find what slows the team down, try new Android capabilities, and help decide what ships in the app. This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We\u2019re looking for someone who\u2019s excited to work alongside the team during those days. What You'll Achieve Ship the core Notion experience on Android: Build and polish the surfaces p",
-          "ats": "ashby",
-          "posted_at": "2026-10-01T18:43:46.346+00:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "navigation",
-              "ai"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 5.5 / 5.5 = 100%"
-          }
-        }
-      ],
-      "perm_count": 120,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Asana Inc",
-      "jobs": [
-        {
-          "title": "Software Engineer, Android",
-          "location": "Warsaw",
-          "url": "https://www.asana.com/jobs/apply/8370078?gh_jid=8370078",
-          "jd": "The Mobile team\u2019s mission is to enable teams to work together effortlessly - even when they are away from their desktops. We partner closely with Product Designers, PMs, and other product engineering teams to continuously improve the Asana experience for our customers on-the-go. We work hard to maintain a codebase and a culture that is a joy to work in by combining tried and true mobile best practices with many of the innovative opportunities that our in-house frameworks provide, along with AI-assisted development tools that are part of how we build every day. Software Engineers at Asana are quickly trusted to own major parts of both the codebase and our processes through the Areas of Responsibility system. We expect you to thrive in defining and solving problems, with mutual support from your peers. This role is based in our Warsaw office with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to work from home on Wednesdays. Working from home on Fridays depends on the type of work you do, and your recruiter can share more about the in-office requirements. Our employees in Poland are employed under a contract of employment. What you\u2019ll achieve Build and ship high-quality features for our global Android user base in collaboration with Product and Design partners. Contribute to and help grow Asana's Android community by sharing knowledge and best practices across teams. Make improvements, and advocate for code quality, test coverage, addressing technical debt, and user experience. Craft well-documented, well-structured, and well-tested code. Help others on the team improve by providing thoughtful feedback in code/design reviews, and mentoring others in areas you are knowledgeable in. Enable Asana\u2019s Mobile teams to leverage the latest practices, tooling and SDKs, including AI-assisted development and agentic workflows. Contribute to Asana-wide cross-platform feature launches. Own and contribute to AoRs (Areas of Responsibility). &nbsp;About you 3+ years of experience developing, releasing, and maintaining high-quality Android applications. Ideally using Kotlin. Aware of the latest developments in the Android ecosystem, including AI tooling for Android development. Curious about AI-assisted development and comfortable using AI coding tools, while keeping a high bar for the code you ship and review. Committed to leave code better than you found it. Passion for crafting a delightful end-",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-16T08:30:42-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "ai"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 8.5 / 8.5 = 100%"
-          }
-        }
-      ],
-      "perm_count": 100,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Pure Storage",
-      "jobs": [
-        {
-          "title": "Sr. Java/Kotlin Software Engineer, Everpure Resilience",
-          "location": "Prague, Czech Republic",
-          "url": "https://job-boards.greenhouse.io/purestorage/jobs/8402163",
-          "jd": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. THE ROLE This role is for an individual contributor joining one of our five Everpure Resilience engineering teams within the Data &amp; Digital Experience (DDX) organization. The product has been running for 3 years and operates like a startup within DDX. The teams are primarily composed of senior-level engineers who take full ownership of their workstreams - from early requirements definition (in close collaboration with Product Managers) to final delivery. Strong communication and collaboration skills are essential, as engineers work autonomously in a highly cross-functional environment. WHAT YOU'LL DO Architect &amp; Deliver: Own the end-to-end design, development, and operation of high-throughput data processing services between edge devices and the Everpure cloud platform. Product Collaboration: Partner with Product Managers to translate complex requirements into scalable, resilient system architecture from concept to production. Performance &amp; Scale: Drive continuous system improvements\u2014experimenting with new tech to boost performance, security, and cost-efficiency for real-time data flows. Ship Fast &amp; Safely: Utilize pragmatic testing, robust CI/CD, and automation to maintain high deployment velocity without sacrificing stability. System Integration: Lead the resolution of complex interoperability challenges between new and legacy components to ensure high availability across all regions. WHAT YOU BRING Distributed Systems: Proven track record of architecting, building, and testing components within large-scale distributed environments. Backend Expertise: Proficiency in Java or Kotlin with a focus on writing high-performance, secure, and maintainable code. Core Fundamentals: Strong understanding of distributed systems principles, Linux environments, and basic networking. Cloud &amp; Containers: Hands-on experience with major cloud platforms (AWS, Azure, or GCP) and Kubernetes. Team Mindset: Collabor",
-          "ats": "greenhouse",
-          "posted_at": "2026-11-19T10:03:21-05:00",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "kotlin",
-              "java",
-              "ci/cd",
               "scale",
               "performance",
               "ai"
             ],
-            "missing": [],
+            "missing": [
+              "analytics"
+            ],
             "penalties": [],
             "bonuses": [],
-            "calc": "Skill match: 9.5 / 9.5 = 100%"
+            "calc": "Skill match: 26.0 / 27.0 = 96%"
           }
-        }
-      ],
-      "perm_count": 90,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Gusto Inc",
-      "jobs": [
+        },
         {
-          "title": "Staff Product Mobile Engineer, Business Money",
-          "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-          "url": "https://job-boards.greenhouse.io/gusto/jobs/8192093",
-          "jd": "&nbsp; About Gusto At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff \u2014 payroll, health insurance, 401(k)s, and HR \u2014 so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve. All full-time employees receive competitive base pay, benefits, and equity (RSUs) \u2014 because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy . AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process. About the Role: As a Staff Product Mobile Engineer, you will play a key role in architecting and building user-facing mobile experiences that evolve Gusto\u2019s personal finance platform. Operating across native iOS and Android environments , you will leverage modern declarative frameworks (SwiftUI and Jetpack Compose), a shared GraphQL API layer, and AI-native workflows to deliver seamless end-to-end features. Your work will focus on improving financial tools for everyday employees, helping them reduce financial stress, build healthy money habits, and gain greater control over their paychecks. You will collaborate with a talented cross-functional team, contributing technical leadership throughout the product development lifecycle\u2014from ideation and architecture to release and long-term scaling. About the Team: The Consumer Money team is on a mission to help employees achieve financial peace of mind by bridging employment and personal finances. The team's product suite gives workers complete control over their money\u2014including on-demand pay, high-yield cash accounts, and automated savings\u2014all anchored to the paycheck relationship Gusto uniquely powers. Operating as one of the fastest-growing engines within Gusto Money, the team builds at a fast, startup-like pace. Beyond scaling core worker-facing products, the team is actively incubating 0-to-1 foundational technologies to power Gusto\u2019s broader financial platform vision. Handling people\u2019s livelihoods in a regulated banking space requires combining rapid innovation with deep technical rigor, system reliabi",
+          "title": "Mobile Android Engineer",
+          "location": "New York City, NY",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+          "jd": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. MOBILE ANDROID ENGINEER We're seeking an exceptional Android engineer to join a small, high-impact team dedicated to creating the world's most valuable AI application, judged by the impact it delivers to users. You'll shape cutting-edge mobile experiences, blending technical mastery with a keen product sense to deliver brilliance that resonates with users. You will work on the most critical product or technical challenge at any given time. RESPONSIBILITIES: Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, iOS, and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app BASIC QUALIFICATIONS: Experience with Kotlin, Jetpack Compose, Coroutines and Flow PREFERRED SKILLS AND EXPERIENCE: Very strong product sense \u2013 you spot problems in a live product and turn them into solutions that move the business forward A proven track record of delivering projects in production apps Deep expertise in the Android stack and tooling (Android Studio, Gradle, etc.) Experience beyond Android, such as iOS, web or backend development Understands analytics and data, and uses metrics to measure impact and guide product decisions Solid understanding of the Android platform: its strengths, limitations and trade-offs Experience working on large-scale production apps with millions of daily active users Strong ownership. You take problems from idea to release and see them through Works autonomously and knows when to pull others in Clear communicator who can explain trade-offs and decisions to engineers, designers and product partners High craft bar \u2013 builds intuitive, delightful user experiences and optimizes for performance, stability and reliability COMPENSATION AND BENEFITS: $140,000 - $225,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;",
           "ats": "greenhouse",
-          "posted_at": "2026-11-23T12:22:45-05:00",
-          "match": 85,
+          "pay": "$140k-$225k",
+          "posted_at": "2026-11-30T18:09:10-05:00",
+          "match": 96,
           "match_reasons": {
             "matched": [
               "android",
+              "kotlin",
               "jetpack compose",
               "compose",
+              "android studio",
+              "coroutines",
+              "flow",
+              "gradle",
+              "scale",
+              "performance",
               "ai"
             ],
             "missing": [
-              "lifecycle",
-              "consumer"
+              "analytics"
             ],
             "penalties": [],
             "bonuses": [],
-            "calc": "Skill match: 11.5 / 13.5 = 85%"
+            "calc": "Skill match: 26.0 / 27.0 = 96%"
+          }
+        },
+        {
+          "title": "Sr. Mobile Android Engineer",
+          "location": "New York City, NY",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
+          "jd": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. SR. MOBILE ANDROID ENGINEER We're seeking an exceptional Android engineer to join a small, high-impact team dedicated to creating the world's most valuable AI application, judged by the impact it delivers to users. You'll shape cutting-edge mobile experiences, blending technical mastery with a keen product sense to deliver brilliance that resonates with users. You will work on the most critical product or technical challenge at any given time. RESPONSIBILITIES: Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, iOS, and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app BASIC QUALIFICATIONS: 5+ years of experience with Kotlin, Jetpack Compose, Coroutines and Flow PREFERRED SKILLS AND EXPERIENCE: Very strong product sense \u2013 you spot problems in a live product and turn them into solutions that move the business forward A proven track record of delivering projects in production apps Deep expertise in the Android stack and tooling (Android Studio, Gradle, etc.) Experience beyond Android, such as iOS, web or backend development Understands analytics and data, and uses metrics to measure impact and guide product decisions Solid understanding of the Android platform: its strengths, limitations and trade-offs Experience working on large-scale production apps with millions of daily active users Strong ownership. You take problems from idea to release and see them through Works autonomously and knows when to pull others in Clear communicator who can explain trade-offs and decisions to engineers, designers and product partners High craft bar \u2013 builds intuitive, delightful user experiences and optimizes for performance, stability and reliability COMPENSATION AND BENEFITS: $180,000 - $330,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;",
+          "ats": "greenhouse",
+          "pay": "$180k-$330k",
+          "posted_at": "2026-11-30T14:13:27-05:00",
+          "match": 96,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "android studio",
+              "coroutines",
+              "flow",
+              "gradle",
+              "scale",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "analytics"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 26.0 / 27.0 = 96%"
+          }
+        },
+        {
+          "title": "Sr. Mobile Android Engineer",
+          "location": "Palo Alto, CA",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002",
+          "jd": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next. SR. MOBILE ANDROID ENGINEER We're seeking an exceptional Android engineer to join a small, high-impact team dedicated to creating the world's most valuable AI application, judged by the impact it delivers to users. You'll shape cutting-edge mobile experiences, blending technical mastery with a keen product sense to deliver brilliance that resonates with users. You will work on the most critical product or technical challenge at any given time. RESPONSIBILITIES: Craft delightful, intuitive user experiences that redefine how people interact with the app Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless Build blazing-fast, highly performant systems where every millisecond counts Drive technical and product decisions, collaborating with designers, backend, iOS, and web engineers Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app BASIC QUALIFICATIONS: 5+ years of experience with Kotlin, Jetpack Compose, Coroutines and Flow PREFERRED SKILLS AND EXPERIENCE: Very strong product sense \u2013 you spot problems in a live product and turn them into solutions that move the business forward A proven track record of delivering projects in production apps Deep expertise in the Android stack and tooling (Android Studio, Gradle, etc.) Experience beyond Android, such as iOS, web or backend development Understands analytics and data, and uses metrics to measure impact and guide product decisions Solid understanding of the Android platform: its strengths, limitations and trade-offs Experience working on large-scale production apps with millions of daily active users Strong ownership. You take problems from idea to release and see them through Works autonomously and knows when to pull others in Clear communicator who can explain trade-offs and decisions to engineers, designers and product partners High craft bar \u2013 builds intuitive, delightful user experiences and optimizes for performance, stability and reliability COMPENSATION AND BENEFITS: $180,000 - $330,000 USD Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;",
+          "ats": "greenhouse",
+          "pay": "$180k-$330k",
+          "posted_at": "2026-11-30T14:13:26-05:00",
+          "match": 96,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "android studio",
+              "coroutines",
+              "flow",
+              "gradle",
+              "scale",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "analytics"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 26.0 / 27.0 = 96%"
           }
         }
       ],
-      "perm_count": 80,
+      "perm_count": 180,
       "fy": "2024",
       "day_one": false,
       "day_one_notes": "",
@@ -1186,6 +590,16 @@
       "company": "Dell Technologies",
       "jobs": [],
       "perm_count": 500,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Lyft Inc",
+      "jobs": [],
+      "perm_count": 460,
       "fy": "2024",
       "day_one": false,
       "day_one_notes": "",
@@ -1453,6 +867,16 @@
       "avoid": false
     },
     {
+      "company": "Robinhood Markets Inc",
+      "jobs": [],
+      "perm_count": 190,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Figma Inc",
       "jobs": [],
       "perm_count": 180,
@@ -1504,16 +928,6 @@
     },
     {
       "company": "Wayfair LLC",
-      "jobs": [],
-      "perm_count": 180,
-      "fy": "2024",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "SpaceX",
       "jobs": [],
       "perm_count": 180,
       "fy": "2024",
@@ -1703,6 +1117,16 @@
       "avoid": false
     },
     {
+      "company": "Notion Labs Inc",
+      "jobs": [],
+      "perm_count": 120,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Paramount Global",
       "jobs": [],
       "perm_count": 120,
@@ -1753,6 +1177,16 @@
       "avoid": false
     },
     {
+      "company": "Asana Inc",
+      "jobs": [],
+      "perm_count": 100,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Chewy Inc",
       "jobs": [],
       "perm_count": 100,
@@ -1766,6 +1200,16 @@
       "company": "Chime",
       "jobs": [],
       "perm_count": 100,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Pure Storage",
+      "jobs": [],
+      "perm_count": 90,
       "fy": "2024",
       "day_one": false,
       "day_one_notes": "",
@@ -1824,6 +1268,16 @@
     },
     {
       "company": "Ramp Business",
+      "jobs": [],
+      "perm_count": 80,
+      "fy": "2024",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Gusto Inc",
       "jobs": [],
       "perm_count": 80,
       "fy": "2024",
