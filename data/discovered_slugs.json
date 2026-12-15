@@ -131,11 +131,6 @@
       "slug": "roblox"
     },
     {
-      "company": "Spotify USA Inc",
-      "ats": "lever",
-      "slug": "spotify"
-    },
-    {
       "company": "Disney Streaming",
       "ats": "greenhouse",
       "slug": "disney"
@@ -174,6 +169,11 @@
       "company": "Gusto Inc",
       "ats": "greenhouse",
       "slug": "gusto"
+    },
+    {
+      "company": "ServiceTitan",
+      "ats": "ashby",
+      "slug": "servicetitan"
     },
     {
       "company": "Samsara Inc",
