@@ -1,15 +1,106 @@
 {
-  "generated_at": "2026-12-24T18:46:27.668212Z",
+  "generated_at": "2026-12-25T00:16:30.739493Z",
   "has_resume": true,
   "stats": {
-    "companies": 164,
-    "hiring": 55,
+    "companies": 173,
+    "hiring": 64,
     "sponsors": 117,
     "day_one": 20,
     "avoid": 0,
-    "open_roles": 81
+    "open_roles": 92
   },
   "companies": [
+    {
+      "company": "Snap Inc",
+      "jobs": [
+        {
+          "title": "Software Engineer, Android, Level 4",
+          "location": "New York, NY, USA",
+          "url": "https://www.linkedin.com/jobs/view/4475060201",
+          "jd": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together.\n  \n  \nThe Company operates Snapchat, a visual messaging app that enhances your relationships with friends, family, and the world, and Specs Inc., a wholly-owned subsidiary dedicated to making computing more human, in addition to Bitmoji, Saturn, and other digital services.\n  \n  \nSnap Engineering teams build fun and technically sophisticated products that reach hundreds of millions of Snapchatters around the world, every day. We\u2019re deeply committed to the well-being of everyone in our global community, which is why our values are at the root of everything we do. We move fast, with precision, and always execute with privacy at the forefront.\n  \n  \nWe\u2019re looking for an Android Engineer to join Snap Inc!\n  \n  \nWhat you\u2019ll do:\n  \n  \n\n* Push the limits of mobile devices and build great user experiences\n* Build smooth, stable, and fun products\n* Develop features from design through implementation and launch\n* Evaluate technical tradeoffs of every decision and work with design on the best UI and infrastructure practices\n* Perform code reviews that guarantee code quality\n* Utilize AI tools and high velocity engineering workflows to design and ship scalable services while upholding rigorous standards for code correctness, security, and production ready quality code\n\nKnowledge, Skills & Abilities:\n  \n  \n\n* Ability to use Kotlin, Java, RxJava, Dagger, and other great tools to build smooth, stable, and fun products\n* Able to prioritize duties and work well on your own\n* Proficiency in, or a strong aptitude for, leveraging AI tools to streamline development, paired with the critical judgment to audit generated output for architectural integrity, performance bottlenecks, and security risks.\n* Adaptability in learning and applying evolving AI systems and tools to remain at the forefront of engineering trends and modern development practices\n\nMinimum Qualifications:\n  \n  \n\n* Bachelor's Degree in a relevant technical field such as computer science or equivalent years of practical work experience\n* 2+ years of post-Bachelor\u2019s software development experience; or Master\u2019s degree in a technical field + 1+ year of post-grad software development experience; or PhD in a relevant technical field\n* Experience with Android application development\n\nPreferred Qualifications:\n  \n  \n\n* Experience working with large-scale customer-facing mobile application\n\nIf you have a disability or special need that requires accommodation, please provide us some information.\n  \n  \n\"Default Together\" Policy at Snap: At Snap Inc. we believe that being together in person helps us build our culture faster, reinforce our values, and serve our community, customers and partners better through dynamic collaboration. To reflect this, we practice a \u201cdefault together\u201d approach and expect our team members to work in an office 4+ days per week.\n  \n  \nAt Snap, we believe that having a team of diverse backgrounds and voices working together will enable us to create innovative products that improve the way people live and communicate. Snap is proud to be an equal opportunity employer, and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, pregnancy, childbirth and breastfeeding, age, sexual orientation, military or veteran status, or any other protected classification, in accordance with applicable federal, state, and local laws. EOE, including disability/vets.\n  \n  \nWe are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, where applicable).\n  \n  \nOur Benefits: Snap Inc. is its own community, so we\u2019ve got your back! We do our best to make sure you and your loved ones have everything you need to be happy and healthy, on your own terms. Our benefits are built around your needs and include paid parental leave, comprehensive medical coverage, emotional and mental health support programs, and compensation packages that let you share in Snap\u2019s long-term success!\n  \n  \n**Compensation**\nIn the United States, work locations are assigned a pay zone which determines the salary range for the position. The successful candidate\u2019s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. The starting pay may be negotiable within the salary range for the position. These pay zones may be modified in the future.\n  \n  \nZone A (CA, WA, NYC):\n  \n  \nThe base salary range for this position is $157,000-$235,000 annually.\n  \n  \nZone B:\n  \n  \nThe base salary range for this position is $149,000-$223,000 annually.\n  \n  \nZone C:\n  \n  \nThe base salary range for this position is $133,000-$200,000 annually.\n  \n  \nThis position is eligible for equity in the form of RSUs.\n  \n  \nIf you believe this job description is missing required pay transparency information, please submit a report through this form:\n**Job Description Pay Range Disclosure**\n**.**",
+          "ats": "linkedin",
+          "pay": "$157k-$235k",
+          "posted_at": "2026-12-06",
+          "match": 77,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "java",
+              "scale",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "dagger",
+              "rxjava"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 12.0 / 15.5 = 77%"
+          }
+        },
+        {
+          "title": "Software Engineer, Android, Level 5",
+          "location": "Bellevue, WA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4475064071",
+          "jd": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together.\n  \n  \nThe Company operates Snapchat, a visual messaging app that enhances your relationships with friends, family, and the world, and Specs Inc., a wholly-owned subsidiary dedicated to making computing more human, in addition to Bitmoji, Saturn, and other digital services.\n  \n  \nSnap Engineering teams build fun and technically sophisticated products that reach hundreds of millions of Snapchatters around the world, every day. We\u2019re deeply committed to the well-being of everyone in our global community, which is why our values are at the root of everything we do. We move fast, with precision, and always execute with privacy at the forefront.\n  \n  \nWe\u2019re looking for an Android Engineer to join Snap Inc!\n  \n  \nWhat you\u2019ll do:\n  \n  \n\n* Push the limits of mobile devices and create great user experiences\n* Build smooth, stable, and fun products\n* Develop features from design through implementation and launch\n* Evaluate technical tradeoffs of every decision and work with design on the best UI and infrastructure practices\n* Perform code reviews that guarantee code quality\n* Utilize AI tools and high velocity engineering workflows to design and ship scalable services while upholding rigorous standards for code correctness, security, and production ready quality code\n\nKnowledge, Skills & Abilities:\n  \n  \n\n* Use Kotlin, Java, RxJava, Dagger, and other great tools to build smooth, stable, and fun products\n* Support features from design through implementation and launch\n* Proficiency in, or a strong aptitude for, leveraging AI tools to streamline development, paired with the critical judgment to audit generated output for architectural integrity, performance bottlenecks, and security risks.\n* Adaptability in learning and applying evolving AI systems and tools to remain at the forefront of engineering trends and modern development practices\n\nMinimum Qualifications:\n  \n  \n\n* Bachelor's Degree in a relevant technical field such as computer science or equivalent years of practical work experience\n* 6+ years of post-Bachelor\u2019s software development experience; or Master\u2019s degree in a technical field + 5+ year of post-grad software development experience; or PhD in a relevant technical field+ 2 years of post-grad software development experience; or PhD in a relevant technical field\n* Experience with Android application development\n\nPreferred Qualifications:\n  \n  \n\n* Kotlin and Android expertise\n\nIf you have a disability or special need that requires accommodation, please provide us some information.\n  \n  \n\"Default Together\" Policy at Snap: At Snap Inc. we believe that being together in person helps us build our culture faster, reinforce our values, and serve our community, customers and partners better through dynamic collaboration. To reflect this, we practice a \u201cdefault together\u201d approach and expect our team members to work in an office 4+ days per week.\n  \n  \nAt Snap, we believe that having a team of diverse backgrounds and voices working together will enable us to create innovative products that improve the way people live and communicate. Snap is proud to be an equal opportunity employer, and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, pregnancy, childbirth and breastfeeding, age, sexual orientation, military or veteran status, or any other protected classification, in accordance with applicable federal, state, and local laws. EOE, including disability/vets.\n  \n  \nWe are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, where applicable).\n  \n  \nOur Benefits: Snap Inc. is its own community, so we\u2019ve got your back! We do our best to make sure you and your loved ones have everything you need to be happy and healthy, on your own terms. Our benefits are built around your needs and include paid parental leave, comprehensive medical coverage, emotional and mental health support programs, and compensation packages that let you share in Snap\u2019s long-term success!\n  \n  \n**Compensation**\nIn the United States, work locations are assigned a pay zone which determines the salary range for the position. The successful candidate\u2019s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. The starting pay may be negotiable within the salary range for the position. These pay zones may be modified in the future.\n  \n  \nZone A (CA, WA, NYC):\n  \n  \nThe base salary range for this position is $209,000-$313,000 annually.\n  \n  \nZone B:\n  \n  \nThe base salary range for this position is $199,000-$297,000 annually.\n  \n  \nZone C:\n  \n  \nThe base salary range for this position is $178,000-$266,000 annually.\n  \n  \nThis position is eligible for equity in the form of RSUs.\n  \n  \nIf you believe this job description is missing required pay transparency information, please submit a report through this form:\n**Job Description Pay Range Disclosure**\n**.**",
+          "ats": "linkedin",
+          "pay": "$209k-$313k",
+          "posted_at": "2026-12-06",
+          "match": 76,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "java",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "dagger",
+              "rxjava"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 11.0 / 14.5 = 76%"
+          }
+        },
+        {
+          "title": "Software Engineer, Android, Level 4",
+          "location": "Bellevue, WA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4475045843",
+          "jd": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together.\n  \n  \nThe Company operates Snapchat, a visual messaging app that enhances your relationships with friends, family, and the world, and Specs Inc., a wholly-owned subsidiary dedicated to making computing more human, in addition to Bitmoji, Saturn, and other digital services.\n  \n  \nSnap Engineering teams build fun and technically sophisticated products that reach hundreds of millions of Snapchatters around the world, every day. We\u2019re deeply committed to the well-being of everyone in our global community, which is why our values are at the root of everything we do. We move fast, with precision, and always execute with privacy at the forefront.\n  \n  \nWe\u2019re looking for an Android Engineer to join Snap Inc!\n  \n  \nWhat you\u2019ll do:\n  \n  \n\n* Push the limits of mobile devices and build great user experiences\n* Build smooth, stable, and fun products\n* Develop features from design through implementation and launch\n* Evaluate technical tradeoffs of every decision and work with design on the best UI and infrastructure practices\n* Perform code reviews that guarantee code quality\n* Utilize AI tools and high velocity engineering workflows to design and ship scalable services while upholding rigorous standards for code correctness, security, and production ready quality code\n\nKnowledge, Skills & Abilities:\n  \n  \n\n* Ability to use Kotlin, Java, RxJava, Dagger, and other great tools to build smooth, stable, and fun products\n* Able to prioritize duties and work well on your own\n* Proficiency in, or a strong aptitude for, leveraging AI tools to streamline development, paired with the critical judgment to audit generated output for architectural integrity, performance bottlenecks, and security risks.\n* Adaptability in learning and applying evolving AI systems and tools to remain at the forefront of engineering trends and modern development practices\n\nMinimum Qualifications:\n  \n  \n\n* Bachelor's Degree in a relevant technical field such as computer science or equivalent years of practical work experience\n* 2+ years of post-Bachelor\u2019s software development experience; or Master\u2019s degree in a technical field + 1+ year of post-grad software development experience; or PhD in a relevant technical field\n* Experience with Android application development\n\nPreferred Qualifications:\n  \n  \n\n* Experience working with large-scale customer-facing mobile application\n\nIf you have a disability or special need that requires accommodation, please provide us some information.\n  \n  \n\"Default Together\" Policy at Snap: At Snap Inc. we believe that being together in person helps us build our culture faster, reinforce our values, and serve our community, customers and partners better through dynamic collaboration. To reflect this, we practice a \u201cdefault together\u201d approach and expect our team members to work in an office 4+ days per week.\n  \n  \nAt Snap, we believe that having a team of diverse backgrounds and voices working together will enable us to create innovative products that improve the way people live and communicate. Snap is proud to be an equal opportunity employer, and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, pregnancy, childbirth and breastfeeding, age, sexual orientation, military or veteran status, or any other protected classification, in accordance with applicable federal, state, and local laws. EOE, including disability/vets.\n  \n  \nWe are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, where applicable).\n  \n  \nOur Benefits: Snap Inc. is its own community, so we\u2019ve got your back! We do our best to make sure you and your loved ones have everything you need to be happy and healthy, on your own terms. Our benefits are built around your needs and include paid parental leave, comprehensive medical coverage, emotional and mental health support programs, and compensation packages that let you share in Snap\u2019s long-term success!\n  \n  \n**Compensation**\nIn the United States, work locations are assigned a pay zone which determines the salary range for the position. The successful candidate\u2019s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. The starting pay may be negotiable within the salary range for the position. These pay zones may be modified in the future.\n  \n  \nZone A (CA, WA, NYC):\n  \n  \nThe base salary range for this position is $157,000-$235,000 annually.\n  \n  \nZone B:\n  \n  \nThe base salary range for this position is $149,000-$223,000 annually.\n  \n  \nZone C:\n  \n  \nThe base salary range for this position is $133,000-$200,000 annually.\n  \n  \nThis position is eligible for equity in the form of RSUs.\n  \n  \nIf you believe this job description is missing required pay transparency information, please submit a report through this form:\n**Job Description Pay Range Disclosure**\n**.**",
+          "ats": "linkedin",
+          "pay": "$157k-$235k",
+          "posted_at": "2026-12-06",
+          "match": 77,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "java",
+              "scale",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "dagger",
+              "rxjava"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 12.0 / 15.5 = 77%"
+          }
+        }
+      ],
+      "perm_count": 650,
+      "fy": "2024",
+      "day_one": true,
+      "day_one_notes": "Day-one historically; reconfirm",
+      "layoffs": [],
+      "avoid": false
+    },
     {
       "company": "Stripe Inc",
       "jobs": [
@@ -37,8 +128,8 @@
         },
         {
           "title": "Android Engineer, Identity",
-          "location": "Seattle, WA, USA",
-          "url": "https://www.linkedin.com/jobs/view/4505998366",
+          "location": "New York, NY, USA",
+          "url": "https://www.linkedin.com/jobs/view/4506104241",
           "jd": "**Who We Are**\n**About Stripe**\nStripe is a financial infrastructure platform for businesses. Millions of companies from the world\u2019s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.\n  \n  \n**About The Team**\nBefore Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.\n  \n  \nIdentity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.\n  \n  \nThe Identity Product Experience team owns Stripe Identity\u2019s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe\u2019s backend systems.\n  \n  \nWhy Stripe Identity?\n  \n  \n\n* Build mobile experiences that help establish trust between businesses and their users.\n* Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.\n* Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.\n* Help shape the future of digital identity and make verification easier, safer, and more accessible.\n\nOur vision is to build the world\u2019s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.\n  \n  \nWe\u2019re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.\n  \n  \nJoin us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.\n  \n  \n**Responsibilities**\n**What you\u2019ll do**\nAs an Android engineer on the Identity team, you will:\n  \n  \n\n* Design, build, and maintain Stripe Identity\u2019s mobile SDKs and verification experiences across iOS, Android, and React Native.\n* Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.\n* Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.\n* Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.\n* Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility.\n* Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.\n* Partner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.\n* Work with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.\n* Help establish and evolve mobile-engineering practices across Identity and Stripe.\n* Operate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.\n\n**Who You Are**\nWe\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n  \n  \n**Minimum Requirements**\n\n* 3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.\n* Experience developing for at least one major mobile platform using technologies such as Kotlin or Java for Android.\n* Strong software-design fundamentals and experience creating maintainable APIs, components, or frameworks.\n* Experience delivering mobile functionality beyond an isolated UI layer for example, integrating with APIs and services, handling local state, or working with device capabilities.\n* Experience testing, debugging, monitoring, and improving mobile software in production.\n* Ability to collaborate effectively with engineering, product, design, and other technical and non-technical partners.\n* A demonstrated commitment to building high-quality user and developer experiences.\n\n**Preferred qualifications**\n\n* Experience building mobile SDKs, shared libraries, or developer-facing APIs used outside your immediate team.\n* Experience with both iOS and Android, or with cross-platform technologies such as React Native or Kotlin Multiplatform.\n* Experience with camera, image-processing, document-capture, biometrics, or other device-integrated mobile experiences.\n* Experience designing mobile software that handles sensitive data and applies security and privacy principles by default.\n* Familiarity with accessibility, internationalization, mobile performance, and unreliable network conditions.\n* Experience with mobile CI, automated testing, release automation, observability, or developer-productivity tooling.\n* Experience contributing to backend APIs or services that support mobile products.\n* Ability to sim",
           "ats": "linkedin",
           "pay": "$156k-$235k",
@@ -62,8 +153,8 @@
         },
         {
           "title": "Android Engineer, Identity",
-          "location": "New York, NY, USA",
-          "url": "https://www.linkedin.com/jobs/view/4506104241",
+          "location": "Seattle, WA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4505998366",
           "jd": "**Who We Are**\n**About Stripe**\nStripe is a financial infrastructure platform for businesses. Millions of companies from the world\u2019s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.\n  \n  \n**About The Team**\nBefore Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.\n  \n  \nIdentity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.\n  \n  \nThe Identity Product Experience team owns Stripe Identity\u2019s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe\u2019s backend systems.\n  \n  \nWhy Stripe Identity?\n  \n  \n\n* Build mobile experiences that help establish trust between businesses and their users.\n* Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.\n* Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.\n* Help shape the future of digital identity and make verification easier, safer, and more accessible.\n\nOur vision is to build the world\u2019s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.\n  \n  \nWe\u2019re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.\n  \n  \nJoin us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.\n  \n  \n**Responsibilities**\n**What you\u2019ll do**\nAs an Android engineer on the Identity team, you will:\n  \n  \n\n* Design, build, and maintain Stripe Identity\u2019s mobile SDKs and verification experiences across iOS, Android, and React Native.\n* Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.\n* Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.\n* Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.\n* Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility.\n* Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.\n* Partner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.\n* Work with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.\n* Help establish and evolve mobile-engineering practices across Identity and Stripe.\n* Operate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.\n\n**Who You Are**\nWe\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n  \n  \n**Minimum Requirements**\n\n* 3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.\n* Experience developing for at least one major mobile platform using technologies such as Kotlin or Java for Android.\n* Strong software-design fundamentals and experience creating maintainable APIs, components, or frameworks.\n* Experience delivering mobile functionality beyond an isolated UI layer for example, integrating with APIs and services, handling local state, or working with device capabilities.\n* Experience testing, debugging, monitoring, and improving mobile software in production.\n* Ability to collaborate effectively with engineering, product, design, and other technical and non-technical partners.\n* A demonstrated commitment to building high-quality user and developer experiences.\n\n**Preferred qualifications**\n\n* Experience building mobile SDKs, shared libraries, or developer-facing APIs used outside your immediate team.\n* Experience with both iOS and Android, or with cross-platform technologies such as React Native or Kotlin Multiplatform.\n* Experience with camera, image-processing, document-capture, biometrics, or other device-integrated mobile experiences.\n* Experience designing mobile software that handles sensitive data and applies security and privacy principles by default.\n* Familiarity with accessibility, internationalization, mobile performance, and unreliable network conditions.\n* Experience with mobile CI, automated testing, release automation, observability, or developer-productivity tooling.\n* Experience contributing to backend APIs or services that support mobile products.\n* Ability to sim",
           "ats": "linkedin",
           "pay": "$156k-$235k",
@@ -271,7 +362,7 @@
         {
           "title": "Senior Android Engineer",
           "location": "Cupertino, CA, USA",
-          "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697152-0836-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200697152-0836%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D65c04379-edc6-11f1-8931-d53bc9d127ec%26rx_job%3D200697152-0836-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T180551Z%26rx_vp%3Dcpc",
+          "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697152-0836-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200697152-0836%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D65c04379-edc6-11f1-8931-d53bc9d127ec%26rx_job%3D200697152-0836-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T000438Z%26rx_vp%3Dcpc",
           "jd": "Summary\n  \n  \nAt Apple, we believe in the power of technology to enrich people's lives, a belief that extends to the work we do in building innovative advertising solutions that benefit advertisers and endusers alike. In the Apple Ads group we help developers drive app discovery across the App Store, businesses find new customers on Maps, help advertisers promote their products along trusted content from publishers in Apple News and Stocks, and help sponsors connect with audiences in live sports on Apple TV. Everything we do is with the unwavering commitment to privacy you expect from Apple. Because we believe when advertising is done right, it benefits everyone.\n  \n  \nDescription\n  \n  \nWe're looking for a senior Android engineer with deep video experience to join a growing team. You'll design and build high-quality features for Android, own them from design through launch, and work closely with product, design and engineering partners across the organization. You think like the owner of the feature, not only the author of the code. You care about what ships to customers and why it adds value. You're comfortable in a fast-growing team and a changing engineering environment.\n  \n  \nMinimum Qualifications  \n  \n  \n\n* 6+ years of professional Android development, with strong Kotlin and Java\n* Professional experience building video features on Android, with a solid understanding of video streaming concepts and formats\n* Experience with modern Android architecture: coroutines and Flow, Jetpack Compose or Views, dependency injection, and a modular code base\n* Strong debugging and performance skills, including profiling for startup, memory, playback and frame rate\n* Experience writing unit, integration and UI tests\n* Deep understanding of OS fundamentals (process and memory management, scheduling, file systems), on any platform\n* Advanced understanding of concurrent programming concepts and design patterns: multi-threading, synchronization, locking, and reasoning about races and deadlocks\n* Experience building and operating high-performance client SDKs or libraries, including caching, versioning, breaking changes, and feature-flagged rollouts\n* Experience on complex, long-lived codebases, sometimes with legacy components. Quickly learns new tech; excellent communication\n\n  \n  \n  \nPreferred Qualifications  \n  \n  \n\n* Ad tech experience\n* Experience designing and maintaining public APIs or SDKs for external developers\n* Experience on large-screen or multi-device Android platforms\n* Experience with telemetry, observability, analytics and A/B experimentation\n* Experience with client-server networking\n* Experience with accessibility, localization and large-scale app releases\n* Track record of owning a feature end to end and working across several teams\n\n  \n  \n  \nAt Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location.  \n  \nApple employees also have the opportunity to become an Apple shareholder through participation in Apple\u2019s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple\u2019s Employee Stock Purchase Plan. You\u2019ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses \u2014 including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  \n  \nNote: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  \n  \n  \n\nApple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant\n\n  \n  \n  \n\nAt Apple, we believe accessibility is a fundamental human right. You\u2019ll find that idea reflected in everything here \u2014 in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  \n  \nLearn about accessibility in Apple\u2019s workplace  \n  \nLearn about reasonable accommodations for job applicants\n\n  \n  \n  \n\nApple accepts applications to this posting on an ongoing basis.",
           "ats": "indeed",
           "pay": "",
@@ -304,44 +395,6 @@
       "fy": "2024",
       "day_one": true,
       "day_one_notes": "Day-one for most FTE roles",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Snap Inc",
-      "jobs": [
-        {
-          "title": "Software Engineer, Android, Level 4",
-          "location": "New York, NY, USA",
-          "url": "https://www.linkedin.com/jobs/view/4475060201",
-          "jd": "Snap Inc is a technology company. We believe the camera presents the greatest opportunity to improve the way people live and communicate. Snap contributes to human progress by empowering people to express themselves, live in the moment, learn about the world, and have fun together.\n  \n  \nThe Company operates Snapchat, a visual messaging app that enhances your relationships with friends, family, and the world, and Specs Inc., a wholly-owned subsidiary dedicated to making computing more human, in addition to Bitmoji, Saturn, and other digital services.\n  \n  \nSnap Engineering teams build fun and technically sophisticated products that reach hundreds of millions of Snapchatters around the world, every day. We\u2019re deeply committed to the well-being of everyone in our global community, which is why our values are at the root of everything we do. We move fast, with precision, and always execute with privacy at the forefront.\n  \n  \nWe\u2019re looking for an Android Engineer to join Snap Inc!\n  \n  \nWhat you\u2019ll do:\n  \n  \n\n* Push the limits of mobile devices and build great user experiences\n* Build smooth, stable, and fun products\n* Develop features from design through implementation and launch\n* Evaluate technical tradeoffs of every decision and work with design on the best UI and infrastructure practices\n* Perform code reviews that guarantee code quality\n* Utilize AI tools and high velocity engineering workflows to design and ship scalable services while upholding rigorous standards for code correctness, security, and production ready quality code\n\nKnowledge, Skills & Abilities:\n  \n  \n\n* Ability to use Kotlin, Java, RxJava, Dagger, and other great tools to build smooth, stable, and fun products\n* Able to prioritize duties and work well on your own\n* Proficiency in, or a strong aptitude for, leveraging AI tools to streamline development, paired with the critical judgment to audit generated output for architectural integrity, performance bottlenecks, and security risks.\n* Adaptability in learning and applying evolving AI systems and tools to remain at the forefront of engineering trends and modern development practices\n\nMinimum Qualifications:\n  \n  \n\n* Bachelor's Degree in a relevant technical field such as computer science or equivalent years of practical work experience\n* 2+ years of post-Bachelor\u2019s software development experience; or Master\u2019s degree in a technical field + 1+ year of post-grad software development experience; or PhD in a relevant technical field\n* Experience with Android application development\n\nPreferred Qualifications:\n  \n  \n\n* Experience working with large-scale customer-facing mobile application\n\nIf you have a disability or special need that requires accommodation, please provide us some information.\n  \n  \n\"Default Together\" Policy at Snap: At Snap Inc. we believe that being together in person helps us build our culture faster, reinforce our values, and serve our community, customers and partners better through dynamic collaboration. To reflect this, we practice a \u201cdefault together\u201d approach and expect our team members to work in an office 4+ days per week.\n  \n  \nAt Snap, we believe that having a team of diverse backgrounds and voices working together will enable us to create innovative products that improve the way people live and communicate. Snap is proud to be an equal opportunity employer, and committed to providing employment opportunities regardless of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, pregnancy, childbirth and breastfeeding, age, sexual orientation, military or veteran status, or any other protected classification, in accordance with applicable federal, state, and local laws. EOE, including disability/vets.\n  \n  \nWe are an Equal Opportunity Employer and will consider qualified applicants with criminal histories in a manner consistent with applicable law (by example, the requirements of the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, where applicable).\n  \n  \nOur Benefits: Snap Inc. is its own community, so we\u2019ve got your back! We do our best to make sure you and your loved ones have everything you need to be happy and healthy, on your own terms. Our benefits are built around your needs and include paid parental leave, comprehensive medical coverage, emotional and mental health support programs, and compensation packages that let you share in Snap\u2019s long-term success!\n  \n  \n**Compensation**\nIn the United States, work locations are assigned a pay zone which determines the salary range for the position. The successful candidate\u2019s starting pay will be determined based on job-related skills, experience, qualifications, work location, and market conditions. The starting pay may be negotiable within the salary range for the position. These pay zones may be modified in the future.\n  \n  \nZone A (CA, WA, NYC):\n  \n  \nThe base salary range for this position is $157,000-$235,000 annually.\n  \n  \nZone B:\n  \n  \nThe base salary range for this position is $149,000-$223,000 annually.\n  \n  \nZone C:\n  \n  \nThe base salary range for this position is $133,000-$200,000 annually.\n  \n  \nThis position is eligible for equity in the form of RSUs.\n  \n  \nIf you believe this job description is missing required pay transparency information, please submit a report through this form:\n**Job Description Pay Range Disclosure**\n**.**",
-          "ats": "linkedin",
-          "pay": "$157k-$235k",
-          "posted_at": "2026-12-06",
-          "match": 77,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "java",
-              "scale",
-              "performance",
-              "ai"
-            ],
-            "missing": [
-              "dagger",
-              "rxjava"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 12.0 / 15.5 = 77%"
-          }
-        }
-      ],
-      "perm_count": 650,
-      "fy": "2024",
-      "day_one": true,
-      "day_one_notes": "Day-one historically; reconfirm",
       "layoffs": [],
       "avoid": false
     },
@@ -916,100 +969,6 @@
       "avoid": false
     },
     {
-      "company": "Fanatics",
-      "jobs": [
-        {
-          "title": "Senior Software Engineer - Mobile/Kotlin REMOTE",
-          "location": "New York, NY, USA",
-          "url": "https://grnh.se/i64bmm6l9us",
-          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**Overview**\n\nAs an Senior Software Engineer - Mobile at Fanatics, you will help us design, develop, implement, test, and maintain scalable, high quality, performant systems that help us deliver the best experience possible to our customers.\n\nWe own the Fanatics App, the mobile app at Fanatics that encompasses elements from all of our different brands and businesses. The Fanatics App brings together Free to Play games, live events, ecommerce, and new product experiences to deliver a best-in-class Sports platform. Fundamentally, we are one team in everything we do, from the user experience to coding and architecture. We aim to deliver on our Customer Promise by delighting our millions of monthly active users.\n\n**Responsibilities**\n\n* Develop, test, document, and deploy high quality software into production\n* Develop a fundamental understanding of our industry, product, feature set and roadmap\n* Deliver and lead the technical development of new features from functional requirements to logic and UI\n* Help your team define and adhere to the principles, guidelines, and best practices of our engineering strategy\n* Work closely with our product team, design, and other internal stakeholders to make technology decisions that grow and improve our products\n* Participate in the on-call rotation when needed to troubleshoot software issues\n* Escalate when tasks or projects hit roadblocks\n* Participate in code reviews to maintain code quality and share knowledge\n* Contribute to team planning and design discussions, building more expertise around design approaches\n* Impact software quality and customer experience of product features\n* Improve testability, operational excellence metrics, and team documentation\n* Help to onboard and mentor junior engineers and interns\n* Be open to occasional travel to Fanatics offices and other locations for conferences, events, meetings, and team-building activities\n\n**Required Qualifications**\n\n* 5+ years of experience building highly scalable Android applications\n* Experience with Kotlin as the primary development language\n* Experience with Jetpack Compose\n* Team-first mentality, with a willingness to do what it takes to get the job done and a desire to strive for better\n* Able to effectively communicate complex technical subjects to a variety of audiences (engineers, technical leaders, marketing and operations teams, non-technical functional leaders)\n* Familiar with Agile software product delivery and SCRUM methodology\n* Thrives in a high-growth environment where priorities evolve regularly and decisions are made quickly\n* Able to effectively work cross-functionally within an enterprise environment\n\n**Preferred Qualifications**\n\n* Experience with Kotlin Multiplatform and Compose Multiplatform\n* Experience with Material Design\n* Experience with Coroutines and Direct Injection or ServiceLocator patterns\n* Experience with Java\n\n*If you possess some of these qualifications but not all of them, we still encourage you to apply!*\n\n  \n\n#LI-AC2\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
-          "ats": "indeed",
-          "pay": "",
-          "posted_at": "2026-12-17",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
-              "java",
-              "agile",
-              "scrum"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 20.1 / 20.1 = 100%"
-          }
-        },
-        {
-          "title": "Senior Software Engineer - Mobile/Kotlin",
-          "location": "New York, NY, USA",
-          "url": "https://grnh.se/5oid8yio9us",
-          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**Overview**\n\nAs an Senior Software Engineer - Mobile at Fanatics, you will help us design, develop, implement, test, and maintain scalable, high quality, performant systems that help us deliver the best experience possible to our customers.\n\nWe own the Fanatics App, the mobile app at Fanatics that encompasses elements from all of our different brands and businesses. The Fanatics App brings together Free to Play games, live events, ecommerce, and new product experiences to deliver a best-in-class Sports platform. Fundamentally, we are one team in everything we do, from the user experience to coding and architecture. We aim to deliver on our Customer Promise by delighting our millions of monthly active users.\n\n**Responsibilities**\n\n* Develop, test, document, and deploy high quality software into production\n* Develop a fundamental understanding of our industry, product, feature set and roadmap\n* Deliver and lead the technical development of new features from functional requirements to logic and UI\n* Help your team define and adhere to the principles, guidelines, and best practices of our engineering strategy\n* Work closely with our product team, design, and other internal stakeholders to make technology decisions that grow and improve our products\n* Participate in the on-call rotation when needed to troubleshoot software issues\n* Escalate when tasks or projects hit roadblocks\n* Participate in code reviews to maintain code quality and share knowledge\n* Contribute to team planning and design discussions, building more expertise around design approaches\n* Impact software quality and customer experience of product features\n* Improve testability, operational excellence metrics, and team documentation\n* Help to onboard and mentor junior engineers and interns\n* Be open to occasional travel to Fanatics offices and other locations for conferences, events, meetings, and team-building activities\n\n**Required Qualifications**\n\n* 5+ years of experience building highly scalable Android applications\n* Experience with Kotlin as the primary development language\n* Experience with Jetpack Compose\n* Team-first mentality, with a willingness to do what it takes to get the job done and a desire to strive for better\n* Able to effectively communicate complex technical subjects to a variety of audiences (engineers, technical leaders, marketing and operations teams, non-technical functional leaders)\n* Familiar with Agile software product delivery and SCRUM methodology\n* Thrives in a high-growth environment where priorities evolve regularly and decisions are made quickly\n* Able to effectively work cross-functionally within an enterprise environment\n\n**Preferred Qualifications**\n\n* Experience with Kotlin Multiplatform and Compose Multiplatform\n* Experience with Material Design\n* Experience with Coroutines and Direct Injection or ServiceLocator patterns\n* Experience with Java\n\n*If you possess some of these qualifications but not all of them, we still encourage you to apply!*\n\n  \n\n#LI-AC2\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
-          "ats": "indeed",
-          "pay": "",
-          "posted_at": "2026-12-17",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
-              "java",
-              "agile",
-              "scrum"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 20.1 / 20.1 = 100%"
-          }
-        },
-        {
-          "title": "Senior Mobile Engineer - Fanatics Markets",
-          "location": "New York, NY, USA",
-          "url": "https://grnh.se/005nyxr79us",
-          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**About the Team**\n------------------\n\nFanatics Markets is the real-money prediction and trading app where you can invest in moments you care about. Built on a secure platform, we let users predict real-world outcomes and trade on events they actually follow \u2014 from sports and entertainment to political elections and beyond. Our mission is to redefine how fans engage with the moments and markets that matter most. We're looking for the right people to help us build the future of prediction markets.\n\n**Overview**\n\nAs a Senior Mobile Engineer, you'll contribute to a multi-platform app built on Kotlin Multiplatform, shipping features across Android, iOS, and additional targets from a shared codebase. You'll own complex work end-to-end, write code that sets the quality bar for the team, and help shape architecture decisions in a fast-moving product environment. Our engineering strategy centers on KMP and Compose Multiplatform to deliver high-quality, consistent experiences across platforms \u2014 and the engineers who build it are expected to help keep that bar high.\n\n### **Responsibilities**\n\n* Build and ship production-quality features across Android and shared KMP layers, taking ownership from design through deployment with minimal oversight\n* Implement features across core product domains \u2014 connecting Compose Multiplatform UI to shared business logic through clean MVI state management\n* Contribute to a layered, multi-module architecture, respecting module boundaries and shared platform contracts\n* Partner with shared platform teams to implement against declared interfaces, keeping app-specific logic cleanly separated from shared platform concerns\n* Collaborate with product, design, and QA to deliver reliable, pixel-accurate experiences across multiple platform targets\n* Write testable, well-structured Kotlin leveraging coroutines, flows, KSP-based codegen, and dependency injection patterns consistent with the team's standards\n* Conduct thorough code reviews, maintaining module boundary discipline and build system conventions\n* Participate in the on-call rotation, helping diagnose and resolve issues across platforms\n* Mentor junior engineers and contribute to a culture of continuous learning on the team\n\n### **Experience and Skills**\n\n* 5+ years of experience building scalable, consumer-facing Android applications with strong command of MVI architecture\n* Strong Kotlin proficiency \u2014 coroutines, flows, idioms, and best practices \u2014 with the ability to apply and share these effectively across the team\n* Experience with Kotlin Multiplatform \u2014 comfortable developing and scaling shared business logic in a multi-module KMP codebase\n* Hands-on experience with Compose or Compose Multiplatform, building design-system-compliant UI across platform targets\n* Proficiency in Gradle multi-module projects, including convention plugins and dependency management\n* Experience with CI/CD pipelines and automated mobile testing practices\n* Comfortable working across shared platform and library boundaries \u2014 implementing against declared interfaces without leaking platform-specific logic into shared modules\n* Clear communicator able to articulate technical decisions to peers, product, and design stakeholders\n* Agile/SCRUM experience with a track record of consistent, quality delivery\n* Team-first mentality with a drive to raise the bar continuously\n\n**Bonus**\n\n* Compose Multiplatform experience across Android, iOS, desktop, and wasm targets\n* Experience with KSP-based codegen and Koin or similar DI in a KMP environment\n* Familiarity with feature flag systems and mobile observability tooling\n* Experience with backend services, distributed systems and event-driven architectures\n\nDepending on the role, your interview and onboarding experience may include in-person components, such as onsite interviews or Launching into Better: LIVE\u2014a multi-day cultural immersion in New York City for full-time, non-seasonal hires. These sessions are designed to build connection and bring our culture to life, though specific travel and participation requirements will be confirmed based on your role and location. Your recruiter will provide clear guidance at each stage of the process.\n\nFor information about our benefits, please visit https://benefitsatfanatics.com/\n\n#LI-Remote\n\n#LI-AL1\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
-          "ats": "indeed",
-          "pay": "",
-          "posted_at": "2026-12-09",
-          "match": 83,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "compose",
-              "coroutines",
-              "dependency injection",
-              "gradle",
-              "ci/cd",
-              "agile",
-              "scrum"
-            ],
-            "missing": [
-              "mvi",
-              "koin",
-              "consumer"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 19.1 / 23.1 = 83%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
       "company": "Target",
       "jobs": [
         {
@@ -1188,8 +1147,104 @@
       "avoid": false
     },
     {
+      "company": "Fanatics",
+      "jobs": [
+        {
+          "title": "Senior Software Engineer - Mobile/Kotlin REMOTE",
+          "location": "New York, NY, USA",
+          "url": "https://grnh.se/i64bmm6l9us",
+          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**Overview**\n\nAs an Senior Software Engineer - Mobile at Fanatics, you will help us design, develop, implement, test, and maintain scalable, high quality, performant systems that help us deliver the best experience possible to our customers.\n\nWe own the Fanatics App, the mobile app at Fanatics that encompasses elements from all of our different brands and businesses. The Fanatics App brings together Free to Play games, live events, ecommerce, and new product experiences to deliver a best-in-class Sports platform. Fundamentally, we are one team in everything we do, from the user experience to coding and architecture. We aim to deliver on our Customer Promise by delighting our millions of monthly active users.\n\n**Responsibilities**\n\n* Develop, test, document, and deploy high quality software into production\n* Develop a fundamental understanding of our industry, product, feature set and roadmap\n* Deliver and lead the technical development of new features from functional requirements to logic and UI\n* Help your team define and adhere to the principles, guidelines, and best practices of our engineering strategy\n* Work closely with our product team, design, and other internal stakeholders to make technology decisions that grow and improve our products\n* Participate in the on-call rotation when needed to troubleshoot software issues\n* Escalate when tasks or projects hit roadblocks\n* Participate in code reviews to maintain code quality and share knowledge\n* Contribute to team planning and design discussions, building more expertise around design approaches\n* Impact software quality and customer experience of product features\n* Improve testability, operational excellence metrics, and team documentation\n* Help to onboard and mentor junior engineers and interns\n* Be open to occasional travel to Fanatics offices and other locations for conferences, events, meetings, and team-building activities\n\n**Required Qualifications**\n\n* 5+ years of experience building highly scalable Android applications\n* Experience with Kotlin as the primary development language\n* Experience with Jetpack Compose\n* Team-first mentality, with a willingness to do what it takes to get the job done and a desire to strive for better\n* Able to effectively communicate complex technical subjects to a variety of audiences (engineers, technical leaders, marketing and operations teams, non-technical functional leaders)\n* Familiar with Agile software product delivery and SCRUM methodology\n* Thrives in a high-growth environment where priorities evolve regularly and decisions are made quickly\n* Able to effectively work cross-functionally within an enterprise environment\n\n**Preferred Qualifications**\n\n* Experience with Kotlin Multiplatform and Compose Multiplatform\n* Experience with Material Design\n* Experience with Coroutines and Direct Injection or ServiceLocator patterns\n* Experience with Java\n\n*If you possess some of these qualifications but not all of them, we still encourage you to apply!*\n\n  \n\n#LI-AC2\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-17",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "coroutines",
+              "java",
+              "agile",
+              "scrum"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 20.1 / 20.1 = 100%"
+          }
+        },
+        {
+          "title": "Senior Software Engineer - Mobile/Kotlin",
+          "location": "New York, NY, USA",
+          "url": "https://grnh.se/5oid8yio9us",
+          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**Overview**\n\nAs an Senior Software Engineer - Mobile at Fanatics, you will help us design, develop, implement, test, and maintain scalable, high quality, performant systems that help us deliver the best experience possible to our customers.\n\nWe own the Fanatics App, the mobile app at Fanatics that encompasses elements from all of our different brands and businesses. The Fanatics App brings together Free to Play games, live events, ecommerce, and new product experiences to deliver a best-in-class Sports platform. Fundamentally, we are one team in everything we do, from the user experience to coding and architecture. We aim to deliver on our Customer Promise by delighting our millions of monthly active users.\n\n**Responsibilities**\n\n* Develop, test, document, and deploy high quality software into production\n* Develop a fundamental understanding of our industry, product, feature set and roadmap\n* Deliver and lead the technical development of new features from functional requirements to logic and UI\n* Help your team define and adhere to the principles, guidelines, and best practices of our engineering strategy\n* Work closely with our product team, design, and other internal stakeholders to make technology decisions that grow and improve our products\n* Participate in the on-call rotation when needed to troubleshoot software issues\n* Escalate when tasks or projects hit roadblocks\n* Participate in code reviews to maintain code quality and share knowledge\n* Contribute to team planning and design discussions, building more expertise around design approaches\n* Impact software quality and customer experience of product features\n* Improve testability, operational excellence metrics, and team documentation\n* Help to onboard and mentor junior engineers and interns\n* Be open to occasional travel to Fanatics offices and other locations for conferences, events, meetings, and team-building activities\n\n**Required Qualifications**\n\n* 5+ years of experience building highly scalable Android applications\n* Experience with Kotlin as the primary development language\n* Experience with Jetpack Compose\n* Team-first mentality, with a willingness to do what it takes to get the job done and a desire to strive for better\n* Able to effectively communicate complex technical subjects to a variety of audiences (engineers, technical leaders, marketing and operations teams, non-technical functional leaders)\n* Familiar with Agile software product delivery and SCRUM methodology\n* Thrives in a high-growth environment where priorities evolve regularly and decisions are made quickly\n* Able to effectively work cross-functionally within an enterprise environment\n\n**Preferred Qualifications**\n\n* Experience with Kotlin Multiplatform and Compose Multiplatform\n* Experience with Material Design\n* Experience with Coroutines and Direct Injection or ServiceLocator patterns\n* Experience with Java\n\n*If you possess some of these qualifications but not all of them, we still encourage you to apply!*\n\n  \n\n#LI-AC2\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-17",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "coroutines",
+              "java",
+              "agile",
+              "scrum"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 20.1 / 20.1 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "TextNow",
       "jobs": [
+        {
+          "title": "Software Developer, Android (Growth)",
+          "location": "San Francisco, CA, USA",
+          "url": "https://grnh.se/745b3wrj9us",
+          "jd": "**Software Developer, Android (Growth)**\n\nSan Francisco, CA - Hybrid\n\nLevel: Senior; Intermediate also considered\n\n  \n\nCommunication belongs to everyone. TextNow is one of the largest providers of free phone service in North America, connecting tens of millions of people who would otherwise be priced out of staying in touch. We pair a free, ad-supported tier with paid plans and a growing set of intelligent features \u2014 and we run it on infrastructure we own and operate. We move fast, we measure what we ship, and we treat AI as a core part of how we build, not a side experiment.\n\n  \n\n**About the Role**\n\nMillions of people use TextNow as their phone number. Whether they're still using it in week six comes down to a handful of screens, a few notifications, and how quickly we notice that something is off. The Growth team works on those moments, alongside our UA marketing team. It's an established group of strong engineers with a lot left to push on.\n\nTwo threads are moving right now. The first is server-driven UI, so an experience can change without waiting for a release. The second is autonomous experimentation, where AI agents help propose, launch and read experiments, so we run tens a week instead of a handful. You'd have real say in where both go next. Android is home base, but these problems don't stop at the edge of the app, and neither do you.\n\n  \n\n**What You'll Do**\n\n* Ship Android in Kotlin and Compose to a very large user base, in a codebase that still has some Java in it.\n* Build the server-driven UI layer that lets product and growth change what users see on a Tuesday afternoon without a release.\n* Follow the work wherever it goes. The server side of server-driven UI, the experiment services and the data behind them are all within reach, and people here do cross over.\n* Take experiments from hunch to readout: instrumentation, rollout, telemetry, analysis, and the call to scale it or kill it. Then do it again tomorrow.\n* Build the Android side of the system where agents run experiments: what they're allowed to touch, how results get judged, and what stops a bad variant from reaching users.\n* Work with AI coding tools all day. Most of the code you ship will be written by an agent. The architecture, the review and the consequences are yours.\n* Sit with product, design, backend, data and UA marketing and argue about what to test next.\n* Stay with your work after it ships: CI/CD, dashboards, crash-free rate, and the rollback if it comes to that.\n* Raise the technical bar around you through design reviews, code reviews and pairing.\n\n  \n\n**Who You Are**\n\n* You use TextNow or apps like it often enough to have complaints, and a theory about why each one exists. Everyone here runs the app on their own phone, and you will too.\n* You'd rather test an idea than debate it.\n* When a number moves, you want to know what moved it.\n* You can tell the story of something small you shipped that changed a metric: what you changed, how you measured it, and what surprised you.\n* You're as comfortable getting an agent to do the tedious 80% as you are reviewing what comes back.\n* You'd rather own a number than close a ticket.\n\n  \n\n**Who Thrives at TextNow**\n\n* You start things without being asked.\n* You treat a user complaint as a bug report on us.\n* You keep asking why, including of the data.\n* A question as a brief doesn't throw you.\n* You change priorities when the evidence says to, without drama.\n* You disagree in the review, then commit fully once the call is made.\n* You see the edge of your scope as the place to start looking.\n\n  \n\n**Minimum Qualifications**\n\n* Production Android experience with Kotlin and Jetpack Compose\n* Strong command of Coroutines and Flow\n* Consumer Android apps shipped at meaningful scale\n* Hands-on experimentation: you've run A/B tests using feature flags, an experimentation platform and analytics tooling, and can explain how you read the results\n* Daily use of AI coding tools in your own workflow\n* You've built features or systems on top of LLMs or agents, beyond using them to write code\n* Measurable wins you personally drove, and can explain\n* Senior: cross-team technical leadership and ownership of production reliability\n\n  \n\n**Nice to Have**\n\n* Server-driven UI or remote configuration\n* iOS experience\n* Backend, API or data pipeline experience in any stack\n* Lifecycle work such as onboarding, push or deep linking\n\n  \n\n**The expected base salary range for this role is:**\n\nUnited States (NYC, CT, NJ, Seattle, LA, San Diego): USD $136,300 - $273,900\n\nUnited States (San Francisco / Bay Area): USD $148,700 - $298,800\n\nUnited States (All other areas not listed above): USD $123,900 - $249,000\n\nOur salary ranges are determined by role, level, and location. Within the range, individual pay is determined by job-related skills, experience, and relevant education or training.\n\nOur goal is to offer a competitive package that reflects the impact and expertise you bring to the team.\n\nThis posting is for a current, active vacancy.\n\n*AI usage: We use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact our Talent Team.*\n\n  \n\n**More about TextNow**\n\n  \n\n***Our culture***\n\nWe're proud of the culture that we've built at TextNow, but one of the most common questions we hear is 'how do you continue to sustain it as the world and the company continues to change?' The reality is that we're only able to keep up because each and every TextNovian contributes to our culture through being involved, by living our values, sharing feedback, embracing change and more!\n\n  \n\n*Our values*\n\n**Customer Obsessed**\n\nWe strive to have a deep understanding of our customers.\n\n**Do Right By Our People**\n\nWe treat",
+          "ats": "indeed",
+          "pay": "$148k-$298k",
+          "posted_at": "2026-12-12",
+          "match": 89,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "coroutines",
+              "flow",
+              "java",
+              "ci/cd",
+              "scale",
+              "ai",
+              "agent"
+            ],
+            "missing": [
+              "lifecycle",
+              "analytics",
+              "consumer"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 25.5 / 28.5 = 89%"
+          }
+        },
         {
           "title": "Software Developer - Android (US)",
           "location": "San Francisco, CA, USA",
@@ -1222,39 +1277,6 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 23.5 / 29.0 = 81%"
-          }
-        },
-        {
-          "title": "Software Developer, Android (Growth)",
-          "location": "San Francisco, CA, USA",
-          "url": "https://grnh.se/745b3wrj9us",
-          "jd": "**Software Developer, Android (Growth)**\n\nSan Francisco, CA - Hybrid\n\nLevel: Senior; Intermediate also considered\n\n  \n\nCommunication belongs to everyone. TextNow is one of the largest providers of free phone service in North America, connecting tens of millions of people who would otherwise be priced out of staying in touch. We pair a free, ad-supported tier with paid plans and a growing set of intelligent features \u2014 and we run it on infrastructure we own and operate. We move fast, we measure what we ship, and we treat AI as a core part of how we build, not a side experiment.\n\n  \n\n**About the Role**\n\nMillions of people use TextNow as their phone number. Whether they're still using it in week six comes down to a handful of screens, a few notifications, and how quickly we notice that something is off. The Growth team works on those moments, alongside our UA marketing team. It's an established group of strong engineers with a lot left to push on.\n\nTwo threads are moving right now. The first is server-driven UI, so an experience can change without waiting for a release. The second is autonomous experimentation, where AI agents help propose, launch and read experiments, so we run tens a week instead of a handful. You'd have real say in where both go next. Android is home base, but these problems don't stop at the edge of the app, and neither do you.\n\n  \n\n**What You'll Do**\n\n* Ship Android in Kotlin and Compose to a very large user base, in a codebase that still has some Java in it.\n* Build the server-driven UI layer that lets product and growth change what users see on a Tuesday afternoon without a release.\n* Follow the work wherever it goes. The server side of server-driven UI, the experiment services and the data behind them are all within reach, and people here do cross over.\n* Take experiments from hunch to readout: instrumentation, rollout, telemetry, analysis, and the call to scale it or kill it. Then do it again tomorrow.\n* Build the Android side of the system where agents run experiments: what they're allowed to touch, how results get judged, and what stops a bad variant from reaching users.\n* Work with AI coding tools all day. Most of the code you ship will be written by an agent. The architecture, the review and the consequences are yours.\n* Sit with product, design, backend, data and UA marketing and argue about what to test next.\n* Stay with your work after it ships: CI/CD, dashboards, crash-free rate, and the rollback if it comes to that.\n* Raise the technical bar around you through design reviews, code reviews and pairing.\n\n  \n\n**Who You Are**\n\n* You use TextNow or apps like it often enough to have complaints, and a theory about why each one exists. Everyone here runs the app on their own phone, and you will too.\n* You'd rather test an idea than debate it.\n* When a number moves, you want to know what moved it.\n* You can tell the story of something small you shipped that changed a metric: what you changed, how you measured it, and what surprised you.\n* You're as comfortable getting an agent to do the tedious 80% as you are reviewing what comes back.\n* You'd rather own a number than close a ticket.\n\n  \n\n**Who Thrives at TextNow**\n\n* You start things without being asked.\n* You treat a user complaint as a bug report on us.\n* You keep asking why, including of the data.\n* A question as a brief doesn't throw you.\n* You change priorities when the evidence says to, without drama.\n* You disagree in the review, then commit fully once the call is made.\n* You see the edge of your scope as the place to start looking.\n\n  \n\n**Minimum Qualifications**\n\n* Production Android experience with Kotlin and Jetpack Compose\n* Strong command of Coroutines and Flow\n* Consumer Android apps shipped at meaningful scale\n* Hands-on experimentation: you've run A/B tests using feature flags, an experimentation platform and analytics tooling, and can explain how you read the results\n* Daily use of AI coding tools in your own workflow\n* You've built features or systems on top of LLMs or agents, beyond using them to write code\n* Measurable wins you personally drove, and can explain\n* Senior: cross-team technical leadership and ownership of production reliability\n\n  \n\n**Nice to Have**\n\n* Server-driven UI or remote configuration\n* iOS experience\n* Backend, API or data pipeline experience in any stack\n* Lifecycle work such as onboarding, push or deep linking\n\n  \n\n**The expected base salary range for this role is:**\n\nUnited States (NYC, CT, NJ, Seattle, LA, San Diego): USD $136,300 - $273,900\n\nUnited States (San Francisco / Bay Area): USD $148,700 - $298,800\n\nUnited States (All other areas not listed above): USD $123,900 - $249,000\n\nOur salary ranges are determined by role, level, and location. Within the range, individual pay is determined by job-related skills, experience, and relevant education or training.\n\nOur goal is to offer a competitive package that reflects the impact and expertise you bring to the team.\n\nThis posting is for a current, active vacancy.\n\n*AI usage: We use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact our Talent Team.*\n\n  \n\n**More about TextNow**\n\n  \n\n***Our culture***\n\nWe're proud of the culture that we've built at TextNow, but one of the most common questions we hear is 'how do you continue to sustain it as the world and the company continues to change?' The reality is that we're only able to keep up because each and every TextNovian contributes to our culture through being involved, by living our values, sharing feedback, embracing change and more!\n\n  \n\n*Our values*\n\n**Customer Obsessed**\n\nWe strive to have a deep understanding of our customers.\n\n**Do Right By Our People**\n\nWe treat",
-          "ats": "indeed",
-          "pay": "$148k-$298k",
-          "posted_at": "2026-12-12",
-          "match": 89,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
-              "flow",
-              "java",
-              "ci/cd",
-              "scale",
-              "ai",
-              "agent"
-            ],
-            "missing": [
-              "lifecycle",
-              "analytics",
-              "consumer"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 25.5 / 28.5 = 89%"
           }
         }
       ],
@@ -1368,6 +1390,73 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 38.8 / 54.8 = 71%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Garmin",
+      "jobs": [
+        {
+          "title": "Senior Software Engineer - Android",
+          "location": "Louisville, CO, USA",
+          "url": "https://www.linkedin.com/jobs/view/4450517322",
+          "jd": "**Overview**\nWe are seeking a full-time\n**Senior Software Engineer**\n**- Android**\nat Garmin's location in the Greater Denver area. In this role, you will be responsible for providing technical leadership and project planning for software development for products, applications, or systems new to Garmin as an individual contributor.\n  \n  \n**Essential Functions**\n\n* Serves in a leadership capacity as an individual contributor for carrying out software development in Java or Kotlin or other selected languages for new products and/or applications\n* May serve as a Lead Software Engineer for complex software development project designs and/or reviews architected modules and software systems supporting new technology or improving capability/performance of existing functionality\n* Decomposes functional requirements into well-defined tasks\n* Researches fundamental problems and implements algorithm solutions that are appropriate\n* Offers peer technical assessments in areas of expertise, new technologies and software designs\n* Assists design engineering as needed with component datasheet review and schematic design review\n* Participates in project leadership and/or program planning including providing technical input to product development plans and concept documents\n* Makes substantial contributions toward determination of project goal/objective feasibility and applies good judgment in setting schedules/risk taking\n* Mentors and provides guidance to less experienced Software Engineers (1 & 2)\n* Contributes to advanced technical research on new technologies\n* Offers process improvement suggestions and authors new procedures as appropriate\n* Provides reliable solutions to a wide range of difficult problems using sound problem solving techniques\n\n**Basic Qualifications**\n\n* Bachelor\u2019s Degree in Computer Science, Electrical Engineering, Computer Engineering, Software Engineering, Aerospace Engineering, Math, Physics or related field AND a minimum of 5 years relevant experience OR an equivalent combination of education and experience\n* Excellent academics (cumulative GPA greater than or equal to 3.0 as a general rule)\n* Demonstrated proficiency with designing well architectured software systems and modules that support new technology or improve capability/performance of existing functionality\n* Demonstrated competence with researching fundamental problems and implementing appropriate algorithmic solutions\n* Demonstrated ability to serve as a lead software engineer for a complex software project\n* Ability to decompose functional requirements into well-defined tasks while balancing quality, quantity, and complexity in work output\n* Demonstrated capability to offer peer technical assessments in areas of expertise, new technologies and software designs\n* Mastered proficiency in writing software in C, C++, C# or Java and relevant experience and/or training in data structures or object-oriented design methodology\n* Demonstrated strong and effective verbal, written, and interpersonal communication skills\n* Must be positive, detail oriented, organized, team oriented and a driven problem solver, multi-tasker, and self-starter with the ability to prioritize and lead in a fast paced, deadline-driven environment\n\n**Desired Qualifications**\n\n* Experience in working with reactive frameworks, like RxJava or Kotlin Flow\n* Experience with dependency injection frameworks like Dagger, Koin, or Hilt\n* Experience communicating with RESTful APIs using Retrofit or Ktor\n* Experience with Jetpack Compose\n* Experience with device integrations\n* Experience with mobile capabilities such as widgets, push notifications, GPS, etc.\n* Experience with iOS development a plus\n* Experience with React Native / Javascript / Typescript a plus\n\n**The deadline to apply to this role is Friday, December 18, 2026.**\n*Garmin International is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, veteran\u2019s status, age or disability.*\n*This position is eligible for Garmin's benefit program. Details can be found here: Garmin Benefits*",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-24",
+          "match": 74,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "flow",
+              "dependency injection",
+              "retrofit",
+              "java",
+              "c#",
+              "performance"
+            ],
+            "missing": [
+              "hilt",
+              "dagger",
+              "koin",
+              "rxjava"
+            ],
+            "penalties": [
+              "JD requires react native (not in resume, -5pts)"
+            ],
+            "bonuses": [],
+            "calc": "Skill match: 24.5 / 31.0 = 74%"
+          }
+        },
+        {
+          "title": "Senior Android Engineer",
+          "location": "Olathe, KS, USA",
+          "url": "https://www.linkedin.com/jobs/view/4500053895",
+          "jd": "**Overview**\nWe are seeking a full-time\n**Senior Android Engineer**\nat Garmin's U.S. headquarters in the Greater Kansas City area. In this role, you will be responsible for providing technical leadership and project planning for software development for products, applications, or systems new to Garmin as an individual contributor.\n  \n  \n**Essential Functions**\n\n* Serves in a leadership capacity as an individual contributor for carrying out Native mobile development in Android with Kotlin for new products and/or applications\n* May serve as a Lead Software Engineer for complex software development project designs and/or reviews architected modules and software systems supporting new technology or improving capability/performance of existing functionality\n* Decomposes functional requirements into well-defined tasks\n* Researches fundamental problems and implements algorithm solutions that are appropriate\n* Offers peer technical assessments in areas of expertise, new technologies and software designs\n* Assists design engineering as needed with component datasheet review and schematic design review\n* Participates in project leadership and/or program planning including providing technical input to product development plans and concept documents\n* Makes substantial contributions toward determination of project goal/objective feasibility and applies good judgment in setting schedules/risk taking\n* Mentors and provides guidance to less experienced Software Engineers (1 & 2)\n* Contributes to advanced technical research on new technologies\n* Offers process improvement suggestions and authors new procedures as appropriate\n* Provides reliable solutions to a wide range of difficult problems using sound problem solving techniques\n* Supports working hours as part of a rotating schedule to provide on call support of Garmin\u2019s 24/7 operation\n\n**Basic Qualifications**\n\n* Bachelor\u2019s Degree in Computer Science, Electrical Engineering, Computer Engineering, Software Engineering, Math, Physics or related field AND a minimum of 5 years relevant experience OR an equivalent combination of education and experience\n* Excellent academics (cumulative GPA greater than or equal to 3.0 as a general rule)\n* Demonstrated proficiency with designing well architectured software systems and modules that support new technology or improve capability/performance of existing functionality\n* Demonstrated competence with researching fundamental problems and implementing appropriate algorithmic solutions\n* Demonstrated ability to serve as a lead software engineer for a complex software project\n* Ability to decompose functional requirements into well-defined tasks while balancing quality, quantity, and complexity in work output\n* Demonstrated capability to offer peer technical assessments in areas of expertise, new technologies and software designs\n* Mastered proficiency in writing software in writing in Android with Kotlin and relevant experience and/or training in data structures or object-oriented design methodology\n* Demonstrated strong and effective verbal, written, and interpersonal communication skills\n* Must be positive, detail oriented, organized, team oriented and a driven problem solver, multi-tasker, and self-starter with the ability to prioritize and lead in a fast paced, deadline-driven environmen\n\n**Desired Qualifications**\n\n* Outstanding academics (cumulative GPA greater than or equal to 3.5)\n\n*Garmin International is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, veteran\u2019s status, age or disability.*\n*This position is eligible for Garmin's benefit program. Details can be found here: Garmin Benefits*",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-08",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "performance"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 9.0 / 9.0 = 100%"
           }
         }
       ],
@@ -2559,38 +2648,6 @@
       "avoid": false
     },
     {
-      "company": "Scigon",
-      "jobs": [
-        {
-          "title": "Android Developer-Onshore",
-          "location": "Ann Arbor, MI, USA",
-          "url": "https://scig.oorwin.ai/#/careers/index.html/job/details/c1aa04bf421e5b38c3d18933e9994d3f289def65?source=indeed&postedby=5",
-          "jd": "**Senior Android Developer**\n\nAbout the role We//'re looking for a Senior Android Developer to build and improve our Android e-commerce apps. You//'ll ship new features, keep our production apps fast and reliable, and help shape how our apps are designed and built.This is a hands-on, senior role focused fully on Android. You//'ll work on everything from user interface design to testing and deployment, and you//'ll be a go-to person when critical production issues come up.What you//'ll do **Build and ship**Implement new features in our existing Android e-commerce applications. Create engaging, creative experiences that make the most of the Android platform. Develop complex applications end to end: user interface design, application design, implementation, documentation, testing, and deployment. **Performance and quality**Optimize the size, performance, and reliability of our Android apps and frameworks. Help design and build automated unit and functional tests. **Support and planning**Support production Android apps, and quickly troubleshoot and fix critical issues. Estimate the time needed for design, development, documentation, and testing tasks. What you bring Bachelor//'s degree in computer science or equivalent experience. 5+ years of experience in quality software development. Strong object-oriented programming, design, and architecture skills. Expert knowledge of Android development languages. Expert knowledge of designing and building effective user interfaces. Expert knowledge of Android application architecture, design, and frameworks. Experience with asynchronous and multi-threaded programming. Experience with networking protocols. Proficiency with Android development tools and environments. Strong leadership and presentation skills. Excellent problem-solving, critical thinking, and communication skills. Eagerness to learn new skills and take on new challenges. Nice to have Experience building e-commerce or retail Android apps. Experience publishing and maintaining apps in the Google Play Store. Experience with mobile CI/CD and automated release processes. Experience mentoring other developers.",
-          "ats": "indeed",
-          "pay": "",
-          "posted_at": "2026-12-15",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "ci/cd",
-              "performance"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 6.5 / 6.5 = 100%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
       "company": "Ampcus Inc",
       "jobs": [
         {
@@ -2619,6 +2676,38 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 13.6 / 14.1 = 96%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Scigon",
+      "jobs": [
+        {
+          "title": "Android Developer-Onshore",
+          "location": "Ann Arbor, MI, USA",
+          "url": "https://scig.oorwin.ai/#/careers/index.html/job/details/c1aa04bf421e5b38c3d18933e9994d3f289def65?source=indeed&postedby=5",
+          "jd": "**Senior Android Developer**\n\nAbout the role We//'re looking for a Senior Android Developer to build and improve our Android e-commerce apps. You//'ll ship new features, keep our production apps fast and reliable, and help shape how our apps are designed and built.This is a hands-on, senior role focused fully on Android. You//'ll work on everything from user interface design to testing and deployment, and you//'ll be a go-to person when critical production issues come up.What you//'ll do **Build and ship**Implement new features in our existing Android e-commerce applications. Create engaging, creative experiences that make the most of the Android platform. Develop complex applications end to end: user interface design, application design, implementation, documentation, testing, and deployment. **Performance and quality**Optimize the size, performance, and reliability of our Android apps and frameworks. Help design and build automated unit and functional tests. **Support and planning**Support production Android apps, and quickly troubleshoot and fix critical issues. Estimate the time needed for design, development, documentation, and testing tasks. What you bring Bachelor//'s degree in computer science or equivalent experience. 5+ years of experience in quality software development. Strong object-oriented programming, design, and architecture skills. Expert knowledge of Android development languages. Expert knowledge of designing and building effective user interfaces. Expert knowledge of Android application architecture, design, and frameworks. Experience with asynchronous and multi-threaded programming. Experience with networking protocols. Proficiency with Android development tools and environments. Strong leadership and presentation skills. Excellent problem-solving, critical thinking, and communication skills. Eagerness to learn new skills and take on new challenges. Nice to have Experience building e-commerce or retail Android apps. Experience publishing and maintaining apps in the Google Play Store. Experience with mobile CI/CD and automated release processes. Experience mentoring other developers.",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-15",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "ci/cd",
+              "performance"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 6.5 / 6.5 = 100%"
           }
         }
       ],
@@ -2772,6 +2861,50 @@
       "avoid": false
     },
     {
+      "company": "City of Philadelphia",
+      "jobs": [
+        {
+          "title": "Senior Software Engineer \u2013 Mobile Development (Android)",
+          "location": "Philadelphia, PA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4479534648",
+          "jd": "A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of passion and grit, there are countless reasons to love living and working here. With a workforce of over 30,000 people, and more than 1,000 different job categories, the City of Philadelphia offers boundless opportunities to make an impact.\n  \n  \nAs an employer, the City of Philadelphia values inclusion, integrity, innovation, empowerment, and hard work above all else. We offer a vibrant work environment, comprehensive health care and benefits, and the experience you need to grow and excel. If you\u2019re interested in working with a passionate team of people who care about the future of Philadelphia, start here.\n  \n  \n**What We Offer:**\n***Impact***\n*- The work you do here matters to millions.*\n***Growth***\n*- Philadelphia is growing, why not grow with it?*\n***Diversity & Inclusion***\n*- Find a career in a place where everyone belongs.*\n**Job Description**\n***Benefits -***\n*We care about your well-being.*\nOIT is seeking a Senior Android Developer to lead the design, development, and maintenance of highquality Android applications that support City services and operations. This role will work closely with product managers, designers, backend engineers, and City department stakeholders to deliver secure, accessible, user centered mobile experiences.\n  \n  \nThe Senior Android Developer will strongly influence the full mobile development lifecycle from technical discovery and architecture through implementation, testing, deployment, and ongoing iteration. This role requires strong engineering expertise, a collaborative mindset, and a commitment to building digital tools that improve the lives of Philadelphia residents, businesses, and City employees.\n  \n  \n**Essential Functions**\n\n* Design, build, and maintain advanced Android applications using Kotlin and modern Android frameworks like jetpack compose\n* Lead technical architecture decisions and establish best practices for Android development\n* Collaborate with product, design, and backend engineering teams to define requirements and deliver high\u2011quality features\n* Help to translate user needs and business goals into scalable, maintainable mobile solutions\n* Collaborate with UX/UI designers to implement pixel-perfect designs optimized for Android platforms and design conventions\n* Ensure applications comply with Google Play Store guidelines and submission requirements\n* Write clean, maintainable code following Android development best practices and coding standards\n* Integrate Android applications with APIs, backend services, and City data systems\n* Ensure applications meet standards for accessibility, security, and performance\n* Conduct code reviews, mentor junior developers, and contribute to team-wide engineering excellence\n* Implement automated testing, CI/CD pipelines, and monitoring tools to support reliable deployments\n* Troubleshoot and resolve technical issues across the mobile stack\n* Stay current with Android technologies, tools, and best practices, and advocate for continuous improvement\n* Support agile delivery practices, including sprint planning, standups, and retrospectives\n* Communicate progress, risks, and technical decisions clearly to technical and non\u2011technical audiences\n\n**Competencies, Knowledge, Skills And Abilities**\n\n* Deep understanding of modern Android development principles and mobile UX patterns\n* Strong proficiency in native Android development with focus on Android platform optimization\n* Solid understanding of Android development fundamentals including Activities, Fragments, Services, and Content Providers\n* Experience with Android Studio, Gradle build system, and Android SDK tools\n* Knowledge of Material Design principles and Android UI/UX best practices\n* Understanding of Android app lifecycle, memory management, and performance\n* Ability to manage multiple priorities in a dynamic public\u2011sector environment\n* Commitment to equity, accessibility, and inclusive design\n* Ability to mentor and support other engineers\n* Strong problem-solving skills and ability to debug complex mobile applications\n* Familiarity with Google Play Console and app store submission processes\n* Experience with version control systems, preferably Git\n* Understanding of RESTful APIs and mobile app security best practices\n* Knowledge of automated testing frameworks for mobile applications\n* Excellent communication skills and ability to work in a collaborative team environment\n\nWhile you won\u2019t necessarily be working with these technologies every day, you should have a broad enough understanding of them to help support your team.\n  \n  \n\n* Understanding of the modern mobile platform and common architectures\n* Strong understanding of the key differences in supported hardware and features across the mobile device landscape\n* Server-side programming languages such as NodeJs (Typescript)\n* Command line and shell scripts\n* Web application security concerns and ways to mitigate them\n* SQL, and usage of relational databases such as PostgreSQL, Oracle, MSSQL\n* Amazon Web Services (AWS)\n* Containerization\n* Automated test/deployment pipelines\n* API design and development\n\n**Qualifications**\nWe care more about what you can do than where you learned how to do it. That said, a bachelor\u2019s degree is a good foundation for the work, and job-related experience around the competencies above is acceptable as well.\n  \n  \n\n* 5+ years of professional Android development experience.\n* Prior Team leadership or seniority is a plus\n* Strong proficiency in Kotlin, Android Studio, and modern Android frameworks (Jetpack, Compose, Coroutines, etc.)\n* Experience building and deploying applications to the Google Play Store or enterprise distribution\n* Experience integrating RESTful APIs and working with backend services\n* Familiarity with agile or iterative development processes\n* Strong understanding of",
+          "ats": "linkedin",
+          "pay": "$105k-$110k",
+          "posted_at": "2026-12-17",
+          "match": 97,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "android sdk",
+              "android studio",
+              "coroutines",
+              "sql",
+              "gradle",
+              "ci/cd",
+              "git",
+              "agile",
+              "performance"
+            ],
+            "missing": [
+              "lifecycle"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 27.8 / 28.8 = 97%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Hinge",
       "jobs": [
         {
@@ -2803,6 +2936,56 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 20.8 / 26.8 = 78%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Fetch",
+      "jobs": [
+        {
+          "title": "Senior Android Engineer II",
+          "location": "USA",
+          "url": "https://www.linkedin.com/jobs/view/4441667685",
+          "jd": "**What we\u2019re building and why we\u2019re building it.**\nFetch helps people live rewarded every day, with a vision to become the rewards destination for everyone. We turn everyday activities into meaningful rewards, whether it\u2019s grocery shopping, grabbing a quick meal, or playing a favorite mobile game. To date, we\u2019ve awarded more than $1 billion in Fetch Points to our users.\n  \n  \nEach day, more than 13 million receipts are submitted on Fetch, providing visibility into over $212 billion in gross merchandise value. This creates the largest retail-agnostic, SKU-level view of household spending, powering Fetch as an outcomes-based advertising platform that helps brands acquire and retain lifelong consumers.\n  \n  \nThe Fetch app is available on the App Store and Google Play, with more than 6 million five-star reviews from a highly engaged and loyal user base.\n  \n  \nIt\u2019s not just our users who believe in Fetch: with investments from Softbank, ICONIQ, DST, Greycroft, and partnerships ranging from challenger brands to Fortune 500 companies, Fetch is reshaping how brands and consumers connect in the marketplace. When you work at Fetch, you play a vital role in a platform that drives brand loyalty and creates lifelong consumers with the power of Fetch points. User and partner success are at the heart of everything we do, and we extend that same commitment to our employees.\n  \n  \nAt Fetch, we value curiosity, adaptability, and the confidence to explore new tools, especially AI, to drive smarter, faster work. You don\u2019t need to be an expert, but you should be ready to learn quickly and think critically. We welcome learners who move fast, challenge the status quo, and shape what\u2019s next, with us. Ranked as one of America\u2019s Best Startup Employers by Forbes for two years in a row, Fetch fosters a people-first culture rooted in trust, accountability, and innovation. We encourage our employees to challenge ideas, think bigger, and always bring the fun to Fetch.\n  \n  \n**About The Role**\nWe\u2019re hiring a Senior Android Engineer II to join our mobile team, focused on enhancing the experience within our third-party rewards and shoppability domains. This critical part of the Fetch app helps millions of users browse and activate rewards from external partners, discover shoppable products tailored to their preferences, and plan purchases that reliably earn Fetch points through attribution. By making it easier for users to find and activate relevant offers, your work will help them engage with partners and maximize their rewards.\n  \n  \nYou\u2019ll be working at the intersection of e-commerce, marketing technology, and attribution, building Android experiences that are fast, intuitive, and seamlessly integrated into the broader Fetch ecosystem.\n  \n  \nYou\u2019ll be part of a cutting-edge Android team operating on a modern, 150+ module architecture built with the latest Android best practices. Our stack includes Kotlin 2.X, 95% Jetpack Compose UI, MVVM with Hilt for dependency injection, and tooling like Gradle convention plugins, KSP, and Room. We optimize build performance with remote caches and CI pipelines powered by Bitrise.\n  \n  \n**What You\u2019ll Do**\n\n* Own and deliver Android features that power rewards discovery and shoppable content, from browsing and saving offers to linking purchases back to Fetch.\n* Integrate with partner APIs and marketing tech systems, ensuring rewards attribution is accurate and reliable.\n* Optimize shoppability flows for performance and ease of use, reducing friction from product discovery through to purchase planning.\n* Collaborate with product and design to ensure users can quickly find and activate offers most relevant to them.\n* Monitor and improve engagement metrics, helping the team track how features drive user adoption and rewards redemption.\n* Work across backend, data, and marketing tech teams to bring new partner integrations and e-commerce capabilities into the app.\n\n**Minimum Qualifications**\n\n* 8 years of hands-on experience developing and releasing Android applications.\n* Strong command of Android fundamentals and modern tools/libraries (Kotlin, Jetpack, Coroutines, Compose).\n* Demonstrated experience with unit testing and UI testing frameworks (JUnit, Espresso, Compose Testing), with a focus on delivering reliable, maintainable code.\n* Experience with dependency injection frameworks (Hilt, Dagger, or similar).\n* Hands-on experience with Room or equivalent local persistence solutions.\n* Exposure to and ability to contribute to architecture, modularization, and component design in a large codebase.\n* Demonstrated success working within cross-functional teams to ship impactful, user-focused features.\n* Strong skills in debugging, profiling, and performance tuning.\n* Effective communicator with experience aligning technical work with product goals.\n* A collaborative mindset; experience working with team-based development is essential.\n* Comfort navigating ambiguity, proposing paths forward, and driving toward outcomes.\n* An AI-forward mentality to explore and apply the latest tools that improve engineering efficiency.\n\n**Preferred Qualifications**\n\n* Experience working in large, multi-module codebases with scalable architectures.\n* Familiarity with build tooling (Gradle convention plugins, KSP) or contributing to CI/CD pipelines (Bitrise or similar).\n* Background building mobile features in rewards, e-commerce, or marketing attribution domains.\n* Familiarity with geospatial or mapping functionality in mobile apps.\n* Generalist engineering experience, including backend or cross-platform development.\n* Engagement in open-source ecosystems or collaborative development communities.\n\n**Compensation**\nAt Fetch, we offer competitive compensation packages including base, equity, and benefits to the exceptional folks we hire. The base salary range for this position is [$190,409 - $224,011]. Discover our benefits and how our employees live rewarded at https://fetch.com/careers\n**.**\n**At Fetch, we'll",
+          "ats": "linkedin",
+          "pay": "$190k-$224k",
+          "posted_at": "2026-12-15",
+          "match": 72,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "mvvm",
+              "coroutines",
+              "dependency injection",
+              "junit",
+              "gradle",
+              "ci/cd",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "hilt",
+              "dagger",
+              "room",
+              "espresso",
+              "ui testing",
+              "unit testing",
+              "millions of users",
+              "modularization"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 28.5 / 39.5 = 72%"
           }
         }
       ],
@@ -2848,121 +3031,6 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 25.5 / 32.0 = 80%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Garmin",
-      "jobs": [
-        {
-          "title": "Senior Android Engineer",
-          "location": "Olathe, KS, USA",
-          "url": "https://www.linkedin.com/jobs/view/4500053895",
-          "jd": "**Overview**\nWe are seeking a full-time\n**Senior Android Engineer**\nat Garmin's U.S. headquarters in the Greater Kansas City area. In this role, you will be responsible for providing technical leadership and project planning for software development for products, applications, or systems new to Garmin as an individual contributor.\n  \n  \n**Essential Functions**\n\n* Serves in a leadership capacity as an individual contributor for carrying out Native mobile development in Android with Kotlin for new products and/or applications\n* May serve as a Lead Software Engineer for complex software development project designs and/or reviews architected modules and software systems supporting new technology or improving capability/performance of existing functionality\n* Decomposes functional requirements into well-defined tasks\n* Researches fundamental problems and implements algorithm solutions that are appropriate\n* Offers peer technical assessments in areas of expertise, new technologies and software designs\n* Assists design engineering as needed with component datasheet review and schematic design review\n* Participates in project leadership and/or program planning including providing technical input to product development plans and concept documents\n* Makes substantial contributions toward determination of project goal/objective feasibility and applies good judgment in setting schedules/risk taking\n* Mentors and provides guidance to less experienced Software Engineers (1 & 2)\n* Contributes to advanced technical research on new technologies\n* Offers process improvement suggestions and authors new procedures as appropriate\n* Provides reliable solutions to a wide range of difficult problems using sound problem solving techniques\n* Supports working hours as part of a rotating schedule to provide on call support of Garmin\u2019s 24/7 operation\n\n**Basic Qualifications**\n\n* Bachelor\u2019s Degree in Computer Science, Electrical Engineering, Computer Engineering, Software Engineering, Math, Physics or related field AND a minimum of 5 years relevant experience OR an equivalent combination of education and experience\n* Excellent academics (cumulative GPA greater than or equal to 3.0 as a general rule)\n* Demonstrated proficiency with designing well architectured software systems and modules that support new technology or improve capability/performance of existing functionality\n* Demonstrated competence with researching fundamental problems and implementing appropriate algorithmic solutions\n* Demonstrated ability to serve as a lead software engineer for a complex software project\n* Ability to decompose functional requirements into well-defined tasks while balancing quality, quantity, and complexity in work output\n* Demonstrated capability to offer peer technical assessments in areas of expertise, new technologies and software designs\n* Mastered proficiency in writing software in writing in Android with Kotlin and relevant experience and/or training in data structures or object-oriented design methodology\n* Demonstrated strong and effective verbal, written, and interpersonal communication skills\n* Must be positive, detail oriented, organized, team oriented and a driven problem solver, multi-tasker, and self-starter with the ability to prioritize and lead in a fast paced, deadline-driven environmen\n\n**Desired Qualifications**\n\n* Outstanding academics (cumulative GPA greater than or equal to 3.5)\n\n*Garmin International is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, veteran\u2019s status, age or disability.*\n*This position is eligible for Garmin's benefit program. Details can be found here: Garmin Benefits*",
-          "ats": "linkedin",
-          "pay": "",
-          "posted_at": "2026-12-08",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "performance"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 9.0 / 9.0 = 100%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "Cape",
-      "jobs": [
-        {
-          "title": "Senior Software Engineer, Android",
-          "location": "New York, NY, USA",
-          "url": "https://www.linkedin.com/jobs/view/4317479429",
-          "jd": "**About Cape**\nCape is America\u2019s privacy-first mobile carrier. Our mission is to be a force for good in global wireless. Cape was founded in 2022 by people who believe privacy is a fundamental right, not a luxury to be traded away. Our journey began when our founder recognized a critical vulnerability in our modern world: everyone relies on the same stagnant cellular infrastructure and legacy systems that track our every movement, monitor and profile our connections, and lose and sell our personal data.\n  \n  \nInstead of accepting the status quo, we decided to fix it. National security professionals, journalists, parents, and everyone in between can stay connected\n*and*\nhave privacy.\n  \n  \nWe didn\u2019t just build a layer on top of old tech; we built America\u2019s most private and secure mobile carrier from the ground up. By building our own network from scratch, we are able to design and build a suite of privacy and security features that no other carrier on the planet can offer.\n  \n  \nToday, Cape provides our secure network to consumers, businesses, and government agencies alike. We closed our Series C in March 2026, and we are scaling rapidly, with the goal of giving people back control of their most personal information.\n  \n  \n**The Team**\nAt Cape, we are the architects of a privacy-centric movement that is just getting started. We are relentless builders, constantly innovating at the edge of what's possible in telecommunications. We operate on a foundation of high trust and high expectations. Our structure is flat, and collaboration matters more than hierarchy. As a member of our team, you will collaborate with world-class engineers, architects, and visionaries, and work across organizational lines to solve \"impossible\" problems and deliver mission-critical results for our users every single day.\n  \n  \n**The Role**\nCape\u2019s platform gives customers end-to-end control of their digital identity, optimizing for resiliency, privacy, and security at every turn. We\u2019re transforming how customers sign up for, use, and think about their mobile phones\u2014and the privacy implications associated with them. Customers are protected at every level of the communications stack\u2014from the mobile device, through infrastructure, and to the core of the network itself.\n  \n  \nAs an Android Engineer at Cape, your mission is to build the definitive application for private mobile communication. We don\u2019t just white-label an application and do the bare minimum for onboarding and collecting payment. The mobile application is the interface where users build trust with Cape and protect their digital lives. You will own the entire feature lifecycle\u2014from architectural design to launch on both the Google Play Store and alternative, privacy-conscious app stores. Using Kotlin and Jetpack Compose, you will tackle some of the hardest technical challenges in security and cryptography in order to secure personal information (PII), account data, and even voice and SMS traffic. In our tight-knit engineering team, you won't just build features - you will ship the product that makes our promise of privacy a reality.\n  \n  \n**What You'll Work On**\n\n* Take ownership of the mobile product lifecycle \u2014 from conceptualization, through design and development, all the way to launch.\n* Maintain high coding standards by developing guidelines, actively participating in code reviews, and fostering a culture of continuous improvement and knowledge sharing.\n* Champion the security, performance, and stability of our applications by implementing and overseeing robust testing, monitoring, and release processes to guarantee a seamless, trustworthy user experience.\n* Actively improve user workflows by collaborating with cross-functional teams, ensuring seamless experiences across product boundaries and a cohesive user journey.\n\n**What We Value**\n\n* Proven ability to learn continuously, work independently, and make decisions with minimal supervision.\n* A thoughtful, practical approach to problem-solving that considers tradeoffs and avoids over-engineering.\n* Comfort working in a constantly evolving environment with dynamic objectives and frequent iteration with users.\n* Ability to collaborate effectively with both technical and non-technical teammates, and an understanding of how technical decisions impact users.\n* Ability to learn new technologies and concepts, even without prior in-depth experience.\n\n**Experience**\n\n* 4+ years of Android software development experience.\n* Background in Computer Science, Mathematics, Software Engineering, Physics, or a related field.\n* Proficiency in Kotlin and a strong foundational understanding of the Android ecosystem (architecture, app lifecycle, concurrency, etc.).\n* Professional experience with Jetpack Compose is preferred, but a deep appreciation for building modern user interfaces is essential.\n* Strong written and verbal communication skills, with the ability to iterate quickly with teammates, incorporate feedback, and maintain a high bar for quality.\n* Experience brainstorming and iterating with product designers.\n* Experience with Android concurrency and storage frameworks such as Coroutines, Room, and DataStore.\n* Familiarity with privacy-focused Android OSs.\n* (Bonus Points) Knowledge of cryptography, trusted execution environments and StrongBox, or cellular technologies (eSIM, 4G, 5G).\n\n**Compensation**\nWe offer competitive compensation that is geo-adjusted based on your location, along with meaningful equity so you share in the value you help create.\n**Salary range for this role in New York, New York is $190,000 - $265,000 depending on experience and interview performance.**\nOur benefits include:\n  \n  \n\n* 401(k) match\n* 100% coverage of medical, dental, and vision premiums for you and your dependents\n* 12 weeks paid parental leave (for all parents, no waiting period)\n* Stipends for\n\n+ Family-forming needs\n+ Gender-affirming care\n\n* Unlimited PTO\n\nYour day-to-day will vary, but everything you work on will have a h",
-          "ats": "linkedin",
-          "pay": "$190k-$265k",
-          "posted_at": "2026-12-06",
-          "match": 84,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
-              "performance"
-            ],
-            "missing": [
-              "room",
-              "datastore",
-              "lifecycle"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 19.0 / 22.5 = 84%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "City of Philadelphia",
-      "jobs": [
-        {
-          "title": "Senior Software Engineer \u2013 Mobile Development (Android)",
-          "location": "Philadelphia, PA, USA",
-          "url": "https://www.linkedin.com/jobs/view/4479534648",
-          "jd": "A best-in-class city that attracts best-in-class talent, Philadelphia is an incredible place to build a career. From our thriving arts scene and rich history to our culture of passion and grit, there are countless reasons to love living and working here. With a workforce of over 30,000 people, and more than 1,000 different job categories, the City of Philadelphia offers boundless opportunities to make an impact.\n  \n  \nAs an employer, the City of Philadelphia values inclusion, integrity, innovation, empowerment, and hard work above all else. We offer a vibrant work environment, comprehensive health care and benefits, and the experience you need to grow and excel. If you\u2019re interested in working with a passionate team of people who care about the future of Philadelphia, start here.\n  \n  \n**What We Offer:**\n***Impact***\n*- The work you do here matters to millions.*\n***Growth***\n*- Philadelphia is growing, why not grow with it?*\n***Diversity & Inclusion***\n*- Find a career in a place where everyone belongs.*\n**Job Description**\n***Benefits -***\n*We care about your well-being.*\nOIT is seeking a Senior Android Developer to lead the design, development, and maintenance of highquality Android applications that support City services and operations. This role will work closely with product managers, designers, backend engineers, and City department stakeholders to deliver secure, accessible, user centered mobile experiences.\n  \n  \nThe Senior Android Developer will strongly influence the full mobile development lifecycle from technical discovery and architecture through implementation, testing, deployment, and ongoing iteration. This role requires strong engineering expertise, a collaborative mindset, and a commitment to building digital tools that improve the lives of Philadelphia residents, businesses, and City employees.\n  \n  \n**Essential Functions**\n\n* Design, build, and maintain advanced Android applications using Kotlin and modern Android frameworks like jetpack compose\n* Lead technical architecture decisions and establish best practices for Android development\n* Collaborate with product, design, and backend engineering teams to define requirements and deliver high\u2011quality features\n* Help to translate user needs and business goals into scalable, maintainable mobile solutions\n* Collaborate with UX/UI designers to implement pixel-perfect designs optimized for Android platforms and design conventions\n* Ensure applications comply with Google Play Store guidelines and submission requirements\n* Write clean, maintainable code following Android development best practices and coding standards\n* Integrate Android applications with APIs, backend services, and City data systems\n* Ensure applications meet standards for accessibility, security, and performance\n* Conduct code reviews, mentor junior developers, and contribute to team-wide engineering excellence\n* Implement automated testing, CI/CD pipelines, and monitoring tools to support reliable deployments\n* Troubleshoot and resolve technical issues across the mobile stack\n* Stay current with Android technologies, tools, and best practices, and advocate for continuous improvement\n* Support agile delivery practices, including sprint planning, standups, and retrospectives\n* Communicate progress, risks, and technical decisions clearly to technical and non\u2011technical audiences\n\n**Competencies, Knowledge, Skills And Abilities**\n\n* Deep understanding of modern Android development principles and mobile UX patterns\n* Strong proficiency in native Android development with focus on Android platform optimization\n* Solid understanding of Android development fundamentals including Activities, Fragments, Services, and Content Providers\n* Experience with Android Studio, Gradle build system, and Android SDK tools\n* Knowledge of Material Design principles and Android UI/UX best practices\n* Understanding of Android app lifecycle, memory management, and performance\n* Ability to manage multiple priorities in a dynamic public\u2011sector environment\n* Commitment to equity, accessibility, and inclusive design\n* Ability to mentor and support other engineers\n* Strong problem-solving skills and ability to debug complex mobile applications\n* Familiarity with Google Play Console and app store submission processes\n* Experience with version control systems, preferably Git\n* Understanding of RESTful APIs and mobile app security best practices\n* Knowledge of automated testing frameworks for mobile applications\n* Excellent communication skills and ability to work in a collaborative team environment\n\nWhile you won\u2019t necessarily be working with these technologies every day, you should have a broad enough understanding of them to help support your team.\n  \n  \n\n* Understanding of the modern mobile platform and common architectures\n* Strong understanding of the key differences in supported hardware and features across the mobile device landscape\n* Server-side programming languages such as NodeJs (Typescript)\n* Command line and shell scripts\n* Web application security concerns and ways to mitigate them\n* SQL, and usage of relational databases such as PostgreSQL, Oracle, MSSQL\n* Amazon Web Services (AWS)\n* Containerization\n* Automated test/deployment pipelines\n* API design and development\n\n**Qualifications**\nWe care more about what you can do than where you learned how to do it. That said, a bachelor\u2019s degree is a good foundation for the work, and job-related experience around the competencies above is acceptable as well.\n  \n  \n\n* 5+ years of professional Android development experience.\n* Prior Team leadership or seniority is a plus\n* Strong proficiency in Kotlin, Android Studio, and modern Android frameworks (Jetpack, Compose, Coroutines, etc.)\n* Experience building and deploying applications to the Google Play Store or enterprise distribution\n* Experience integrating RESTful APIs and working with backend services\n* Familiarity with agile or iterative development processes\n* Strong understanding of",
-          "ats": "linkedin",
-          "pay": "$105k-$110k",
-          "posted_at": "2026-12-17",
-          "match": 97,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "android sdk",
-              "android studio",
-              "coroutines",
-              "sql",
-              "gradle",
-              "ci/cd",
-              "git",
-              "agile",
-              "performance"
-            ],
-            "missing": [
-              "lifecycle"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 27.8 / 28.8 = 97%"
           }
         }
       ],
@@ -3058,6 +3126,93 @@
       "avoid": false
     },
     {
+      "company": "Vidorra Consulting Group",
+      "jobs": [
+        {
+          "title": "Android Developer",
+          "location": "San Diego, CA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4499100459",
+          "jd": "**We are looking for an experienced Android Developer with strong hands-on expertise in designing, developing, testing, and maintaining Android applications using Java and Kotlin. The ideal candidate should have a solid understanding of Android architecture, UI/UX design principles, application logic, and UI testing.**\n**The candidate will be responsible for independently developing scalable mobile applications, integrating backend services, implementing business logic, optimizing application performance, and ensuring a seamless user experience.**\n**Key Responsibilities**\n\n* Design, develop, test, and maintain Android applications using Java and Kotlin.\n* Build intuitive, responsive, and user-friendly mobile interfaces by following UI/UX design principles.\n* Develop application architecture, implement business logic, and ensure scalable and maintainable code.\n* Work with Android SDK, Android Architecture Components, and modern Android development frameworks.\n* Implement and execute UI testing to ensure application functionality, usability, and performance.\n* Integrate mobile applications with backend services using REST APIs, Web Services, JSON, and XML.\n* Apply Core Java, Object-Oriented Programming (OOP) principles, and appropriate design patterns.\n* Perform debugging, troubleshooting, and performance optimization.\n* Ensure application quality through functional testing, UI validation, and bug fixing.\n* Translate technical specifications and business requirements into effective mobile application solutions.\n* Participate throughout the complete Mobile Application Development Life Cycle (SDLC).\n* Stay updated with the latest Android platform features, frameworks, and development best practices.\n\n**Required Skills & Qualifications**\n\n* 5+ years of hands-on experience in Android Application Development.\n* 4+ years of strong Core Java programming experience.\n* 4+ years of hands-on Kotlin development experience.\n* Strong knowledge of Android SDK and Android Architecture.\n* Excellent understanding of Core Java, OOP concepts, and design patterns.\n* Experience with Android UI development, UI testing, and UX design principles.\n* Strong understanding of application architecture, business logic, and mobile application design.\n* Experience integrating REST APIs, Web Services, JSON, and XML.\n* Strong debugging, troubleshooting, and problem-solving skills.\n* Ability to independently design, develop, test, and deliver Android applications.\n* Experience working across the complete mobile application development lifecycle.\n\n**Key Technical Focus Areas**\n**Candidates Should Have Strong Practical Knowledge Of**\n\n* Android Development using Java and Kotlin.\n* Core Java and Object-Oriented Programming.\n* Android Application Architecture and Design Patterns.\n* UI Development, UI Testing, and UX Design.\n* Application Logic and Business Logic Implementation.\n* REST API Integration and Backend Connectivity.\n* Debugging, Testing, and Performance Optimization.\n\nAndroid SDK and Mobile Application SDLC",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-11",
+          "match": 87,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "android sdk",
+              "java",
+              "performance"
+            ],
+            "missing": [
+              "lifecycle",
+              "ui testing"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 13.5 / 15.5 = 87%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Sekai",
+      "jobs": [
+        {
+          "title": "Senior Android Engineer",
+          "location": "San Mateo, CA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4497420427",
+          "jd": "Sekai is building the TikTok for mini apps \u2014 an AI-driven consumer platform where people create, remix, share, and play interactive content instantly.\n  \n  \nWe are a rapidly growing Series B company backed by Khosla Ventures, a16z, and Mayfield, with 10x growth since our Series A and strong momentum as we continue to scale.\n  \n  \nHere are Sekai\u2019s download links:\n  \n  \n\n* Android: https://play.google.com/store/apps/details?id=chat.sekai.app&hl=en\\_US\n* IOS: https://apps.apple.com/us/app/sekai-create-remix-play/id6504506653\n\n**About The Role**\n\n* We are looking for a Senior Android Engineer to build the native Android foundation for Sekai\u2019s mobile product.\n* This is an Android-first role focused on the core app shell, native platform architecture, product quality, release reliability, and hybrid integration with React Native, Flutter, and web-based experiences.\n* The right person has shipped real consumer Android apps, understands the Android ecosystem deeply, and can make pragmatic architecture decisions in a fast-moving startup environment.\n* You should be comfortable working close to the OS while partnering closely with Product, Design, Backend, and Mobile teams to build a fast, polished, mobile-first consumer experience.\n\n**Responsibilities**\n\n* Build and own Sekai\u2019s native Android foundation using Kotlin, Android SDK, and modern Android architecture\n* Design and improve the Android app shell, navigation, lifecycle handling, session management, permissions, push notifications, deeplinks, and release workflows\n* Create clean integration points for product modules built in native Android, React Native, Flutter, or WebView\n* Partner with Product, Design, Backend, and Mobile engineers to ship high-quality consumer mobile experiences\n* Improve Android app reliability, responsiveness, maintainability, and production quality across real-world devices\n* Build observability and debugging workflows for crashes, app health, release quality, and user-impacting issues\n* Define engineering patterns for native modules, cross-stack communication, hybrid screen ownership, testing, CI/CD, and rollout\n* Use modern AI development tools to move faster while maintaining strong engineering quality\n\n**Qualifications**\n\n* 5+ years of professional Android engineering experience\n* Strong hands-on experience with Kotlin, Android SDK, and production Android app development\n* Experience building or owning major parts of a consumer-facing Android app\n* Strong understanding of Android architecture, app lifecycle, navigation, concurrency, networking, persistence, dependency management, and modularization\n* Experience building high-quality mobile UI using Jetpack Compose and/or the traditional Android View system\n* Strong product sense and care for mobile user experience, polish, responsiveness, and reliability\n* Ability to make independent architecture decisions and clearly explain technical tradeoffs\n* Strong ownership mindset and ability to drive work end-to-end in a fast-paced environment\n* Comfortable collaborating closely with Product, Design, Backend, Mobile, and Growth teams\n\n**Preferred Qualifications**\n\n* Experience leading or helping lead a team to build a mobile app from 0 to 1\n* Experience working in a startup or high-growth consumer product environment\n* Experience with React Native, including native modules, bridges, or hybrid mobile architecture\n* Experience integrating Flutter or WebView-based modules into native Android apps\n* Experience with Android performance profiling, startup optimization, memory management, UI responsiveness, crash reduction, or app health monitoring\n* Experience with mobile observability and analytics tools such as Firebase Crashlytics, Sentry, Datadog, Amplitude, GA4, or similar tools\n* Experience with feed-based, social, entertainment, creator, gaming, UGC, marketplace, or other high-engagement consumer products\n* Experience with Gradle, CI/CD, staged rollouts, Play Console, app signing, and release automation\n* Familiarity with iOS, TypeScript, React Native, Flutter, or web-based interactive content is a plus\n* Experience using AI coding tools such as Cursor, Claude Code, Codex, or GitHub Copilot\n\n**Benefits**\n\n* Top-tier salary in the market + competitive equity\n* Full health insurance\n\nIf you are excited about building at the frontier of AI, consumer social, and interactive entertainment, we would love to hear from you.\n  \n  \nAt Sekai, you will work with an AI-native team, move fast, own meaningful problems, and have the flexibility to explore new ideas from an early stage.",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-08",
+          "match": 70,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "android sdk",
+              "navigation",
+              "gradle",
+              "ci/cd",
+              "scale",
+              "performance",
+              "ai"
+            ],
+            "missing": [
+              "lifecycle",
+              "firebase",
+              "crashlytics",
+              "analytics",
+              "consumer",
+              "modularization"
+            ],
+            "penalties": [
+              "JD requires react native (not in resume, -5pts)",
+              "JD requires flutter (not in resume, -5pts)"
+            ],
+            "bonuses": [],
+            "calc": "Skill match: 24.0 / 30.0 = 70%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Synechron",
       "jobs": [
         {
@@ -3110,6 +3265,86 @@
       "avoid": false
     },
     {
+      "company": "Whatnot",
+      "jobs": [
+        {
+          "title": "Android Engineer",
+          "location": "Seattle, WA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4456063788",
+          "jd": "****\ud83d\ude80 Join the Future of Commerce with Whatnot!****\nWhatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.\n  \n  \nAs a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.\n  \n  \nWe're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.\n  \n  \n**\ud83d\udcbb Role**\nWe're hiring Android Engineers across multiple teams at Whatnot, with opportunities to work on product experiences or mobile infrastructure.\n  \n  \nOn our product teams, you\u2019ll build mobile experiences that sit close to our buyers and sellers, shaping how people discover Whatnot, buy and sell, and engage with our marketplace. You\u2019ll partner closely with product, design, and backend engineering to solve customer problems and build intuitive, high-quality experiences at scale.\n  \n  \nWe\u2019re also hiring on our App Platform team, where you\u2019ll build the mobile infrastructure that powers every Android experience across the app. From developer tooling and app architecture to performance, reliability, and platform foundations, you\u2019ll create systems that enable product teams to ship faster while delivering a best-in-class experience to millions of users.\n  \n  \nRather than applying to a specific team, you'll go through a general interview process focused on your technical skills and experience. Throughout the process, we'll learn more about your interests and match you with the team where you'll have the greatest impact.\n  \n  \n**Across Teams, You\u2019ll**\n\n* Develop high-quality Android features and systems using Kotlin and Jetpack Compose.\n* Collaborate cross-functionally with product, design, backend, and mobile engineers to define goals, scope, and technical trade-offs.\n* Help evolve shared mobile infrastructure, architecture, and best practices across Whatnot\u2019s engineering organization.\n* Build with performance, reliability, scalability, and user experience in mind.\n* Uphold engineering excellence through code reviews, documentation, and thoughtful technical discussions that raise the bar across the team.\n\n**We offer flexibility to work from home or from one of our global office hubs, and we value in-person time for planning, problem-solving, and connection. Team members in this role must live within commuting distance of our New York, San Francisco or Seattle hub.**\n**\ud83d\udc4b You**\nPeople who do well at Whatnot tend to be comfortable figuring things out as they go, biased toward action, and genuinely curious about what they're building. They care more about outcomes than credit and stay close to the product and the people using it.\n  \n  \nAs our next Android Engineer you should have 4+ years of experience building and shipping high-quality Android applications, plus:\n  \n  \n\n* Bachelor\u2019s degree in Computer Science, a related field, or equivalent work experience.\n* Android expertise in creating fluid, responsive user interfaces. Strong knowledge of Kotlin and Jetpack Compose. Adept at reactive programming with Kotlin Coroutines and Flows. Fluent in MVI or MVVM development.\n* Care deeply about product quality and performance, creating polished experiences that balance usability and trust.\n* Thrive in cross-functional environments, partnering effectively with product, design, and backend peers.\n* Are comfortable using data and experimentation (SQL, Snowflake, A/B testing) to guide decisions.\n* Communicate clearly and drive alignment across teams in ambiguous, fast-changing environments.\n* Have a growth mindset, taking ownership from concept to launch while mentoring others along the way.\n\n**\ud83c\udf81 Benefits**\n\n* Flexible Time off Policy and Company-wide Holidays (including a spring and winter break)\n* Health Insurance options including Medical, Dental, Vision\n* Work From Home Support\n\n+ Home office setup allowance\n+ Monthly allowance for cell phone and internet\n\n* Care benefits\n\n+ Monthly allowance for wellness\n+ Annual allowance towards Childcare\n+ Lifetime benefit for family planning, such as adoption or fertility expenses\n\n* Retirement; 401k offering for Traditional and Roth accounts in the US (employer match up to 4% of base salary) and Pension plans internationally\n* Monthly allowance to dogfood the app\n\n+ All Whatnauts are expected to develop a deep understanding of our product. We're passionate about building the best user experience, and all employees are expected to use Whatnot as both a buyer and a seller as part of their job (our dogfooding budget makes this fun and easy!).\n\n* Parental Leave\n\n+ 16 weeks of paid parental leave + one month gradual return to work \\*company leave allowances run concurrently with country leave requirements which take precedence.\n\n**Please note: Whatnot will only contact you through official @whatnot.com email addresses. If you see an email impersonating a Whatnot recruiter, please disregard and report it as spam.**\n****\ud83d\udc9b EOE****\nWhatnot is proud to be an Equal Opportunity Employer. We value diversity, and we do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, parental status, disability status, or any other status protected by local law. We believe that our work is better and our company culture is improved when we encourage, support, and respect the differe",
+          "ats": "linkedin",
+          "pay": "$170k-$290k",
+          "posted_at": "2026-12-07",
+          "match": 87,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "mvvm",
+              "coroutines",
+              "sql",
+              "scale",
+              "performance"
+            ],
+            "missing": [
+              "mvi",
+              "millions of users"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 23.5 / 27.0 = 87%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Cape",
+      "jobs": [
+        {
+          "title": "Senior Software Engineer, Android",
+          "location": "New York, NY, USA",
+          "url": "https://www.linkedin.com/jobs/view/4317479429",
+          "jd": "**About Cape**\nCape is America\u2019s privacy-first mobile carrier. Our mission is to be a force for good in global wireless. Cape was founded in 2022 by people who believe privacy is a fundamental right, not a luxury to be traded away. Our journey began when our founder recognized a critical vulnerability in our modern world: everyone relies on the same stagnant cellular infrastructure and legacy systems that track our every movement, monitor and profile our connections, and lose and sell our personal data.\n  \n  \nInstead of accepting the status quo, we decided to fix it. National security professionals, journalists, parents, and everyone in between can stay connected\n*and*\nhave privacy.\n  \n  \nWe didn\u2019t just build a layer on top of old tech; we built America\u2019s most private and secure mobile carrier from the ground up. By building our own network from scratch, we are able to design and build a suite of privacy and security features that no other carrier on the planet can offer.\n  \n  \nToday, Cape provides our secure network to consumers, businesses, and government agencies alike. We closed our Series C in March 2026, and we are scaling rapidly, with the goal of giving people back control of their most personal information.\n  \n  \n**The Team**\nAt Cape, we are the architects of a privacy-centric movement that is just getting started. We are relentless builders, constantly innovating at the edge of what's possible in telecommunications. We operate on a foundation of high trust and high expectations. Our structure is flat, and collaboration matters more than hierarchy. As a member of our team, you will collaborate with world-class engineers, architects, and visionaries, and work across organizational lines to solve \"impossible\" problems and deliver mission-critical results for our users every single day.\n  \n  \n**The Role**\nCape\u2019s platform gives customers end-to-end control of their digital identity, optimizing for resiliency, privacy, and security at every turn. We\u2019re transforming how customers sign up for, use, and think about their mobile phones\u2014and the privacy implications associated with them. Customers are protected at every level of the communications stack\u2014from the mobile device, through infrastructure, and to the core of the network itself.\n  \n  \nAs an Android Engineer at Cape, your mission is to build the definitive application for private mobile communication. We don\u2019t just white-label an application and do the bare minimum for onboarding and collecting payment. The mobile application is the interface where users build trust with Cape and protect their digital lives. You will own the entire feature lifecycle\u2014from architectural design to launch on both the Google Play Store and alternative, privacy-conscious app stores. Using Kotlin and Jetpack Compose, you will tackle some of the hardest technical challenges in security and cryptography in order to secure personal information (PII), account data, and even voice and SMS traffic. In our tight-knit engineering team, you won't just build features - you will ship the product that makes our promise of privacy a reality.\n  \n  \n**What You'll Work On**\n\n* Take ownership of the mobile product lifecycle \u2014 from conceptualization, through design and development, all the way to launch.\n* Maintain high coding standards by developing guidelines, actively participating in code reviews, and fostering a culture of continuous improvement and knowledge sharing.\n* Champion the security, performance, and stability of our applications by implementing and overseeing robust testing, monitoring, and release processes to guarantee a seamless, trustworthy user experience.\n* Actively improve user workflows by collaborating with cross-functional teams, ensuring seamless experiences across product boundaries and a cohesive user journey.\n\n**What We Value**\n\n* Proven ability to learn continuously, work independently, and make decisions with minimal supervision.\n* A thoughtful, practical approach to problem-solving that considers tradeoffs and avoids over-engineering.\n* Comfort working in a constantly evolving environment with dynamic objectives and frequent iteration with users.\n* Ability to collaborate effectively with both technical and non-technical teammates, and an understanding of how technical decisions impact users.\n* Ability to learn new technologies and concepts, even without prior in-depth experience.\n\n**Experience**\n\n* 4+ years of Android software development experience.\n* Background in Computer Science, Mathematics, Software Engineering, Physics, or a related field.\n* Proficiency in Kotlin and a strong foundational understanding of the Android ecosystem (architecture, app lifecycle, concurrency, etc.).\n* Professional experience with Jetpack Compose is preferred, but a deep appreciation for building modern user interfaces is essential.\n* Strong written and verbal communication skills, with the ability to iterate quickly with teammates, incorporate feedback, and maintain a high bar for quality.\n* Experience brainstorming and iterating with product designers.\n* Experience with Android concurrency and storage frameworks such as Coroutines, Room, and DataStore.\n* Familiarity with privacy-focused Android OSs.\n* (Bonus Points) Knowledge of cryptography, trusted execution environments and StrongBox, or cellular technologies (eSIM, 4G, 5G).\n\n**Compensation**\nWe offer competitive compensation that is geo-adjusted based on your location, along with meaningful equity so you share in the value you help create.\n**Salary range for this role in New York, New York is $190,000 - $265,000 depending on experience and interview performance.**\nOur benefits include:\n  \n  \n\n* 401(k) match\n* 100% coverage of medical, dental, and vision premiums for you and your dependents\n* 12 weeks paid parental leave (for all parents, no waiting period)\n* Stipends for\n\n+ Family-forming needs\n+ Gender-affirming care\n\n* Unlimited PTO\n\nYour day-to-day will vary, but everything you work on will have a h",
+          "ats": "linkedin",
+          "pay": "$190k-$265k",
+          "posted_at": "2026-12-06",
+          "match": 84,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "coroutines",
+              "performance"
+            ],
+            "missing": [
+              "room",
+              "datastore",
+              "lifecycle"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 19.0 / 22.5 = 84%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Walmart Global Tech",
       "jobs": [
         {
@@ -3148,16 +3383,90 @@
       "avoid": false
     },
     {
-      "company": "SpaceX Super Intelligence",
+      "company": "LinkedIn",
       "jobs": [
         {
-          "title": "Sr. Mobile Android Engineer",
-          "location": "New York, NY, USA",
-          "url": "https://www.linkedin.com/jobs/view/4497689648",
+          "title": "Sr. Android Software Engineer - Infrastructure",
+          "location": "Mountain View, CA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4503762983",
+          "jd": "LinkedIn is the world's largest professional network, built to create economic opportunity for every member of the global workforce. Our products help people make powerful connections, discover exciting opportunities, build necessary skills, and gain valuable insights every day. We're also committed to providing transformational opportunities for our own employees by investing in their growth. We aspire to create a culture that's built on trust, care, inclusion, and fun \u2013 where everyone can succeed.\n\nJoin us to transform the way the world works.\n\n**Job Description**\n\nAt LinkedIn, our approach to flexible work is centered on trust and optimized for culture, connection, clarity, and the evolving needs of our business. The work location of this role is hybrid, meaning it will be performed both from home and from a LinkedIn office on select days, as determined by the business needs of the team.\n\n**Responsibilities:**\n\n* You will design and execute user-facing features for the native LinkedIn app on Android devices by leveraging mobile operating system frameworks for multi-threading, persisting data, and managing user experience and graphics across multiple screen sizes.\n* You will use the latest cutting edge technologies and libraries suggested by Google for building responsive native apps for Android.\n* You will build scalable native mobile apps using LinkedIn\u2019s internal libraries.\n* You will make architectural trade-offs applying synchronous and asynchronous design patterns, write code, and deliver with speediness and quality.\n* You will produce high-quality software that is unit tested, code reviewed and checked in regularly for continuous integration.\n* You will provide technical leadership, driving and performing best engineering practices to initiate, plan, and execute large-scale, cross-functional, and company-wise critical programs.\n* You will identify, leverage, and successfully evangelize opportunities to improve engineering productivity.\n\n**Qualifications**\n\n**Basic Qualifications**\n\n* BA/BS in Computer Science or related technical field or equivalent practical experience\n* 2+ years of industry experience\n* 2+ years programming experience in languages such as Objective-C, UIKit, Swift, Java, Kotlin\n\n**Preferred Qualifications**\n\n* 4+ years of relevant work experience\n* MS in Computer Science or related technical discipline\n\n**Suggested Skills**\n\n* Android Development\n* Kotlin\n* Mobile Application Development\n* Android SDK\n* Software Architecture\n\nYou will Benefit from our Culture:\n\nWe strongly believe in the well-being of our employees and their families. That is why we offer generous health and wellness programs and time away for employees of all levels.\n\nLinkedIn is committed to fair and equitable compensation practices.\n\nThe pay range for this role is $129,000 to $212,000. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to skill set, depth of experience, certifications, and specific work location. This may be different in other locations due to differences in the cost of labor.\n\nThe total compensation package for this position may also include annual performance bonus, stock, benefits and/or other applicable incentive compensation plans. For more information, visit https://careers.linkedin.com/benefits.\n\n**Additional Information**\n\n**Equal Opportunity Statement**\n\nWe seek candidates with a wide range of perspectives and backgrounds and we are proud to be an equal opportunity employer. LinkedIn considers qualified applicants without regard to race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other legally protected class.\n\nLinkedIn is committed to offering an inclusive and accessible experience for all job seekers, including individuals with disabilities. Our goal is to foster an inclusive and accessible workplace where everyone has the opportunity to be successful.\n\nIf you need a Reasonable Accommodation to search for a job opening, apply for a position, or participate in the interview process, connect with us and describe the specific Accommodation requested for a disability-related limitation.\n  \n  \nFill out an Accommodation request here: https://app.smartsheet.com/b/form/b660a0327d044969abfd7a4e73d15c36\n\nReasonable accommodations are modifications or adjustments to the application or hiring process that would enable you to fully participate in that process. Examples of reasonable accommodations include but are not limited to:\n\n* Documents in alternate formats or read aloud to you\n* Having interviews in an accessible location\n* Being accompanied by a service dog\n* Having a sign language interpreter present for the interview\n\nA request for an accommodation will be responded to within three business days. However, non-disability related requests, such as following up on an application, will not receive a response.\n\nLinkedIn will not discharge or in any other manner discriminate against employees or applicants because they have inquired about, discussed, or disclosed their own pay or the pay of another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by LinkedIn, or (c) consistent with LinkedIn's legal duty to furnish information.\n\n**San Francisco Fair Chance Ordinance \u200b**\n\nPursuant to the San Francisco Fair Chance Ordinance, LinkedIn will consider for employment qualified applicants with arrest and conviction records.\n\n  \n\n**Pay Transparency Po",
+          "ats": "linkedin",
+          "pay": "$129k-$212k",
+          "posted_at": "2026-12-17",
+          "match": 97,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "android sdk",
+              "java",
+              "scale",
+              "performance"
+            ],
+            "missing": [
+              "swift"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 14.5 / 15.0 = 97%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Skydio",
+      "jobs": [
+        {
+          "title": "Senior Software Engineer - Android Platform",
+          "location": "San Mateo, CA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4392025908",
+          "jd": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders, soldiers in battlefield scenarios, and beyond.\n  \n  \n**About The Role**\nWe're looking for a Senior Android Engineer who thinks like a product engineer \u2014 someone who doesn't just write code, but understands why it matters to the operator holding the controller. You'll work at the intersection of Skydio's autonomous flight engine, connected cloud services, and physical controller hardware to build products that give drone operators superpowers. From dispatch-to-flight workflows to real-time situational awareness to mission planning, you'll shape how people interact with the most advanced autonomous drones in the world. This isn't just mobile development \u2014 it's building the command interface for a new category of intelligent machine.\n  \n  \n**About The Team**\nThe Edge Experience team owns the full pilot experience on Skydio's controllers \u2014 from the radio link and video streaming pipeline all the way up to the product interfaces that operators rely on in the field. We believe in shipping incrementally, automating the critical path, and measuring what matters. Every feature we build touches real hardware, real airspace, and real missions \u2014 and we hold ourselves to the standard that our software must be reliable, performant, and intuitive enough for high-stress, high-stakes operation.\n  \n  \n**How You\u2019ll Make An Impact**\n\n* Design intuitive, high-performance operator interfaces for real-time drone control, video streaming, and mission management\n* Work cross-functionally with autonomy, firmware, cloud, and product teams to translate complex system capabilities into simple, reliable user experiences\n* Architect and build product features that bridge our C++ autonomy engine, Android application layer, and cloud services \u2014 owning the full vertical from native libraries through JNI/NDK to the Kotlin UI\n* Build and leverage AI-powered agentic workflows to accelerate engineering velocity \u2014 from automated testing and code generation to intelligent developer tooling\n* Champion the product engineer mindset: deeply understand operator needs, think end-to-end from hardware to cloud, and own outcomes \u2014 not just outputs\n* Mentor engineers and raise the bar on software quality, system design, and user-centric thinking\n\n**What Makes You a Good Fit**\n\n* 5+ years professional software engineering experience with Android AOSP with substantial work Android (Kotlin/Java) and some work in C++ is preferred\n* Deep experience with the Android NDK and JNI \u2014 you've built and debugged native libraries that ship in production Android apps\n* Proficiency in Kotlin and the modern Android ecosystem (Coroutines, Jetpack/Architecture Components, Gradle)\n* Previous experience with one or more graphics APIs such as Vulkan, OpenGL ES, or Metal\n* Strong debugging and profiling skills across the native/managed boundary (ASan, Perfetto, Android Studio profilers)\n* Experience with low-latency network communication (UDP, WebRTC, or custom protocols)\n* Proficiency in Linux development environments\n* Obtaining FAA Part 107 certification within the first 60 days of employment is strongly encouraged for all Skydio employees and required for certain positions\n\n**Nice To Haves**\n\n* Have shipped mobile apps that integrate with IoT devices or robots\n* Experience with Bazel build system would be great\n* AOSP or Android platform/framework-level experience\n* Familiarity with video codecs (H.264/H.265), camera pipelines, or real-time media processing\n\n**Compensation:**\nAt Skydio, our compensation packages for regular, full-time employees include competitive base salaries, equity in the form of stock options, and comprehensive benefits packages. Compensation will vary based on factors, including skill level, proficiencies, transferable knowledge, and experience. Relocation assistance may also be provided for eligible roles. The annual base salary range for this position is $190,000 - $250,000\\*. Fundamentally, we believe that equity is the key to long-term financial growth, and we ensure all regular, full-time employees have the opportunity to significantly benefit from the company's success. Regular, full-time employees are eligible to enroll in the Company\u2019s group health insurance plans. Regular, full-time employees are eligible to receive the following benefits: Paid vacation time, sick leave, holiday pay and 401K savings plan. This position and all associated benefits are subject to applicable federal, state, and local laws, as well as the Company\u2019s policies and eligibility criteria.\n  \n  \n\n* Compensation for certain positions may vary based on the position\u2019s location.\n\nAt Skydio we believe that diversity drives innovation. We have created a multidisciplinary environment that embraces the power of diverse perspectives to create elegant solutions for complex problems. We are committed to growing our network of people, programs, and resources to nurture an inclusive culture.\n  \n  \nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or other characteristics protected by federal, state or local anti-discrimination laws.\n  \n  \nFor positions located in the United States of America, Skydio, Inc. uses E-Verify to confirm employment eligibility. To learn more about E-Verify, including your rights and responsibilities, please visit https://www.e-verify.gov/",
+          "ats": "linkedin",
+          "pay": "$190k-$250k",
+          "posted_at": "2026-12-11",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "android studio",
+              "coroutines",
+              "java",
+              "gradle",
+              "performance",
+              "ai"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 17.0 / 17.0 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Central Bank",
+      "jobs": [
+        {
+          "title": "Mobile Engineer - Android Developer",
+          "location": "Jefferson City, MO, USA",
+          "url": "https://www.linkedin.com/jobs/view/4482021626",
           "jd": "",
           "ats": "linkedin",
           "pay": "",
-          "posted_at": "2026-12-24",
+          "posted_at": "2026-12-23",
           "match": 100,
           "match_reasons": {
             "matched": [
@@ -3167,6 +3476,97 @@
             "penalties": [],
             "bonuses": [],
             "calc": "Skill match: 4.0 / 4.0 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "The Home Depot",
+      "jobs": [
+        {
+          "title": "Sr. Software Engineer, Kotlin Mobile Applications (Remote)",
+          "location": "Atlanta, GA, USA",
+          "url": "https://www.linkedin.com/jobs/view/4502176464",
+          "jd": "",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-17",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "kotlin"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 4.0 / 4.0 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "Federal Reserve Bank of Kansas City",
+      "jobs": [
+        {
+          "title": "SVC Software Engineer - Android",
+          "location": "Omaha, NE, USA",
+          "url": "https://www.linkedin.com/jobs/view/4484235035",
+          "jd": "",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-10",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 4.0 / 4.0 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "OPENLANE",
+      "jobs": [
+        {
+          "title": "AI First Android Developer",
+          "location": "Carmel, IN, USA",
+          "url": "https://www.linkedin.com/jobs/view/4486770785",
+          "jd": "",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-05",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "ai"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 4.5 / 4.5 = 100%"
           }
         }
       ],
