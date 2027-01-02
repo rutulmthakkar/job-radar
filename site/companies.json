@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:24:04.900774Z",
+  "generated_at": "2027-01-02T20:49:45.009984Z",
   "has_resume": true,
   "stats": {
     "companies": 148,
@@ -7,7 +7,7 @@
     "sponsors": 117,
     "day_one": 20,
     "avoid": 0,
-    "open_roles": 55
+    "open_roles": 57
   },
   "companies": [
     {
@@ -779,6 +779,37 @@
             "bonuses": [],
             "calc": "Skill match: 19.1 / 23.1 = 83%"
           }
+        },
+        {
+          "title": "Senior Mobile Engineer - Fanatics Markets",
+          "location": "New York, NY, USA",
+          "url": "https://grnh.se/005nyxr79us",
+          "jd": "**About Us**\n------------\n\nFanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses \u2014 Fanatics Commerce, Fanatics Collectibles, Fanatics Betting & Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios \u2014 maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem \u2014 connected by the Fanatics ONE loyalty program and FanCash, the currency of sport \u2014 delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players' associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.\n\n**About the Team**\n------------------\n\nFanatics Markets is the real-money prediction and trading app where you can invest in moments you care about. Built on a secure platform, we let users predict real-world outcomes and trade on events they actually follow \u2014 from sports and entertainment to political elections and beyond. Our mission is to redefine how fans engage with the moments and markets that matter most. We're looking for the right people to help us build the future of prediction markets.\n\n**Overview**\n\nAs a Senior Mobile Engineer, you'll contribute to a multi-platform app built on Kotlin Multiplatform, shipping features across Android, iOS, and additional targets from a shared codebase. You'll own complex work end-to-end, write code that sets the quality bar for the team, and help shape architecture decisions in a fast-moving product environment. Our engineering strategy centers on KMP and Compose Multiplatform to deliver high-quality, consistent experiences across platforms \u2014 and the engineers who build it are expected to help keep that bar high.\n\n### **Responsibilities**\n\n* Build and ship production-quality features across Android and shared KMP layers, taking ownership from design through deployment with minimal oversight\n* Implement features across core product domains \u2014 connecting Compose Multiplatform UI to shared business logic through clean MVI state management\n* Contribute to a layered, multi-module architecture, respecting module boundaries and shared platform contracts\n* Partner with shared platform teams to implement against declared interfaces, keeping app-specific logic cleanly separated from shared platform concerns\n* Collaborate with product, design, and QA to deliver reliable, pixel-accurate experiences across multiple platform targets\n* Write testable, well-structured Kotlin leveraging coroutines, flows, KSP-based codegen, and dependency injection patterns consistent with the team's standards\n* Conduct thorough code reviews, maintaining module boundary discipline and build system conventions\n* Participate in the on-call rotation, helping diagnose and resolve issues across platforms\n* Mentor junior engineers and contribute to a culture of continuous learning on the team\n\n### **Experience and Skills**\n\n* 5+ years of experience building scalable, consumer-facing Android applications with strong command of MVI architecture\n* Strong Kotlin proficiency \u2014 coroutines, flows, idioms, and best practices \u2014 with the ability to apply and share these effectively across the team\n* Experience with Kotlin Multiplatform \u2014 comfortable developing and scaling shared business logic in a multi-module KMP codebase\n* Hands-on experience with Compose or Compose Multiplatform, building design-system-compliant UI across platform targets\n* Proficiency in Gradle multi-module projects, including convention plugins and dependency management\n* Experience with CI/CD pipelines and automated mobile testing practices\n* Comfortable working across shared platform and library boundaries \u2014 implementing against declared interfaces without leaking platform-specific logic into shared modules\n* Clear communicator able to articulate technical decisions to peers, product, and design stakeholders\n* Agile/SCRUM experience with a track record of consistent, quality delivery\n* Team-first mentality with a drive to raise the bar continuously\n\n**Bonus**\n\n* Compose Multiplatform experience across Android, iOS, desktop, and wasm targets\n* Experience with KSP-based codegen and Koin or similar DI in a KMP environment\n* Familiarity with feature flag systems and mobile observability tooling\n* Experience with backend services, distributed systems and event-driven architectures\n\nDepending on the role, your interview and onboarding experience may include in-person components, such as onsite interviews or Launching into Better: LIVE\u2014a multi-day cultural immersion in New York City for full-time, non-seasonal hires. These sessions are designed to build connection and bring our culture to life, though specific travel and participation requirements will be confirmed based on your role and location. Your recruiter will provide clear guidance at each stage of the process.\n\nFor information about our benefits, please visit https://benefitsatfanatics.com/\n\n#LI-Remote\n\n#LI-AL1\n\nBy submitting your application, you agree to our terms of service and acknowledge you have read our Candidate Privacy Policy.\n\n*Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it* *here**.*",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-09",
+          "match": 83,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "compose",
+              "coroutines",
+              "dependency injection",
+              "gradle",
+              "ci/cd",
+              "agile",
+              "scrum"
+            ],
+            "missing": [
+              "mvi",
+              "koin",
+              "consumer"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 19.1 / 23.1 = 83%"
+          }
         }
       ],
       "perm_count": 0,
@@ -1136,6 +1167,71 @@
       "avoid": false
     },
     {
+      "company": "Ampcus Inc",
+      "jobs": [
+        {
+          "title": "Senior Android Developer",
+          "location": "Denver, CO, USA",
+          "url": "https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/31836143",
+          "jd": "Ampcus Inc. is a certified global provider of a broad range of Technology and Business consulting services. We are in search of a highly motivated candidate to join our talented Team.\n  \n  \n**Job Title:** Senior Android Developer.\n  \n**Location:** Denver, CO. (Hybrid).\n  \n  \n**Summary:**  \n\n* As a Senior Software Engineer, you will work with bleeding edge technology as you build innovative products that change the way the world pays.\n* This will involve developing core versions of software applications, identifying client requirements and technical specifications, interacting with engineering groups and training clients on applications.\n\n**What you will be doing:**  \n\n* Designing, developing, and debugging mobile SDKs for Android platforms using mobile development environments such as Android Studio (Java and Kotlin) and Xcode (Objective-C and Swift).\n* Interacting with product owners and stakeholders to define system requirements and/or necessary modifications.\n* Providing technical support and troubleshooting problems with existing solutions, including bugs or crashes.\n* Collaborating with cross-functional teams to define, design, implement, test, and deploy new Android mobile features in a fast-paced environment.\n* Writing code, completing programming, and performing testing and debugging of applications and/or SDKs.\n* Writing unit and integration tests to increase reliability and quality of solutions.\n* Completing documentation and procedures for installation, use, and maintenance.\n* Participating actively in code reviews ensuring all code meets our high standards for quality, reliability, and performance.\n* Receiving general supervision, is competent to work at the highest level of all technical phases of software engineering while working on your own or in a team environment.\n* Mentoring and coaching junior engineers.\n* Continuously looking for ways to improve what we are doing and how we do it.\n* Developing mobile SDKs is primary within this role.\n* Other related duties assigned as needed.\n\n**Requirements for Submittal:**  \n\n* Bachelor\u2019s Degree or higher in computer science, Information Technology, or related field required.\n* Minimum 7 years of mobile development experience with minimum 5 years of Android/Java.\n* Minimum 2 years agile software development practices and peer/code reviews.\n* Excellent problem solving and debugging skills with minimal guidance.\n* Self-driven and with ability to deliver ambiguous technical challenges with incomplete data.\n* In-depth experience in designing, developing, testing (unit and integration) and deploying mobile solutions for Android.\n* Exceptional verbal and written communication skills.\n* Excellent collaboration skills within and across teams.\n* Ability to connect technology with measurable business value.\n* Ability to prioritize and manage multiple milestones and projects efficiently.\n* Able to support all phases of the product development cycle including design, development, debugging, documentation, and validation.\n* Payments and/or point-of-sale experience a plus.\n* External devices (e.g. USB, Bluetooth, Ethernet...) integration a plus.\n* Git, Rally, and Jira a plus.\n\nAmpcus is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identify, national origin, age, protected veterans or individuals with disabilities.",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-15",
+          "match": 96,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "android studio",
+              "java",
+              "git",
+              "jira",
+              "agile",
+              "performance"
+            ],
+            "missing": [
+              "swift"
+            ],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 13.6 / 14.1 = 96%"
+          }
+        },
+        {
+          "title": "Android Architect",
+          "location": "Reston, VA, USA",
+          "url": "https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/28743360",
+          "jd": "Ampcus Inc. is a certified global provider of a broad range of Technology and Business consulting services. We are in search of a highly motivated candidate to join our talented Team.\n  \n  \n**Job Title:** Android Architect\n  \n**Location(s):** Reston, VA\n  \n  \n**Summary:**  \nHands on Android Architect with solid understanding of developing in an Android Architecture and the varying layers: Data, View, Presentation, Repository, Domain, etc.; Expertise in developing in Kotlin with understanding of reactive and functional programming; Advanced experience using Compose (the view layer in which most would have used XML before advancing to this technology).\n  \n  \n**About the Opportunity\u202f:**  \nAs a Senior Android Engineer, you are a highly skilled mobile developer and innovator. You possess extensive knowledge and expertise in building mobile applications using Kotlin and developing in cloud-based technology & solutions. You relish the opportunity to bring your ideas and your love of coding to support, enhance and define the future of our Android native mobile applications used by millions of students. You have an innate ability to work seamlessly with cross-functional teams while developing applications that integrate and communicate effectively with server-side APIs and enterprise backend systems. You are collaborative and intentional about aligning Android development with broader engineering projects, ensuring a cohesive and scalable product architecture. You build strong relationships with Product Owners as a reliable technical partner in prioritizing the backlog, identifying problems, determining options to solve the problem, and communicating issues that have a broader scope.\n  \n  \nKotlin 4\n  \nJetpack Compose 4\n  \nGradle 3\n  \nAndroid Design Principles / Interface Guidelines 4\n  \nAWS - Dynamo 2\n  \nAWS - Lambda 2\n  \nAWS - S3 2\n  \nAWS - SNS/SQS 2\n  \nAutomated Device testing 4\n  \n  \n**In this role, you will:** \u202f\u202f\n  \nDesign & Implementation (75%)\n  \n\n* Design and build high-quality native mobile applications for the Android platform\n* Ensure the performance, quality, and responsiveness of applications\n* Collaborate with Product Owners and across engineering teams to define, design, and deploy new features\n* Connect the application to back-end tools including the cloud, APIs, and push notifications\n* Assist with maintaining high engineering standards in code quality, organization, and automation\n* Participate in testing to ensure proper application functionality\n* Implement encryption techniques to protect content\n\nTeam Operations & Success (25%)\u202f\u202f\n  \n\n* Participate in Agile SCRUM ceremonies (Sprint Planning, Grooming, Daily standups, Demos, etc.) and contribute to team deliverables\n* Participate in peer reviews of software engineering artifacts\n* Assist in the identification and resolution of production issues\n* Ensure the team is adhering to development standards and security policies and procedures\n* Operate the mobile app, monitor its operations and address operational issues on a regular cadence.\n\n**About You:**  \n\n* Ideally 10+ years of software development experience with a significant focus on Android native mobile applications\n* Strong proficiency Kotlin\u202fand Jetpack Compose\n* Demonstrated experience designing, developing, deploying and releasing Android applications in the Google Play store\n* Experience with Android frameworks, and Apollo Kotlin / GraphQL is preferable\n* Understanding of fundamental Android APIs, frameworks, capabilities, UI styles, and paradigms\n* Understanding of UI design and a user-oriented focus\n* Knowledge of performance limits and characteristics\n* Working knowledge of the general mobile landscape, architectures, trends, and emerging technologies\n* Proven ability to work in concert with cross-functional engineering teams and business partners\n* Bachelor's degree in computer science or a related discipline\n* Authorization to work in the U.S.\n* Additional nice-to-haves:\n* Capability developing applications for multiple target platforms from a single codebase\n* Hands-on experience with server-side APIs and enterprise backend systems & JSON/XML\n* Skill in API architecture in collaboration with backend teams\n* Experience with backend for front-end server-side systems to optimize client-side experiences\n* Experience and a willingness to work with the Agile software development methodology in a fast-paced, iterative, and multi-functional setting with contributors from various backgrounds, talents, and locations\n\n**In this role, you will:** \u202f\u202f\u202f\n  \n\n* Design and build applications for the native Android platform\n* Embed webviews within the native app\n* Ensure the performance, quality, and responsiveness of applications\n* Collaborate across engineering teams to define, design, and deploy new features\n* Connect the application to back-end tools like the cloud, APIs, and push notifications\n* Help maintain code quality, organization, and automatization\n* Run tests to ensure the app's functionality is proper\n* Accountable for assisting in the maintenance of code quality, and automation\n* Use encryption techniques to protect content\n\n**You Have:** \u202f\u202f\u202f\n  \n\n* Bachelor's degree in computer science, Engineering, or related work experience\n* Minimum of 10+ years of professional software development\n* Minimum 8+ years of Native Android development, including 2+ years in Kotlin and Jetpack Compose and experience with Gradle is highly preferable\n* Exhibit a portfolio of Android apps designed and developed\n* Experience with Android frameworks, especially Apollo Kotlin / GraphQL is preferable\n* Extensive experience developing end-to-end Android mobile apps, including design, development, and deployment to app marketplaces with a good understanding of performance limits.\n* You are authorized to work in the United States of America\n* Differentiators\n* Understanding of UI design and a user-oriented focus\n* Understanding of fundamental Android APIs, frameworks, capabilities, UI styles, and ",
+          "ats": "indeed",
+          "pay": "",
+          "posted_at": "2026-12-15",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android",
+              "kotlin",
+              "jetpack compose",
+              "compose",
+              "gradle",
+              "agile",
+              "scrum",
+              "performance"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 17.6 / 17.6 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
       "company": "Duolingo",
       "jobs": [
         {
@@ -1190,27 +1286,39 @@
       "jobs": [
         {
           "title": "Senior Software Engineer - Android",
-          "location": "Warren, MI, USA",
-          "url": "https://www.linkedin.com/jobs/view/4502206529",
-          "jd": "",
+          "location": "Austin, TX, USA",
+          "url": "https://www.linkedin.com/jobs/view/4502210408",
+          "jd": "**Job Description**\n**Job Description**\nAs a Senior Software Engineer - Android Development, you will be responsible for design, development and testing of automotive infotainment software solutions for new features or major enhancements.\n  \n  \nYou will also be responsible for defect analysis, resolution and verification for vehicle infotainment subsystem software.\n  \n  \nWhat You'll Do:\n  \n  \n\n* Design and develop HMI applications for GM\u2019s in-vehicle Infotainment systems.\n* Write efficient, well-structured, optimized, and thoroughly documented source code.\n* Participate in architecture, requirements, design, code, and test case reviews.\n* Analyze software defects; determine root cause, create software solution, test and verify closure. Perform integration and verification testing.\n* Integrating vehicle input systems (faceplates, knobs and speech systems) with application software\n* Take ownership of tasks and coordinate with multiple stakeholders to ensure successful end-to-end completion.\n* Support cross-functional teams in resolving issues related to software integration within vehicle systems.\n* Promote and implement improvements in programming best practices and coding standards.\n* Work closely with team members in Agile/Scrum and dynamic environments to deliver high- quality software solutions.\n* Utilize Agile development processes, including Sprint Planning, Daily Stand-Ups, and Retrospectives.\n* Adhere to GM\u2019s software development processes, prioritizing quality and ensuring that designed solutions conform to architectural requirements.\n\nYour Skills & Abilities (Qualifications):\n  \n  \n\n* Bachelor\u2019s degree in Computer Science, Electrical Engineering or equivalent experience.\n* 5+ years of experience in developing Android based Infotainment applications.\n* Excellent programming and debugging skills in Kotlin, Java and/or C++.\n* Proven experience with object-oriented design and implementation of design patterns.\n* Experience with testable software architectures and frameworks, including JUnit, Espresso, TDD, MVVM, Clean Architecture.\n* Experience with SCM and development tools such as: Git, GitHub, Parasoft, JIRA.\n* Working knowledge of Scrum/Agile software development processes.\n* Strong analytical ability to solve unusual and complex problems.\n* Work in an agile environment with team members distributed across multiple time zones.\n* Creative, adaptable, with a strong sense of responsibility, delivery focus, and commitment to schedules.\n* Perform software optimization analysis to improve system performance.\n* Perform peer reviews on software design and source code to ensure quality and compliance with requirements.\n* Excellent verbal and written communication skills.\n\nWhat Will Give You a Competitive Edge (Preferred Qualifications):\n  \n  \n\n* Prior experience developing automotive infotainment systems including radios and instrument panel clusters.\n* High level of understanding of Vehicle Development Process a plus.\n\nCompensation: The compensation information is a good faith estimate only. It is based on what a successful applicant might be paid in accordance with applicable state laws. The compensation may not be representative for positions located outside of the California Bay Area.\n  \n  \nThe base salary range for this role is 190,000 and 205,000 for California Bay Area. The actual base salary a successful candidate will be offered within this range will vary based on factors relevant to the position.\n  \n  \nBonus Potential: An incentive pay program offers payouts based on company performance, job level, and individual performance.\n  \n  \nBenefits: GM offers a variety of health and wellbeing benefit programs. Benefit options include medical, dental, vision, Health Savings Account, Flexible Spending Accounts, retirement savings plan, sickness and accident benefits, life insurance, paid vacation & holidays, tuition assistance programs, employee assistance program, GM vehicle discounts and more.\n  \n  \nGM does not provide immigration-related sponsorship for this role. Do not apply for this role if you will need GM immigration sponsorship now or in the future. This includes direct company sponsorship, entry of GM as the immigration employer of record on a government form, and any work authorization requiring a written submission or other immigration support from the company (e.g., H1-B, OPT, STEM OPT, CPT, TN, J-1, etc). This role is categorized as hybrid. This means the selected candidate is expected to report to a specific location at least 3 times a week {or other frequency dictated by their manager}. Relocation benefits are available for candidates who qualify under company policy.\n  \n  \n**About GM**\nOur vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we embrace the responsibility to lead the change that will make our world better, safer and more equitable for all.\n  \n  \n**Why Join Us**\nWe believe we all must make a choice every day \u2013 individually and collectively \u2013 to drive meaningful change through our words, our deeds and our culture. Every day, we want every employee to feel they belong to one General Motors team.\n  \n  \n**Benefits Overview**\nFrom day one, we're looking out for your well-being\u2013at work and at home\u2013so you can focus on realizing your ambitions. Learn how GM supports a rewarding career that rewards you personally by visiting\n**Total Rewards resources**\n.\n  \n  \n**Non-Discrimination and Equal Employment Opportunities (U.S.)**\nGeneral Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely fosters inclusion and belonging. We strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop better products for our customers.\n  \n  \nAll employment decisions are made on a non-discriminatory basis without regard to sex, race, color, national origin, citizenship status, religion, age, disability, pregnancy or maternity status, sexual o",
           "ats": "linkedin",
           "pay": "",
           "posted_at": "2026-12-14",
-          "match": 100,
+          "match": 87,
           "match_reasons": {
             "matched": [
-              "android"
+              "android",
+              "kotlin",
+              "mvvm",
+              "java",
+              "junit",
+              "git",
+              "jira",
+              "agile",
+              "scrum",
+              "performance"
             ],
-            "missing": [],
+            "missing": [
+              "clean architecture",
+              "espresso"
+            ],
             "penalties": [],
             "bonuses": [],
-            "calc": "Skill match: 4.0 / 4.0 = 100%"
+            "calc": "Skill match: 16.4 / 18.9 = 87%"
           }
         },
         {
           "title": "Senior Software Engineer - Android",
-          "location": "Austin, TX, USA",
-          "url": "https://www.linkedin.com/jobs/view/4502210408",
+          "location": "Warren, MI, USA",
+          "url": "https://www.linkedin.com/jobs/view/4502206529",
           "jd": "",
           "ats": "linkedin",
           "pay": "",
@@ -2049,126 +2157,31 @@
       "avoid": false
     },
     {
-      "company": "Ampcus Inc",
+      "company": "HP",
       "jobs": [
         {
-          "title": "Senior Android Developer",
-          "location": "Denver, CO, USA",
-          "url": "https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/31836143",
-          "jd": "Ampcus Inc. is a certified global provider of a broad range of Technology and Business consulting services. We are in search of a highly motivated candidate to join our talented Team.\n  \n  \n**Job Title:** Senior Android Developer.\n  \n**Location:** Denver, CO. (Hybrid).\n  \n  \n**Summary:**  \n\n* As a Senior Software Engineer, you will work with bleeding edge technology as you build innovative products that change the way the world pays.\n* This will involve developing core versions of software applications, identifying client requirements and technical specifications, interacting with engineering groups and training clients on applications.\n\n**What you will be doing:**  \n\n* Designing, developing, and debugging mobile SDKs for Android platforms using mobile development environments such as Android Studio (Java and Kotlin) and Xcode (Objective-C and Swift).\n* Interacting with product owners and stakeholders to define system requirements and/or necessary modifications.\n* Providing technical support and troubleshooting problems with existing solutions, including bugs or crashes.\n* Collaborating with cross-functional teams to define, design, implement, test, and deploy new Android mobile features in a fast-paced environment.\n* Writing code, completing programming, and performing testing and debugging of applications and/or SDKs.\n* Writing unit and integration tests to increase reliability and quality of solutions.\n* Completing documentation and procedures for installation, use, and maintenance.\n* Participating actively in code reviews ensuring all code meets our high standards for quality, reliability, and performance.\n* Receiving general supervision, is competent to work at the highest level of all technical phases of software engineering while working on your own or in a team environment.\n* Mentoring and coaching junior engineers.\n* Continuously looking for ways to improve what we are doing and how we do it.\n* Developing mobile SDKs is primary within this role.\n* Other related duties assigned as needed.\n\n**Requirements for Submittal:**  \n\n* Bachelor\u2019s Degree or higher in computer science, Information Technology, or related field required.\n* Minimum 7 years of mobile development experience with minimum 5 years of Android/Java.\n* Minimum 2 years agile software development practices and peer/code reviews.\n* Excellent problem solving and debugging skills with minimal guidance.\n* Self-driven and with ability to deliver ambiguous technical challenges with incomplete data.\n* In-depth experience in designing, developing, testing (unit and integration) and deploying mobile solutions for Android.\n* Exceptional verbal and written communication skills.\n* Excellent collaboration skills within and across teams.\n* Ability to connect technology with measurable business value.\n* Ability to prioritize and manage multiple milestones and projects efficiently.\n* Able to support all phases of the product development cycle including design, development, debugging, documentation, and validation.\n* Payments and/or point-of-sale experience a plus.\n* External devices (e.g. USB, Bluetooth, Ethernet...) integration a plus.\n* Git, Rally, and Jira a plus.\n\nAmpcus is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identify, national origin, age, protected veterans or individuals with disabilities.",
+          "title": "Android / Linux Networking - Software Engineer - Poly",
+          "location": "Austin, TX, USA",
+          "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1",
+          "jd": "Android / Linux Networking - Software Engineer - Poly\n\n**Description -**\n\n**About The Role**\n\n**Job Summary**  \n\n* This role is responsible for the design, development, and optimization of networking capabilities on embedded software and firmware for Poly Video hardware products. The role ensures the identification and resolution of software and firmware issues, ensuring timely and effective solutions. The role creates and updates technical documentation, including design specifications, code comments, and user guides. The role stays up-to-date with emerging technologies and industry trends in embedded systems and firmware development.\n\n  \n**Responsibilities**  \n\n* Delivers software system designs and implementation on Android and Linux based systems with a specific focus on networking capabilities.\n* Reviews and evaluates designs and project activities for compliance with systems design and development guidelines and standards; provides tangible feedback to improve product quality and mitigate failure risk.\n* Provides networking specific expertise and overall firmware leadership and perspective to cross-organization projects, programs, and activities.\n* Collaborates with hardware engineers to ensure proper integration and communication between hardware and firmware components.\n* Specifies and documents communication protocols, system states, and feature requirements in partnership with other firmware and software teams.\n* Drives innovation and integration of new technologies into projects and activities in the firmware design organization.\n* Mentor less-experienced software firmware engineers and help guide them to successful deliverables.\n\n  \n  \n  \n**Education & Experience Recommended**  \n\n* Four-year or Graduate Degree in Computer Science, Electrical Engineering, or any other related discipline or commensurate work experience or demonstrated competence.\n* Typically has 2-4 years of work experience, preferably in firmware development, or a related field.\n\n**Knowledge & Skills**  \n\n* Strong C / C++ development background including object oriented design principles\n* Embedded Systems & Firmware Development\n\n* Ability to perform root cause analysis and resolve complex network incidents\n\n* Git (Version Control System)\n* Linux / Android networking software development experience\n* New Product Development including bringing up early development boards\n* Python for network automation and testing\n* Real-Time Operating Systems\n* Comfortable reading and understanding C, C++, or Python source code to support troubleshooting, packet-flow analysis, and root-causes of network and protocol-related issues\n* Experience with network simulation appliances (Ixia, Spirent)\n\nStrong understanding of TCP/IP, DNS, DHCP, VLANs, NAT, routing, and switching.\n  \n\n* Hands-on experience with enterprise network equipment (Cisco, Aruba, Juniper, HP, or equivalent)\n* Experience configuring and troubleshooting Layer 2 and Layer 3 networks.\n* Knowledge of routing protocols such as OSPF, BGP, and EIGRP\n* Experience with network security technologies including firewalls, VPNs, ACLs, and NAC solutions\n* Understanding of wireless networking technologies (802.11 a/b/g/n/ac/ax) and WLAN troubleshooting\n* Familiarity with wireless authentication methods such as WPA/WPA2, WPA3, 802.1xEAP\n* Experience with network monitoring and troubleshooting tools (Wireshark, SolarWinds, etc.)\n* Knowledge of QoS implementation for voice and video traffic\n* Familiarity with IPv4 and IPv6 networking\n* Authentication methods such as PEAP, TLS, TTLS, NTLM\n\n**Nice To Have Skills**\n\n* Experience designing large-scale enterprise or global networks.\n* Knowledge of SASE and Zero Trust architectures.\n* Demonstrated background with APIs and Infrastructure-as-Code practices.\n* Familiarity with Git, CI/CD pipelines, and automation frameworks.\n* Understanding of network segmentation, micro-segmentation, and security compliance requirements.\n* Experience supporting security audits and penetration testing remediation.\nExperience supporting VoIP, SIP, Teams Phone, Zoom, or conferencing solutions.  \n\n**General Skills**  \n\n* Effective Communication\n* Results Orientation\n* Learning Agility\n* Customer Focused\n\n* Good prioritization skills\n\n  \n**Impact & Scope**  \n\n* Impacts function and leads and/or provides expertise to functional project teams and may participate in cross-functional initiatives.\n\n  \n**Complexity**  \n\n* Works on complex problems where analysis of situations or data requires an in-depth evaluation of multiple factors.\n\n  \n  \n\nThe pay range for this role is **$83,000** to **$127,800** USD annually with additional opportunities for pay in the form of bonus and/or equity (applies to United States of America candidates only). Pay varies by work location, job-related knowledge, skills, and experience.\n  \n  \n**Benefits:**  \n  \nHP offers a comprehensive benefits package for this position, including:\n\n* Health insurance\n* Dental insurance\n* Vision insurance\n* Long term/short term disability insurance\n* Employee assistance program\n* Flexible spending account\n* Life insurance\n* Generous time off policies, including;\n* 4-12 weeks fully paid parental leave based on tenure\n* 11 paid holidays\nAdditional flexible paid vacation and sick leave ( US benefits overview )  \n\nThe compensation and benefits information is accurate as of the date of this posting. The Company reserves the right to modify this information at any time, with or without notice, subject to applicable law.\n\n**Job -**\n\nSoftware\n\n**Schedule -**\n\nFull time\n\n**Shift -**\n\nNo shift premium (United States of America)\n\n**Travel -**\n\nNot Specified\n\n**Relocation -**\n\nNot Specified\n\n**Equal Opportunity Employer (EEO)** **-**\n\nHP, Inc. provides equal employment opportunity to all employees and prospective employees, without regard to race, color, religion, sex, national origin, ancestry, citizenship, sexual orientation, age, disability, or status as a protected veteran, marital status, familial status, phys",
           "ats": "indeed",
           "pay": "",
-          "posted_at": "2026-12-15",
-          "match": 96,
+          "posted_at": "2026-12-09",
+          "match": 95,
           "match_reasons": {
             "matched": [
               "android",
-              "kotlin",
-              "android studio",
-              "java",
-              "git",
-              "jira",
-              "agile",
-              "performance"
-            ],
-            "missing": [
-              "swift"
-            ],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 13.6 / 14.1 = 96%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "HCSS",
-      "jobs": [
-        {
-          "title": "Senior Software Developer - Android",
-          "location": "Remote, USA",
-          "url": "https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDq9zxWEVt9HjkC97F1MbsYl",
-          "jd": "Remote\n\nDevelopment\n\nRemote\n\nFull-time\n\n**We are HCSS.** For the last **40 years,** we have been developing software to help construction companies streamline their operations. Based in Sugar Land, TX, our mission is helping customers achieve excellence through our proven customer-centric, end-to-end solutions and exceptionally helpful service, while providing a great life for our employees. With this mission at the core of everything we do, HCSS is a pioneer and leader in the construction software space and a consistently recognized employer. We have earned *Best Companies to Work for in Texas* honors for **18** **consecutive years** and have been named a *USA Today Top Workplace*. HCSS has also been recognized by *Built In* as a *Best Place to Work in Greater Houston* and by *Construction Executive* for our technology innovation, reflecting our strong culture, industry leadership, and commitment to excellence.\n\n**Summary:**\n\nAs a Senior Software Developer, you will be responsible for independently enhancing HCSS\n\nAndroid products across the entire software development lifecycle. This includes developing,\n\ntesting, and deploying high-quality software features, ensuring clean, well-tested code that\n\nmeets coding standards. You will analyze HCSS Android products, local database schemas,\n\nand architecture to identify and implement valuable improvements, including significant\n\nfeatures. This role requires over five years of Android development experience with Kotlin,\n\nexpert knowledge of modern Android architecture, and proficiency in Jetpack Compose.\n\nCollaboration within an Agile development team is essential. You will actively participate in\n\ncode reviews and team discussions to improve product architecture and contribute to\n\ncontinuous improvement. Additionally, your contributions will include mentoring other\n\ndevelopers, engaging in technical discussions, managing complex production escalations\n\nand leading projects.\n\n  \n  \n\n**Qualifications:**\n\n* 5+ years of total software development experience in native Android development\n\nusing Kotlin.\n\n* Strong knowledge of Kotlin and Java.\n\n* Proficient knowledge of Jetpack Compose and Material 3, plus working knowledge of\n\nlegacy XML views, Fragments and RecyclerView.\n\n* Solid understanding of Android architecture, including ViewModel, unidirectional data\n\nflow, Kotlin Coroutines and Flow, and clean architecture layering.\n\n* Experience with dependency injection using Hilt/Dagger.\n\n  \n\n* Solid working knowledge of local persistence with Room and SQLite, including\n\nschema design, migrations and efficient queries.\n\n* Experience building offline-first applications, including background work and data\n\nsynchronization with WorkManager.\n\n* Experience consuming RESTful APIs using Retrofit and OkHttp.\n\n* Expert knowledge of CI/CD concepts such as build and release pipelines, automated\n\ntesting, and Gradle build configuration, including multi-module projects and\n\nconvention plugins.\n\n* Experience writing automated tests using JUnit, MockK, Robolectric, Espresso and\n\nCompose UI tests.\n\n* Desire to expand coaching and mentoring of other team members.\n\n* Knowledge of industry best practices for software development, including coding\n\nstandards and design patterns.\n\n* Strong problem-solving skills to troubleshoot and resolve complex issues.\n\n* Ability to come up with elegant solutions appropriate for circumstances and be\n\nsought out to solve problems.\n\n* Ability to head up design and development of features, envision and evaluate practical solutions, and coach others on effective software design.\n\n  \n  \n\n**Preferred Qualifications:**\n\nExperience modernizing legacy Java code to Kotlin.\n\n* Demonstrated expert proficiency in modern Android technologies, specifically\n\nCompose, Kotlin Multiplatform, and Material Design.\n\n* Comprehensive knowledge of software security principles and practices, including\n\ncommon vulnerabilities and secure coding methodologies.\n\n* Experience with Koin dependency injection\n\n* Strong understanding of DevOps culture and practices, beyond just CI/CD,\n\nencompassing monitoring, logging, and incident response.\n\n* Experience with Firebase, static analysis tools (detekt, SonarQube), and performance\n\nprofiling.\n\n* Experience with CameraX, ML Kit, PDF tooling, Google Maps/Location, or push notification and chat integrations.\n\n  \n  \n\n**Role Responsibilities:**\n\n* Deeply understand and analyze your assigned HCSS product(s), database schema,\n\nand architecture for improvements that can increase value (ROI, benefit to team, etc.).\n\n* Lead the design and implementation of major software modules or features that are\n\nsignificant in scope, ensuring scalability, performance, and maintainability.\n\n* Drive the adoption of best practices, new technologies, and continuous improvement\n\ninitiatives within the team and across the organization.\n\n* Champion and drive efforts to reduce technical debt and improve code health,\n\nincluding migrating legacy code (Java, XML, RxJava) to Kotlin, Compose, and\n\nCoroutines/Flow, and extracting features into modular architecture.\n\n  \n\n* Lead cross-functional initiatives for the integration of complex systems or shared\n\nservices.\n\n* Take ownership of critical production incidents, leading root cause analysis and\n\nimplementing preventative measures.\n\n* Contribute to the enhancement of developer tools and workflows to improve team\n\nefficiency and productivity.\n\n* Actively participate in capacity planning and system architecture discussions to\n\nensure the platform can scale with business growth.\n\n* Work closely with other developers to enhance infrastructure, improve reliability, and\n\nefficiency.\n\n* Conduct code reviews for teammates to ensure best practices.\n\n* Openly provide and receive critical feedback, taking necessary steps to resolve issues.\n\n* Research solutions to upcoming items and explain them to the team.\n\n* Contribute to the regular evaluation and modification of team standards.\n\n* Capably run complex QA/testing ac",
-          "ats": "indeed",
-          "pay": "",
-          "posted_at": "2026-12-03",
-          "match": 71,
-          "match_reasons": {
-            "matched": [
-              "android",
-              "kotlin",
-              "jetpack compose",
-              "compose",
-              "coroutines",
               "flow",
-              "viewmodel",
-              "dependency injection",
-              "retrofit",
-              "okhttp",
-              "sqlite",
-              "java",
-              "junit",
-              "mockk",
-              "robolectric",
-              "gradle",
               "ci/cd",
-              "agile",
-              "scale",
-              "performance"
+              "git",
+              "scale"
             ],
             "missing": [
-              "clean architecture",
-              "hilt",
-              "dagger",
-              "koin",
-              "room",
-              "workmanager",
-              "lifecycle",
-              "camerax",
-              "firebase",
-              "rxjava",
-              "espresso",
-              "modular"
+              "python"
             ],
             "penalties": [],
             "bonuses": [],
-            "calc": "Skill match: 38.8 / 54.8 = 71%"
-          }
-        }
-      ],
-      "perm_count": 0,
-      "fy": "",
-      "day_one": false,
-      "day_one_notes": "",
-      "layoffs": [],
-      "avoid": false
-    },
-    {
-      "company": "EchoStar Corporation",
-      "jobs": [
-        {
-          "title": "Senior Android Engineer",
-          "location": "Denver, CO, USA",
-          "url": "https://www.linkedin.com/jobs/view/4506537951",
-          "jd": "",
-          "ats": "linkedin",
-          "pay": "",
-          "posted_at": "2026-12-30",
-          "match": 100,
-          "match_reasons": {
-            "matched": [
-              "android"
-            ],
-            "missing": [],
-            "penalties": [],
-            "bonuses": [],
-            "calc": "Skill match: 4.0 / 4.0 = 100%"
+            "calc": "Skill match: 9.5 / 10.0 = 95%"
           }
         }
       ],
@@ -2190,6 +2203,36 @@
           "ats": "linkedin",
           "pay": "",
           "posted_at": "2027-01-01",
+          "match": 100,
+          "match_reasons": {
+            "matched": [
+              "android"
+            ],
+            "missing": [],
+            "penalties": [],
+            "bonuses": [],
+            "calc": "Skill match: 4.0 / 4.0 = 100%"
+          }
+        }
+      ],
+      "perm_count": 0,
+      "fy": "",
+      "day_one": false,
+      "day_one_notes": "",
+      "layoffs": [],
+      "avoid": false
+    },
+    {
+      "company": "EchoStar Corporation",
+      "jobs": [
+        {
+          "title": "Senior Android Engineer",
+          "location": "Denver, CO, USA",
+          "url": "https://www.linkedin.com/jobs/view/4506537951",
+          "jd": "",
+          "ats": "linkedin",
+          "pay": "",
+          "posted_at": "2026-12-30",
           "match": 100,
           "match_reasons": {
             "matched": [
